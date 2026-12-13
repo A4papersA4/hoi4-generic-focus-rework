@@ -1,0 +1,44 @@
+﻿add_namespace = UKR_civilwar
+
+# ============================================================
+# 内战抉择：玩家决定打还是不打
+# ============================================================
+country_event = {
+	id = UKR_civilwar.1
+	title = UKR_civilwar.1.t
+	desc = UKR_civilwar.1.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_civilwar.1.a
+		# 开战：西部三州脱离，20% 军队倒戈
+		set_country_flag = UKR_civil_war_decided
+		add_war_support = 0.10
+		add_to_variable = { UKR_upa_strength = 20 }
+		start_civil_war = {
+			ideology = communism
+			size = 0.25
+			army_ratio = 0.2
+		}
+	}
+	option = {
+		name = UKR_civilwar.1.b
+		# 不动手：反对派阴谋败露，清洗席位、拉回莫斯科
+		set_country_flag = UKR_civil_war_decided
+		add_to_variable = { UKR_seat_moscow = 25 }
+		subtract_from_variable = { UKR_seat_national = 20 }
+		subtract_from_variable = { UKR_seat_local = 5 }
+		UKR_rada_normalize_effect = yes
+		add_to_variable = { UKR_moscow_trust = 30 }
+		subtract_from_variable = { UKR_national_awakening = 40 }
+		subtract_from_variable = { UKR_upa_strength = 30 }
+		UKR_refresh_trust_state_effect = yes
+		add_stability = -0.10
+		add_timed_idea = {
+			idea = UKR_crackdown_idea
+			days = 365
+		}
+	}
+}

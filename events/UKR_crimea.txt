@@ -1,0 +1,42 @@
+add_namespace = UKR_crimea
+
+# 乌克兰请求克里米亚（由国策 UKR_crimea 触发，发往苏联）
+country_event = {
+	id = UKR_crimea.1
+	title = UKR_crimea.1.t
+	desc = UKR_crimea.1.d
+	picture = GFX_news_event_generic_soviet_flag
+
+	is_triggered_only = yes
+
+	option = { # 同意移交
+		name = UKR_crimea.1.a
+		ai_chance = { factor = 60 }
+		FROM = { transfer_state = 137 }
+		FROM = { country_event = { id = UKR_crimea.2 days = 1 } }
+	}
+
+	option = { # 拒绝
+		name = UKR_crimea.1.b
+		ai_chance = { factor = 40 }
+		FROM = { country_event = { id = UKR_crimea.3 days = 1 } }
+	}
+}
+
+country_event = {
+	id = UKR_crimea.2
+	title = UKR_crimea.2.t
+	desc = UKR_crimea.2.d
+	picture = GFX_news_event_generic_soviet_flag
+	is_triggered_only = yes
+	option = { name = UKR_crimea.2.a  add_state_core = 137 }
+}
+
+country_event = {
+	id = UKR_crimea.3
+	title = UKR_crimea.3.t
+	desc = UKR_crimea.3.d
+	picture = GFX_news_event_generic_soviet_flag
+	is_triggered_only = yes
+	option = { name = UKR_crimea.3.a  add_state_claim = 137  add_political_power = -25 }
+}

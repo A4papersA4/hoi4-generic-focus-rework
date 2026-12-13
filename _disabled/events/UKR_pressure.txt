@@ -1,0 +1,186 @@
+﻿add_namespace = UKR_pressure
+
+####################################################################
+# 乌克兰国策重置 · 莫斯科压力阶梯（L1–L5）
+# 触发：on_monthly 阈值检查（见 common/on_actions/ukr_on_actions.txt）
+# 配图统一用原版存在的 GFX_report_event_generic_parliament
+# （原 GFX_report_event_001 在全游戏中不存在）
+####################################################################
+
+# ==================== L1 · 训斥来电 ====================
+country_event = {
+	id = UKR_pressure.1
+	title = UKR_pressure.1.t
+	desc = UKR_pressure.1.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_pressure.1.a
+		# 公开检讨：认错换信任，但党内威信受损
+		add_to_variable = { UKR_moscow_trust = 10 }
+		add_stability = -0.05
+		UKR_refresh_trust_state_effect = yes
+	}
+	option = {
+		name = UKR_pressure.1.b
+		# 沉默：不表态，莫斯科记一笔
+		add_to_variable = { UKR_purge_debt = 1 }
+	}
+	option = {
+		name = UKR_pressure.1.c
+		# 反诉：指认别人，转移视线
+		add_to_variable = { UKR_moscow_trust = 5 }
+		UKR_purge_one_character_effect = yes
+		UKR_refresh_trust_state_effect = yes
+	}
+}
+
+# ==================== L2 · 人事调整 ====================
+country_event = {
+	id = UKR_pressure.2
+	title = UKR_pressure.2.t
+	desc = UKR_pressure.2.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_pressure.2.a
+		# 接受调整：交一个人出去，换莫斯科满意
+		add_to_variable = { UKR_moscow_trust = 8 }
+		add_stability = -0.05
+		UKR_purge_one_character_effect = yes
+		UKR_refresh_trust_state_effect = yes
+	}
+	option = {
+		name = UKR_pressure.2.b
+		# 推荐自己人：花钱保人
+		add_political_power = -50
+		add_to_variable = { UKR_moscow_trust = -5 }
+		UKR_refresh_trust_state_effect = yes
+	}
+	option = {
+		name = UKR_pressure.2.c
+		# 拖延
+		add_to_variable = { UKR_moscow_trust = -10 }
+		add_to_variable = { UKR_purge_debt = 1 }
+		UKR_refresh_trust_state_effect = yes
+	}
+}
+
+# ==================== L3 · 解散中央委员会 ====================
+country_event = {
+	id = UKR_pressure.3
+	title = UKR_pressure.3.t
+	desc = UKR_pressure.3.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_pressure.3.a
+		# 服从：接受降级为整合傀儡
+		add_to_variable = { UKR_moscow_trust = 10 }
+		add_stability = -0.15
+		SOV = {
+			set_autonomy = {
+				target = UKR
+				autonomous_state = autonomy_integrated_puppet
+			}
+		}
+		UKR_refresh_trust_state_effect = yes
+	}
+	option = {
+		name = UKR_pressure.3.b
+		# 秘密联络军队：为最坏情况做准备
+		add_to_variable = { UKR_moscow_trust = -15 }
+		add_stability = 0.01
+		UKR_refresh_trust_state_effect = yes
+	}
+	option = {
+		name = UKR_pressure.3.c
+		# 向西方放风
+		add_to_variable = { UKR_moscow_trust = -20 }
+		add_stability = 0.05
+		set_country_flag = UKR_western_sympathy
+		UKR_refresh_trust_state_effect = yes
+	}
+}
+
+# ==================== L4 · 撤换第一书记 ====================
+country_event = {
+	id = UKR_pressure.4
+	title = UKR_pressure.4.t
+	desc = UKR_pressure.4.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_pressure.4.a
+		# 认罪：保住性命，失去一切
+		add_political_power = -200
+		add_stability = -0.20
+		add_timed_idea = { idea = UKR_leader_disgraced_idea days = 365 }
+		set_country_flag = UKR_leader_disgraced
+	}
+	option = {
+		name = UKR_pressure.4.b
+		# 交人：一口气交出四个
+		UKR_purge_one_character_effect = yes
+		UKR_purge_one_character_effect = yes
+		UKR_purge_one_character_effect = yes
+		UKR_purge_one_character_effect = yes
+		UKR_report_purge_to_moscow_effect = yes
+	}
+	option = {
+		name = UKR_pressure.4.c
+		# 出逃：接入流亡线
+		add_to_variable = { UKR_moscow_trust = -50 }
+		set_country_flag = UKR_in_exile
+		UKR_refresh_trust_state_effect = yes
+		country_event = { id = UKR_exile.1 days = 1 }
+	}
+}
+
+# ==================== L5 · 恢复宪法秩序行动 ====================
+# 由 UKR_referendum.2（独立宣言）调出
+country_event = {
+	id = UKR_pressure.5
+	title = UKR_pressure.5.t
+	desc = UKR_pressure.5.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_pressure.5.a
+		# 抵抗：苏联全面入侵
+		add_war_support = 0.20
+		set_country_flag = UKR_resist_intervention
+		SOV = {
+			declare_war_on = {
+				target = UKR
+				type = annex_everything
+			}
+		}
+	}
+	option = {
+		name = UKR_pressure.5.b
+		# 妥协：退回傀儡，保住命
+		clr_country_flag = UKR_independent
+		add_stability = -0.15
+		add_to_variable = { UKR_moscow_trust = 10 }
+		SOV = {
+			set_autonomy = {
+				target = UKR
+				autonomous_state = autonomy_integrated_puppet
+			}
+		}
+		UKR_refresh_trust_state_effect = yes
+	}
+	option = {
+		name = UKR_pressure.5.c
+		# 请求调停：把问题国际化
+		add_stability = 0.05
+		set_country_flag = UKR_international_mediation
+		UKR_refresh_trust_state_effect = yes
+	}
+}

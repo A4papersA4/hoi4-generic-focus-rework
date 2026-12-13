@@ -1,0 +1,923 @@
+####################################################################
+# 乌克兰国策奖励用国家精神（由国策 completion_reward 赋予）
+####################################################################
+
+### ===== 国策奖励用国家精神（自动生成） =====
+ideas = {
+	country = {
+
+		UKR_stalin_constitution_idea = { # 斯大林宪法
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_constitutional_guarantees
+			modifier = {
+				political_power_factor = 0.05
+				drift_defence_factor = 0.35
+			}
+		}
+
+		UKR_collectivism_idea = { # 集体主义宣传：建造+5% 产出+5% 效率增长+5% 上限+5% 适役+1% 动员+10%
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				conscription_factor = 0.01
+				mobilization_speed = 0.1
+			}
+		}
+
+		UKR_heroic_propaganda_idea = { # 英雄主义宣传
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				army_attack_factor = 0.05
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+				land_reinforce_rate = 0.05
+			}
+		}
+
+		UKR_census_idea = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_agrarian_reform
+			modifier = {
+				monthly_population = 0.1
+			}
+		}
+
+		UKR_disability_pension_idea = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				army_org_regain = 0.05
+				army_strength_factor = 0.05
+				experience_loss_factor = -0.1
+			}
+		}
+
+		UKR_socialist_competition_idea = { # 社会主义劳动竞赛：工厂产出+10%，海军船坞+10%
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.10
+				industrial_capacity_dockyard = 0.10
+			}
+		}
+
+		UKR_stakhanovite_idea = { # 斯达汉诺夫运动：工厂产出+5%，海军船坞+5%，效率增长+5%
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+
+		UKR_kyiv_polytechnic_idea = { # 基辅工学院：工厂产出+5%，科研+10%
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				industrial_capacity_factory = 0.05
+				research_speed_factor = 0.10
+			}
+		}
+
+		UKR_power_grid_idea = { # 大容量电网：电网建造+35% 能源+15% 通电工厂产出+10% 资源+15%
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_energy_infrastructure_factor = 0.35
+				energy_gain_factor = 0.15
+				industrial_capacity_factory_powered = 0.10
+				local_resources_factor = 0.15
+			}
+		}
+
+		UKR_railway_idea = { # 铁路修建会战：基建+10% 铁路+10% 补给中心+50%
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_infrastructure_factor = 0.10
+				production_speed_rail_way_factor = 0.10
+				production_speed_supply_node_factor = 0.50
+			}
+		}
+
+		UKR_black_sea_fleet_idea = { # 黑海舰队
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_capital_ship_attack_factor = 0.1
+				navy_capital_ship_defence_factor = 0.1
+				naval_invasion_capacity = 0.1
+				naval_coordination = 0.10
+			}
+		}
+
+		UKR_kharkiv_polytechnic_idea = { # 哈尔科夫工学院
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				military_industrial_organization_funds_gain = 0.15
+			}
+		}
+		UKR_dnipro_polytechnic_idea = { # 第聂伯工学院
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+		UKR_rural_electrification_idea = { # 农村电气化
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				energy_gain_factor = 0.15
+			}
+		}
+		UKR_population_growth_idea = { # 人多力量大：工厂产出+5% 适役+5%
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.05
+				conscription_factor = 0.05
+			}
+		}
+
+		UKR_socialist_science_idea = { # 科学照亮愚昧
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				research_speed_factor = 0.2
+			}
+		}
+
+		UKR_third_five_year_idea = { # 第三个五年计划：民工建造-5% 军工建造+15% 适役+8% 生产效率+10%（设计表第53行）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_industrial_complex_factor = -0.05
+				production_speed_arms_factory_factor = 0.15
+				conscription_factor = 0.08
+				industrial_capacity_factory = 0.10
+			}
+		}
+
+		UKR_trade_export_idea = { # 贸易出口
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.2
+				min_export = 0.1
+			}
+		}
+
+		UKR_inevitable_war_idea = { # 应对不可避免之战
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				army_defence_factor = 0.2
+				land_reinforce_rate = 0.1
+				combat_width_factor = -0.1
+			}
+		}
+
+		UKR_azov_base_idea = { # 亚速海基地
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				naval_invasion_capacity = 0.05
+				naval_strike_attack_factor = 0.05
+			}
+		}
+
+		UKR_brightest_future_idea = { # 最美好的前途
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = 0.1
+				industrial_capacity_factory = 0.1
+				army_org_factor = 0.1
+			}
+		}
+
+		UKR_labour_book_idea = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.05
+				industry_repair_factor = 0.25
+				industry_free_repair_factor = 0.35
+			}
+		}
+
+		# ===== 蓝水海军（追加链）=====
+		UKR_blue_water_navy_1 = {		# 蓝水海军 状态 1：基础
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+			}
+		}
+
+		UKR_blue_water_navy_2 = {		# 蓝水海军 状态 2：A
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+			}
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+
+		UKR_blue_water_navy_3 = {		# 蓝水海军 状态 3：B
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				modifier_army_sub_unit_marine_attack_factor = 0.1
+				modifier_army_sub_unit_marine_defence_factor = 0.1
+				modifier_army_sub_unit_marine_max_org_factor = 0.1
+				special_forces_cap = 0.2
+			}
+		}
+
+		UKR_blue_water_navy_4 = {		# 蓝水海军 状态 4：C
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				naval_mines_damage_factor = 0.4
+			}
+		}
+
+		UKR_blue_water_navy_5 = {		# 蓝水海军 状态 5：D
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				naval_doctrine_cost_factor = -0.15
+				new_base_strike_mastery_gain_factor = 0.15
+				new_fleet_in_being_mastery_gain_factor = 0.15
+				new_convoy_raiding_mastery_gain_factor = 0.15
+				special_project_speed_factor = 0.12
+			}
+		}
+
+		UKR_blue_water_navy_6 = {		# 蓝水海军 状态 6：AB
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				modifier_army_sub_unit_marine_attack_factor = 0.1
+				modifier_army_sub_unit_marine_defence_factor = 0.1
+				modifier_army_sub_unit_marine_max_org_factor = 0.1
+				special_forces_cap = 0.2
+			}
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+
+		UKR_blue_water_navy_7 = {		# 蓝水海军 状态 7：AC
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				naval_mines_damage_factor = 0.4
+			}
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+
+		UKR_blue_water_navy_8 = {		# 蓝水海军 状态 8：AD
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				naval_doctrine_cost_factor = -0.15
+				new_base_strike_mastery_gain_factor = 0.15
+				new_fleet_in_being_mastery_gain_factor = 0.15
+				new_convoy_raiding_mastery_gain_factor = 0.15
+				special_project_speed_factor = 0.12
+			}
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+
+		UKR_blue_water_navy_9 = {		# 蓝水海军 状态 9：BC
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				modifier_army_sub_unit_marine_attack_factor = 0.1
+				modifier_army_sub_unit_marine_defence_factor = 0.1
+				modifier_army_sub_unit_marine_max_org_factor = 0.1
+				special_forces_cap = 0.2
+				naval_mines_damage_factor = 0.4
+			}
+		}
+
+		UKR_blue_water_navy_10 = {		# 蓝水海军 状态 10：BD
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				modifier_army_sub_unit_marine_attack_factor = 0.1
+				modifier_army_sub_unit_marine_defence_factor = 0.1
+				modifier_army_sub_unit_marine_max_org_factor = 0.1
+				special_forces_cap = 0.2
+				naval_doctrine_cost_factor = -0.15
+				new_base_strike_mastery_gain_factor = 0.15
+				new_fleet_in_being_mastery_gain_factor = 0.15
+				new_convoy_raiding_mastery_gain_factor = 0.15
+				special_project_speed_factor = 0.12
+			}
+		}
+
+		UKR_blue_water_navy_11 = {		# 蓝水海军 状态 11：CD
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				naval_mines_damage_factor = 0.4
+				naval_doctrine_cost_factor = -0.15
+				new_base_strike_mastery_gain_factor = 0.15
+				new_fleet_in_being_mastery_gain_factor = 0.15
+				new_convoy_raiding_mastery_gain_factor = 0.15
+				special_project_speed_factor = 0.12
+			}
+		}
+
+		UKR_blue_water_navy_12 = {		# 蓝水海军 状态 12：ABC
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				modifier_army_sub_unit_marine_attack_factor = 0.1
+				modifier_army_sub_unit_marine_defence_factor = 0.1
+				modifier_army_sub_unit_marine_max_org_factor = 0.1
+				special_forces_cap = 0.2
+				naval_mines_damage_factor = 0.4
+			}
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+
+		UKR_blue_water_navy_13 = {		# 蓝水海军 状态 13：ABD
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				modifier_army_sub_unit_marine_attack_factor = 0.1
+				modifier_army_sub_unit_marine_defence_factor = 0.1
+				modifier_army_sub_unit_marine_max_org_factor = 0.1
+				special_forces_cap = 0.2
+				naval_doctrine_cost_factor = -0.15
+				new_base_strike_mastery_gain_factor = 0.15
+				new_fleet_in_being_mastery_gain_factor = 0.15
+				new_convoy_raiding_mastery_gain_factor = 0.15
+				special_project_speed_factor = 0.12
+			}
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+
+		UKR_blue_water_navy_14 = {		# 蓝水海军 状态 14：ACD
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				naval_mines_damage_factor = 0.4
+				naval_doctrine_cost_factor = -0.15
+				new_base_strike_mastery_gain_factor = 0.15
+				new_fleet_in_being_mastery_gain_factor = 0.15
+				new_convoy_raiding_mastery_gain_factor = 0.15
+				special_project_speed_factor = 0.12
+			}
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+
+		UKR_blue_water_navy_15 = {		# 蓝水海军 状态 15：BCD
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				modifier_army_sub_unit_marine_attack_factor = 0.1
+				modifier_army_sub_unit_marine_defence_factor = 0.1
+				modifier_army_sub_unit_marine_max_org_factor = 0.1
+				special_forces_cap = 0.2
+				naval_mines_damage_factor = 0.4
+				naval_doctrine_cost_factor = -0.15
+				new_base_strike_mastery_gain_factor = 0.15
+				new_fleet_in_being_mastery_gain_factor = 0.15
+				new_convoy_raiding_mastery_gain_factor = 0.15
+				special_project_speed_factor = 0.12
+			}
+		}
+
+		UKR_blue_water_navy_16 = {		# 蓝水海军 状态 16：ABCD
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_max_range_factor = 0.15
+				modifier_army_sub_unit_marine_attack_factor = 0.1
+				modifier_army_sub_unit_marine_defence_factor = 0.1
+				modifier_army_sub_unit_marine_max_org_factor = 0.1
+				special_forces_cap = 0.2
+				naval_mines_damage_factor = 0.4
+				naval_doctrine_cost_factor = -0.15
+				new_base_strike_mastery_gain_factor = 0.15
+				new_fleet_in_being_mastery_gain_factor = 0.15
+				new_convoy_raiding_mastery_gain_factor = 0.15
+				special_project_speed_factor = 0.12
+			}
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+
+# ===== 黑海渔业（追加链）=====
+
+		UKR_labour_reserves_idea = { # 国家后备队
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				conscription_factor = 0.05
+			}
+		}
+
+		UKR_reconstruction_decree_idea = { # 重建法令
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industry_repair_factor = 1.0
+				industry_free_repair_factor = 0.85
+			}
+		}
+
+		UKR_fourth_five_year_idea = { # 第四个五年计划
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+			}
+		}
+
+		UKR_fight_famine_idea = { # 对抗饥荒
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				monthly_population = 0.3
+			}
+		}
+
+		UKR_currency_reform_idea = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.1
+				stability_factor = 0.1
+			}
+		}
+
+		UKR_great_construction_idea = { # 改造自然
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				local_resources_factor = 0.3
+				production_speed_buildings_factor = 0.1
+			}
+		}
+
+		UKR_armor_breakthrough_idea = { # 装甲突破：特殊项目速度 +50%
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_armor
+			modifier = {
+				special_project_speed_factor = 0.50
+			}
+		}
+
+		UKR_soviet_legal_code_idea = { # 苏维埃法典
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				political_power_factor = 0.05
+			}
+		}
+
+
+		UKR_state_property_law_idea = { # 保护国家财产法
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				drift_defence_factor = 0.15
+				stability_factor = 0.1
+			}
+		}
+
+		UKR_judicial_system_idea = { # 完善的司法系统
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				stability_factor = 0.15
+			}
+		}
+
+		UKR_nkvd_idea = { # NKVD
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				subversive_activites_upkeep = -0.2
+				resistance_damage_to_garrison = -0.1
+				operative_slot = 1
+			}
+		}
+
+		UKR_state_security_idea = { # 国家安全委员会
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				resistance_damage_to_garrison_on_our_occupied_states = 0.1
+				boost_resistance_factor = 0.15
+			}
+		}
+
+		UKR_military_tribunal_idea = { # 军事法庭
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				army_org_factor = 0.05
+			}
+		}
+
+		UKR_chemical_industry_idea = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+
+		UKR_mic_idea = { # 军工复合体
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = -0.05
+				industrial_capacity_factory = 0.1
+			}
+		}
+
+		UKR_consumer_goods_idea = { # 保障生活消费品
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.15
+			}
+		}
+
+		UKR_abortion_legal_idea = { # 堕胎合法化
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				monthly_population = -0.1
+				conscription_factor = 0.08
+			}
+		}
+
+		UKR_resource_extraction_idea = { # 大规模资源开采
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				local_resources_factor = 0.25
+			}
+		}
+
+		UKR_conscription_law_idea = { # 普遍兵役法
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				conscription_factor = 0.1
+				war_support_factor = 0.05
+			}
+		}
+
+		UKR_martial_law_idea = { # 戒严法
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+
+		UKR_unity_idea = { # 团结的苏维埃
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				stability_weekly = 0.02
+			}
+		}
+
+		UKR_mourn_stalin_idea = { # 哀悼斯大林同志
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				stability_factor = -0.2
+				political_power_factor = -0.25
+			}
+		}
+
+		UKR_stalin_adherents_idea = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				communism_drift = 0.005
+			}
+		}
+
+		UKR_de_stalinization_idea = { # 去斯大林化
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				democratic_drift = 0.005
+			}
+		}
+
+		UKR_cost_cut_army_idea = { # 精简花费·装甲与飞机
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			equipment_bonus = {
+				light_tank_chassis = { build_cost_ic = -0.05 }
+				medium_tank_chassis = { build_cost_ic = -0.05 }
+				heavy_tank_chassis = { build_cost_ic = -0.05 }
+				fighter = { build_cost_ic = -0.05 }
+				cas = { build_cost_ic = -0.05 }
+				medium_plane_airframe = { build_cost_ic = -0.05 }
+			}
+		}
+
+		UKR_cost_cut_navy_idea = { # 精简花费·舰船
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			equipment_bonus = {
+				screen_ship = { build_cost_ic = -0.05 }
+				capital_ship = { build_cost_ic = -0.05 }
+				carrier = { build_cost_ic = -0.05 }
+				submarine = { build_cost_ic = -0.05 }
+			}
+		}
+
+		UKR_cost_cut_guns_idea = { # 精简花费·火炮与步枪
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			equipment_bonus = {
+				artillery_equipment = { build_cost_ic = -0.05 }
+				infantry_equipment = { build_cost_ic = -0.05 }
+			}
+		}
+
+		UKR_gko_idea = { # 国防委员会
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_national_security
+			modifier = {
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+				supply_consumption_factor = -0.1
+			}
+		}
+
+		UKR_wartime_tax_idea = { # 战时税
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = -0.3
+				industrial_capacity_factory = 0.1
+				war_support_factor = -0.05
+				stability_factor = -0.1
+			}
+		}
+
+		UKR_war_bonds_idea = { # 战时公债
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.3
+			}
+		}
+
+		UKR_evacuation_idea = { # 工厂东迁
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industry_free_repair_factor = 0.25
+				production_speed_industrial_complex_factor = 0.1
+			}
+		}
+
+
+
+
+
+
+
+		UKR_census_idea_2 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_agrarian_reform
+			modifier = {
+				monthly_population = 0.15
+			}
+		}
+
+		UKR_currency_reform_idea_2 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.05
+				industrial_capacity_factory = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				stability_factor = 0.1
+			}
+		}
+
+		UKR_currency_reform_idea_3 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = 0.05
+				industrial_capacity_factory = 0.15
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				stability_factor = 0.1
+			}
+		}
+
+
+
+
+
+
+		UKR_veteran_pension_idea = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				army_org_factor = 0.05
+				army_org_regain = 0.1
+				army_strength_factor = 0.05
+				experience_loss_factor = -0.1
+			}
+		}
+
+		UKR_labour_discipline_idea = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				production_speed_buildings_factor = 0.1
+				industry_repair_factor = -0.35
+				industry_free_repair_factor = 0.35
+			}
+		}
+
+		UKR_chemical_industry_idea_2 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				consumer_goods_factor = -0.1
+				local_building_slots_factor = 0.1
+				production_speed_industrial_complex_factor = 0.15
+			}
+		}
+
+		UKR_stalin_adherents_idea_2 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				communism_drift = 0.008
+			}
+		}
+
+		UKR_heroic_propaganda_idea_1 = { # 英雄主义宣传·战时（由「战争英雄」国策升级）：攻击/增员加强 + 战争支持
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				army_attack_factor = 0.10
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+				land_reinforce_rate = 0.08
+				war_support_factor = 0.05
+			}
+		}
+	}
+}

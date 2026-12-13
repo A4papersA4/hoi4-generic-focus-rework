@@ -1,0 +1,3106 @@
+focus_tree = {
+	id = UKR_focus
+	country = {
+		factor = 0
+		modifier = { add = 10 tag = UKR }
+	}
+	default = no
+	focus = {
+		id = UKR_holodomor_memory
+		icon = GFX_goal_generic_consumer_goods
+		x = 33
+		y = -1
+		cost = 2
+		completion_reward = {
+		add_political_power = 50
+		if = {
+			limit = { has_idea = UKR_famine_trauma }
+			swap_ideas = {
+				remove_idea = UKR_famine_trauma
+				add_idea = UKR_famine_trauma_1
+			}
+		}
+		else = {
+			add_ideas = UKR_famine_trauma_1
+		}
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_holodomor_aftermath
+		icon = GFX_focus_generic_welfare
+		x = 33
+		y = 0
+		prerequisite = { focus = UKR_holodomor_memory }
+		cost = 2
+		completion_reward = {
+			custom_effect_tooltip = UKR_holodomor_aftermath_tt
+			hidden_effect = {
+				if = {
+					limit = { has_idea = UKR_famine_trauma_1 }
+					swap_ideas = {
+						remove_idea = UKR_famine_trauma_1
+						add_idea = UKR_famine_trauma_2
+					}
+				}
+				else_if = {
+					limit = { has_idea = UKR_famine_trauma }
+					swap_ideas = {
+						remove_idea = UKR_famine_trauma
+						add_idea = UKR_famine_trauma_2
+					}
+				}
+				else_if = {
+					limit = { has_idea = UKR_famine_trauma_3 }
+					log = "UKR|holodomor_aftermath skipped: trauma already at level 3"
+				}
+				else = {
+					add_ideas = UKR_famine_trauma_2
+				}
+			}
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_holodomor_memorial
+		icon = GFX_goal_generic_national_unity
+		x = 34
+		y = 1
+		prerequisite = { focus = UKR_holodomor_aftermath }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = { limit = { state = 202 } add_dynamic_modifier = { modifier = UKR_kiev_monument_modifier } }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_history_education
+		icon = GFX_focus_generic_education
+		x = 32
+		y = 1
+		prerequisite = { focus = UKR_holodomor_aftermath }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_history_education_focus_tt
+			hidden_effect = {
+				if = {
+					limit = { has_idea = UKR_famine_trauma_2 }
+					swap_ideas = {
+						remove_idea = UKR_famine_trauma_2
+						add_idea = UKR_famine_trauma_3
+					}
+				}
+				else_if = {
+					limit = { has_idea = UKR_famine_trauma_1 }
+					swap_ideas = {
+						remove_idea = UKR_famine_trauma_1
+						add_idea = UKR_famine_trauma_3
+					}
+				}
+				else_if = {
+					limit = { has_idea = UKR_famine_trauma }
+					swap_ideas = {
+						remove_idea = UKR_famine_trauma
+						add_idea = UKR_famine_trauma_3
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							OR = {
+								has_idea = UKR_famine_trauma_3
+								has_idea = UKR_famine_memory
+							}
+						}
+					}
+					add_ideas = UKR_famine_trauma_3
+				}
+			}
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_restore_production
+		icon = GFX_goal_generic_production
+		x = 33
+		y = 2
+		prerequisite = { focus = UKR_history_education }
+		prerequisite = { focus = UKR_holodomor_memorial }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		if = { limit = { has_idea = UKR_famine_trauma_3 } remove_ideas = UKR_famine_trauma_3 }
+		else_if = { limit = { has_idea = UKR_famine_trauma_2 } remove_ideas = UKR_famine_trauma_2 }
+		else_if = { limit = { has_idea = UKR_famine_trauma_1 } remove_ideas = UKR_famine_trauma_1 }
+		else_if = { limit = { has_idea = UKR_famine_trauma } remove_ideas = UKR_famine_trauma }
+		if = {
+			limit = { NOT = { has_idea = UKR_famine_memory } }
+			add_ideas = UKR_famine_memory
+		}
+		}
+		ai_will_do = {
+			base = 6
+			modifier = { factor = 3  has_damaged_buildings = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_second_five_year_plan
+		icon = GFX_goal_generic_production
+		x = 33
+		y = 4
+		prerequisite = { focus = UKR_stalin_constitution }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_second_five_year_idea
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_collectivization
+		icon = GFX_focus_generic_agricultural_subsidies
+		x = 33
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_collectivization
+			add_to_variable = { UKR_col_factory = 0.10 tooltip = industrial_capacity_factory_tt }
+			add_to_variable = { UKR_col_efficiency_gain = -0.05 tooltip = production_factory_efficiency_gain_factor_tt }
+			add_to_variable = { UKR_col_retention = 0.05 tooltip = line_change_production_efficiency_factor_tt }
+			add_to_variable = { UKR_col_consumer_goods = 0.05 tooltip = consumer_goods_factor_tt }
+			hidden_effect = {
+				set_variable = { UKR_col_civil_build = 0 }
+				add_dynamic_modifier = { modifier = UKR_dm_collectivization }
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_state_farms
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 33
+		y = 6
+		prerequisite = { focus = UKR_collectivization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_state_farms
+			add_to_variable = { UKR_col_factory = 0.05 tooltip = industrial_capacity_factory_tt }
+			add_to_variable = { UKR_col_civil_build = 0.10 tooltip = production_speed_industrial_complex_factor_tt }
+			hidden_effect = {
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_agricultural_mechanization
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		x = 33
+		y = 7
+		prerequisite = { focus = UKR_state_farms }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_agricultural_mechanization
+			add_to_variable = { UKR_col_factory = 0.05 tooltip = industrial_capacity_factory_tt }
+			add_to_variable = { UKR_col_efficiency_gain = 0.05 tooltip = production_factory_efficiency_gain_factor_tt }
+			hidden_effect = {
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_irrigation
+		icon = GFX_focus_generic_farmland
+		x = 34
+		y = 8
+		prerequisite = { focus = UKR_agricultural_mechanization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_irrigation
+			add_to_variable = { UKR_col_civil_build = 0.05 tooltip = production_speed_industrial_complex_factor_tt }
+			add_to_variable = { UKR_col_consumer_goods = -0.05 tooltip = consumer_goods_factor_tt }
+			hidden_effect = {
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_cash_crops
+		icon = GFX_focus_generic_farmland
+		x = 32
+		y = 8
+		prerequisite = { focus = UKR_agricultural_mechanization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_cash_crops
+			add_to_variable = { UKR_col_consumer_goods = -0.10 tooltip = consumer_goods_factor_tt }
+			hidden_effect = {
+				force_update_dynamic_modifier = yes
+			}
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_kharkiv_tractor_plant
+		icon = GFX_goal_generic_production
+		x = 28
+		y = 8
+		prerequisite = { focus = UKR_agricultural_mechanization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		# 哈尔科夫全部 MIO 各 +1 规模
+		mio:UKR_malyshev_plant = { add_mio_size = 1 }
+		mio:UKR_kharkiv_design_bureau = { add_mio_size = 1 }
+		mio:UKR_kharkiv_tractor_plant = { add_mio_size = 1 }
+		mio:UKR_kharkiv_aviation_plant = { add_mio_size = 1 }
+		}
+		ai_will_do = {
+			base = 8
+		}
+
+	}
+	focus = {
+		id = UKR_dnipro_hydro
+		icon = GFX_focus_generic_hydroelectric_energy
+		x = 21
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		# 第聂伯水电站：原版 dam 建筑（省级，每省 1 座）
+		every_owned_state = {
+			limit = { state = 226 }
+			add_building_construction = {
+				type = dam
+				level = 1
+				instant_build = yes
+				province = { id = 11437 }
+			}
+		}
+		custom_effect_tooltip = {
+			localization_key = building_state_modifier|dam
+		}
+		}
+		ai_will_do = {
+			base = 8
+		}
+
+	}
+	focus = {
+		id = UKR_power_grid
+		icon = GFX_focus_generic_electrification
+		x = 19
+		y = 6
+		prerequisite = { focus = UKR_donbas_kryvyi_rih_railway }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		random_owned_controlled_state = {
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+		add_ideas = UKR_power_grid_idea
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_rural_electrification
+		icon = GFX_focus_generic_africa_infrastructure
+		x = 20
+		y = 7
+		prerequisite = { focus = UKR_dnipro_hydro }
+		prerequisite = { focus = UKR_power_grid }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_rural_electrification_idea
+		}
+		ai_will_do = {
+			base = 8
+		}
+
+	}
+	focus = {
+		id = UKR_power_expansion
+		icon = GFX_focus_generic_electrification
+		x = 20
+		y = 8
+		prerequisite = { focus = UKR_rural_electrification }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			add_building_construction = { type = energy_infrastructure level = 1 instant_build = yes }
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			add_building_construction = { type = energy_infrastructure level = 1 instant_build = yes }
+		}
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_kharkiv_tank_factory
+		icon = GFX_focus_generic_tank_production
+		x = 27
+		y = 9
+		prerequisite = { focus = UKR_kharkiv_tractor_plant }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		mio:UKR_malyshev_plant = { add_mio_size = 1 }
+		mio:UKR_kharkiv_design_bureau = { add_mio_size = 1 }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 3  has_war = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_kharkiv_aviation
+		icon = GFX_goal_generic_air_fighter
+		x = 29
+		y = 9
+		prerequisite = { focus = UKR_kharkiv_tractor_plant }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		mio:UKR_kharkiv_aviation_plant = { add_mio_size = 1 }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 3  has_war = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_donbas_kryvyi_rih_railway
+		icon = GFX_focus_generic_railroad
+		x = 19
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_timed_idea = { idea = UKR_railway_idea days = 200 }
+		build_railway = {
+			level = 2
+			build_only_on_allied = yes
+			start_province = 11437
+			target_province = 6474
+		}
+		every_owned_state = { limit = { state = 227 } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		every_owned_state = { limit = { state = 226 } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_port_expansion
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 41
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		random_owned_controlled_state = {
+			limit = { is_coastal = yes }
+			add_building_construction = { type = naval_base level = 1 instant_build = yes }
+			add_building_construction = { type = dockyard level = 1 instant_build = yes }
+		}
+		navy_experience = 10
+		}
+		ai_will_do = {
+			base = 3
+		}
+
+	}
+	focus = {
+		id = UKR_stalin_constitution
+		icon = GFX_focus_generic_soviet_politics
+		x = 33
+		y = 3
+		prerequisite = { focus = UKR_restore_production }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_stalin_constitution_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_black_sea_fleet
+		icon = GFX_goal_generic_navy_battleship
+		x = 39
+		y = 6
+		prerequisite = { focus = UKR_port_expansion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = { limit = { state = 197 } add_building_construction = { type = dockyard level = 1 instant_build = yes } }
+		navy_experience = 50
+		add_ideas = UKR_black_sea_fleet_idea
+		}
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 2  has_war = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_socialist_competition
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		x = 24
+		y = 6
+		prerequisite = { focus = UKR_collectivist_propaganda }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_socialist_competition_idea
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_collectivist_propaganda
+		icon = GFX_goal_generic_propaganda
+		x = 24
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		mutually_exclusive = { }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_collectivism_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_heroic_propaganda
+		icon = GFX_goal_generic_national_unity
+		x = 26
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		mutually_exclusive = { }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_heroic_propaganda_idea
+		add_war_support = 0.05
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_stakhanovite_movement
+		icon = GFX_focus_generic_workers
+		x = 26
+		y = 6
+		prerequisite = { focus = UKR_heroic_propaganda }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_stakhanovite_idea
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_population_growth
+		icon = GFX_focus_generic_workers
+		x = 24
+		y = 7
+		prerequisite = { focus = UKR_socialist_competition }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_population_growth_idea
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_war_heroes
+		icon = GFX_focus_generic_army_attack
+		x = 26
+		y = 7
+		prerequisite = { focus = UKR_stakhanovite_movement }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_war_heroes
+			add_ideas = UKR_heroic_propaganda_idea_1
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_disability_pension
+		icon = GFX_focus_generic_welfare
+		x = 36
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_disability_pension_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_veteran_pension
+		icon = GFX_focus_generic_welfare
+		x = 36
+		y = 6
+		prerequisite = { focus = UKR_disability_pension }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_veteran_pension
+		add_ideas = UKR_veteran_pension_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_brightest_future
+		icon = GFX_focus_generic_socialist_science
+		x = 25
+		y = 8
+		prerequisite = { focus = UKR_population_growth focus = UKR_war_heroes }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_brightest_future_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_labour_book
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		x = 37
+		y = 10
+		prerequisite = { focus = UKR_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_labour_book_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_labour_discipline
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		x = 37
+		y = 11
+		prerequisite = { focus = UKR_labour_book }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_labour_discipline
+		add_ideas = UKR_labour_discipline_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_black_sea_fishing
+		icon = GFX_goal_generic_consumer_goods
+		x = 43
+		y = 6
+		prerequisite = { focus = UKR_port_expansion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			set_variable = { UKR_fish_consumer_goods = -0.05 }
+			set_variable = { UKR_fish_naval_base = 0.05 }
+			set_variable = { UKR_fish_civ_build = 0 }
+			set_variable = { UKR_fish_convoy_cost = 0 }
+			add_dynamic_modifier = { modifier = UKR_dm_black_sea_fishing }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fish_start_tt
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_fish_cannery
+		icon = GFX_goal_generic_consumer_goods
+		x = 45
+		y = 7
+		prerequisite = { focus = UKR_black_sea_fishing }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			add_to_variable = { UKR_fish_consumer_goods = -0.10 }
+			add_to_variable = { UKR_fish_civ_build = 0.05 }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fish_cannery_tt
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_azov_base
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 41
+		y = 7
+		prerequisite = { focus = UKR_port_expansion }
+		prerequisite = { focus = UKR_black_sea_fleet }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = {
+			limit = { state = 245 }
+			add_building_construction = { type = naval_base level = 1 instant_build = yes }
+		}
+		navy_experience = 25
+		add_ideas = UKR_azov_base_idea
+		}
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 2  has_war = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_fishing_grounds
+		icon = GFX_focus_generic_worker_expansion
+		x = 43
+		y = 8
+		prerequisite = { focus = UKR_azov_base }
+		prerequisite = { focus = UKR_black_sea_fishing }
+		prerequisite = { focus = UKR_fish_cannery }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			add_to_variable = { UKR_fish_consumer_goods = -0.05 }
+			add_to_variable = { UKR_fish_convoy_cost = -0.15 }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fish_grounds_tt
+		}
+		ai_will_do = {
+			base = 8
+		}
+
+	}
+	focus = {
+		id = UKR_census_1937
+		icon = GFX_focus_generic_improve_the_administration
+		x = 31
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_census_idea
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_ukr_ssr_constitution
+		icon = GFX_focus_generic_worker_administration
+		x = 31
+		y = 4
+		prerequisite = { focus = UKR_stalin_constitution }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		if = {
+			limit = { has_idea = UKR_union_republic_status }
+			swap_ideas = {
+				remove_idea = UKR_union_republic_status
+				add_idea = UKR_union_republic_status_2
+			}
+		}
+		else_if = {
+			limit = { NOT = { has_idea = UKR_union_republic_status_3 } }
+			add_ideas = UKR_union_republic_status_2
+		}
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_third_five_year_plan
+		icon = GFX_focus_generic_stalinist_industry
+		x = 33
+		y = 9
+		prerequisite = { focus = UKR_cash_crops }
+		prerequisite = { focus = UKR_irrigation }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_timed_idea = { idea = UKR_third_five_year_idea days = 400 }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_khrushchev_rise
+		icon = GFX_goal_generic_political_pressure
+		x = 33
+		y = 10
+		prerequisite = { focus = UKR_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		# recruit_character 只能在 history/事件里用，国策里改为触发隐藏事件
+		country_event = { id = UKR_congress.3 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_census_1939
+		icon = GFX_focus_generic_improve_the_administration_2
+		x = 35
+		y = 10
+		prerequisite = { focus = UKR_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_census_1939
+		add_ideas = UKR_census_idea_2
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_west_ukraine
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 29
+		y = 10
+		prerequisite = { focus = UKR_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_state_core = 198
+		add_state_core = 199
+		add_state_core = 200
+		add_state_core = 201
+		add_state_core = 202
+		}
+		ai_will_do = {
+			base = 3
+		}
+
+	}
+	focus = {
+		id = UKR_west_collectivization
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 27
+		y = 11
+		prerequisite = { focus = UKR_bessarabia focus = UKR_west_ukraine }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+every_owned_state = { limit = { state = 198 } add_dynamic_modifier = { modifier = UKR_new_core_build_modifier } }
+every_owned_state = { limit = { state = 199 } add_dynamic_modifier = { modifier = UKR_new_core_build_modifier } }
+every_owned_state = { limit = { state = 200 } add_dynamic_modifier = { modifier = UKR_new_core_build_modifier } }
+every_owned_state = { limit = { state = 201 } add_dynamic_modifier = { modifier = UKR_new_core_build_modifier } }
+every_owned_state = { limit = { state = 202 } add_dynamic_modifier = { modifier = UKR_new_core_build_modifier } }
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_nationalization
+		icon = GFX_focus_generic_worker_administration
+		x = 29
+		y = 11
+		prerequisite = { focus = UKR_west_ukraine focus = UKR_bessarabia }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+every_owned_state = { limit = { state = 198 } add_dynamic_modifier = { modifier = UKR_new_core_resource_modifier } }
+every_owned_state = { limit = { state = 199 } add_dynamic_modifier = { modifier = UKR_new_core_resource_modifier } }
+every_owned_state = { limit = { state = 200 } add_dynamic_modifier = { modifier = UKR_new_core_resource_modifier } }
+every_owned_state = { limit = { state = 201 } add_dynamic_modifier = { modifier = UKR_new_core_resource_modifier } }
+every_owned_state = { limit = { state = 202 } add_dynamic_modifier = { modifier = UKR_new_core_resource_modifier } }
+every_owned_state = { limit = { state = 78 } add_dynamic_modifier = { modifier = UKR_new_core_resource_modifier } }
+every_owned_state = { limit = { state = 766 } add_dynamic_modifier = { modifier = UKR_new_core_resource_modifier } }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_build_west_ukraine
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 29
+		y = 12
+		prerequisite = { focus = UKR_west_collectivization }
+		prerequisite = { focus = UKR_nationalization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		# 西乌克兰各州（198/199/200/201/202）
+every_owned_state = { limit = { state = 198 } add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			add_extra_state_shared_building_slots = 2 }
+every_owned_state = { limit = { state = 199 } add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			add_extra_state_shared_building_slots = 2 }
+every_owned_state = { limit = { state = 200 } add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			add_extra_state_shared_building_slots = 2 }
+every_owned_state = { limit = { state = 201 } add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			add_extra_state_shared_building_slots = 2 }
+every_owned_state = { limit = { state = 202 } add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			add_extra_state_shared_building_slots = 2 }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_western_fortifications
+		icon = GFX_goal_generic_defence
+		x = 28
+		y = 13
+		prerequisite = { focus = UKR_build_bessarabia }
+		prerequisite = { focus = UKR_build_west_ukraine }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		# 与西方接壤的州修筑三级要塞（陆基）
+every_owned_state = { limit = { state = 198 } add_building_construction = { type = bunker level = 3 instant_build = yes } }
+every_owned_state = { limit = { state = 199 } add_building_construction = { type = bunker level = 3 instant_build = yes } }
+every_owned_state = { limit = { state = 200 } add_building_construction = { type = bunker level = 3 instant_build = yes } }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_soviet_german_trade
+		icon = GFX_focus_generic_arms_trade
+		x = 33
+		y = 11
+		prerequisite = { focus = UKR_khrushchev_rise }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_trade_export_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_bessarabia
+		icon = GFX_goal_generic_more_territorial_claims
+		x = 27
+		y = 10
+		prerequisite = { focus = UKR_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_state_core = 78
+		add_state_core = 766
+		}
+		ai_will_do = {
+			base = 3
+		}
+
+	}
+	focus = {
+		id = UKR_build_bessarabia
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 27
+		y = 12
+		prerequisite = { focus = UKR_west_collectivization focus = UKR_nationalization }
+		prerequisite = { focus = UKR_west_collectivization }
+		prerequisite = { focus = UKR_nationalization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		# 比萨拉比亚（78）与南比萨拉比亚（766）
+every_owned_state = { limit = { state = 78 } add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			add_extra_state_shared_building_slots = 2 }
+every_owned_state = { limit = { state = 766 } add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			add_extra_state_shared_building_slots = 2 }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_labour_reserves
+		icon = GFX_focus_generic_worker_expansion
+		x = 37
+		y = 12
+		prerequisite = { focus = UKR_labour_discipline }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_labour_reserves_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_inevitable_war
+		icon = GFX_goal_generic_major_war
+		x = 33
+		y = 12
+		prerequisite = { focus = UKR_soviet_german_trade }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_timed_idea = { idea = UKR_inevitable_war_idea days = 200 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_evacuation_council
+		icon = GFX_goal_generic_defence
+		x = 32
+		y = 13
+		prerequisite = { focus = UKR_inevitable_war }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_evacuation_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_gko
+		icon = GFX_goal_generic_political_pressure
+		x = 34
+		y = 13
+		prerequisite = { focus = UKR_inevitable_war }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_gko_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_mykolaiv_shipyard
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 39
+		y = 7
+		prerequisite = { focus = UKR_black_sea_fleet }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = {
+			limit = { state = 197 }
+			add_building_construction = { type = naval_base level = 1 instant_build = yes }
+			add_building_construction = { type = dockyard level = 2 instant_build = yes }
+		}
+		navy_experience = 25
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 2  has_war = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_blue_water_navy
+		icon = GFX_focus_generic_navy_battleship2
+		x = 39
+		y = 8
+		prerequisite = { focus = UKR_mykolaiv_shipyard }
+		prerequisite = { focus = UKR_azov_base }
+		cost = 5
+		available = { }
+		bypass = { }
+		
+		completion_reward = {
+			add_ideas = UKR_blue_water_navy_1
+		}
+		
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 2  has_war = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_wartime_tax
+		icon = GFX_focus_generic_money_for_equipment
+		x = 31
+		y = 14
+		prerequisite = { focus = UKR_evacuation_council }
+		prerequisite = { focus = UKR_gko }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_wartime_tax_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_war_bonds
+		icon = GFX_focus_generic_money_for_equipment
+		x = 33
+		y = 14
+		prerequisite = { focus = UKR_gko }
+		prerequisite = { focus = UKR_evacuation_council }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_war_bonds_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_reconstruction_decree
+		icon = GFX_goal_generic_construction
+		x = 35
+		y = 14
+		prerequisite = { focus = UKR_gko }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_timed_idea = { idea = UKR_reconstruction_decree_idea days = 180 }
+		}
+		ai_will_do = {
+			base = 6
+			modifier = { factor = 3  has_damaged_buildings = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_hard_won_peace
+		icon = GFX_goal_generic_national_unity
+		x = 33
+		y = 15
+		prerequisite = { focus = UKR_wartime_tax }
+		prerequisite = { focus = UKR_war_bonds }
+		prerequisite = { focus = UKR_reconstruction_decree }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_stability = 0.30
+		add_war_support = -0.10
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_resource_expansion
+		icon = GFX_focus_generic_coal_mining
+		x = 14
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		# 随机州勘探出资源（add_resource 需要州作用域，不能裸写在国家作用域）
+		random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			random_list = {
+				16 = { add_resource = { type = steel amount = 15 } }
+				17 = { add_resource = { type = steel amount = 24 } }
+				17 = { add_resource = { type = steel amount = 33 } }
+				17 = { add_resource = { type = steel amount = 42 } }
+				17 = { add_resource = { type = steel amount = 51 } }
+				16 = { add_resource = { type = steel amount = 60 } }
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			random_list = {
+				17 = { add_resource = { type = aluminium amount = 15 } }
+				17 = { add_resource = { type = aluminium amount = 30 } }
+				33 = { add_resource = { type = aluminium amount = 45 } }
+				33 = { add_resource = { type = aluminium amount = 60 } }
+			}
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			random_list = {
+				17 = { add_resource = { type = tungsten amount = 15 } }
+				17 = { add_resource = { type = tungsten amount = 30 } }
+				33 = { add_resource = { type = tungsten amount = 45 } }
+				33 = { add_resource = { type = tungsten amount = 60 } }
+			}
+		}
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_donbas_coal
+		icon = GFX_focus_generic_coal_mining
+		x = 17
+		y = 6
+		prerequisite = { focus = UKR_resource_expansion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = { limit = { state = 227 } add_resource = { type = coal amount = 36 } }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_kryvyi_rih_iron
+		icon = GFX_focus_generic_steel
+		x = 13
+		y = 6
+		prerequisite = { focus = UKR_resource_expansion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = { limit = { state = 226 } add_resource = { type = steel amount = 36 } }
+		}
+		ai_will_do = {
+			base = 8
+		}
+
+	}
+	focus = {
+		id = UKR_zaporizhzhia_steel
+		icon = GFX_focus_generic_steel_mill
+		x = 15
+		y = 6
+		prerequisite = { focus = UKR_resource_expansion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = { limit = { state = 226 } add_resource = { type = steel amount = 36 } }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_nikopol_manganese
+		icon = GFX_focus_generic_mineral_prospecting
+		x = 11
+		y = 6
+		prerequisite = { focus = UKR_resource_expansion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = { limit = { state = 226 } add_resource = { type = tungsten amount = 30 } }
+		}
+		ai_will_do = {
+			base = 8
+		}
+
+	}
+	focus = {
+		id = UKR_donbas_power
+		icon = GFX_focus_generic_coal_mining
+		x = 18
+		y = 7
+		prerequisite = { focus = UKR_donbas_coal }
+		prerequisite = { focus = UKR_power_grid }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = { limit = { state = 227 } add_dynamic_modifier = { modifier = UKR_donbas_power_modifier } }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_dnipro_shipping
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 43
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = { limit = { state = 203 } add_dynamic_modifier = { modifier = UKR_dnieper_rail_modifier } }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_kyiv_machine_building
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 30
+		y = 8
+		prerequisite = { focus = UKR_agricultural_mechanization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		# 基辅阿尔谢纳尔工厂 + 南方机械制造厂：规模 +1、经费 +300（原版写法 mio:<id> = { }）
+		mio:UKR_kyiv_arsenal = {
+			add_mio_size = 1
+			add_mio_funds = 300
+		}
+		mio:UKR_southern_machine_building = {
+			add_mio_size = 1
+			add_mio_funds = 300
+		}
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_un_seat
+		icon = GFX_goal_generic_major_alliance
+		x = 31
+		y = 16
+		prerequisite = { focus = UKR_hard_won_peace }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		if = {
+			limit = { has_idea = UKR_union_republic_status_2 }
+			swap_ideas = {
+				remove_idea = UKR_union_republic_status_2
+				add_idea = UKR_union_republic_status_3
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_union_republic_status }
+			swap_ideas = {
+				remove_idea = UKR_union_republic_status
+				add_idea = UKR_union_republic_status_3
+			}
+		}
+		else = {
+			add_ideas = UKR_union_republic_status_3
+		}
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_fourth_five_year_plan
+		icon = GFX_goal_generic_production2
+		x = 33
+		y = 16
+		prerequisite = { focus = UKR_hard_won_peace }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_timed_idea = { idea = UKR_fourth_five_year_idea days = 700 }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+
+	}
+	focus = {
+		id = UKR_t34
+		icon = GFX_goal_generic_build_tank
+		x = 31
+		y = 10
+		prerequisite = { focus = UKR_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		if = {
+			limit = { NOT = { has_tech = basic_medium_tank_chassis } }
+			set_technology = { basic_medium_tank_chassis = 1 }
+		}
+		mio:UKR_malyshev_plant = { add_mio_size = 1 }
+		mio:UKR_kharkiv_design_bureau = { add_mio_size = 1 }
+		add_timed_idea = { idea = UKR_armor_breakthrough_idea days = 365 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_offensive_strategy
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 39
+		y = 9
+		prerequisite = { focus = UKR_blue_water_navy }
+		cost = 5
+		available = { }
+		bypass = { }
+		
+		completion_reward = {
+		if = {
+			limit = { has_idea = UKR_blue_water_navy_1 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_1
+				add_idea = UKR_blue_water_navy_2
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_3 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_3
+				add_idea = UKR_blue_water_navy_6
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_4 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_4
+				add_idea = UKR_blue_water_navy_7
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_5 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_5
+				add_idea = UKR_blue_water_navy_8
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_9 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_9
+				add_idea = UKR_blue_water_navy_12
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_10 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_10
+				add_idea = UKR_blue_water_navy_13
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_11 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_11
+				add_idea = UKR_blue_water_navy_14
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_15 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_15
+				add_idea = UKR_blue_water_navy_16
+			}
+		}
+		else = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = UKR_blue_water_navy_1
+					add_idea = UKR_blue_water_navy_2
+				}
+			}
+		}
+		}
+		
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_naval_infantry
+		icon = GFX_goal_generic_special_forces
+		x = 41
+		y = 9
+		prerequisite = { focus = UKR_blue_water_navy }
+		cost = 5
+		available = { }
+		bypass = { }
+		
+		completion_reward = {
+		if = {
+			limit = { has_idea = UKR_blue_water_navy_1 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_1
+				add_idea = UKR_blue_water_navy_3
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_2 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_2
+				add_idea = UKR_blue_water_navy_6
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_4 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_4
+				add_idea = UKR_blue_water_navy_9
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_5 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_5
+				add_idea = UKR_blue_water_navy_10
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_7 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_7
+				add_idea = UKR_blue_water_navy_12
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_8 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_8
+				add_idea = UKR_blue_water_navy_13
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_11 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_11
+				add_idea = UKR_blue_water_navy_15
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_14 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_14
+				add_idea = UKR_blue_water_navy_16
+			}
+		}
+		else = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = UKR_blue_water_navy_1
+					add_idea = UKR_blue_water_navy_3
+				}
+			}
+		}
+		}
+		
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_mine_warfare
+		icon = GFX_goal_generic_navy_submarine
+		x = 43
+		y = 9
+		prerequisite = { focus = UKR_blue_water_navy }
+		cost = 5
+		available = { }
+		bypass = { }
+		
+		completion_reward = {
+		if = {
+			limit = { has_idea = UKR_blue_water_navy_1 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_1
+				add_idea = UKR_blue_water_navy_4
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_2 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_2
+				add_idea = UKR_blue_water_navy_7
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_3 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_3
+				add_idea = UKR_blue_water_navy_9
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_5 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_5
+				add_idea = UKR_blue_water_navy_11
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_6 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_6
+				add_idea = UKR_blue_water_navy_12
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_8 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_8
+				add_idea = UKR_blue_water_navy_14
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_10 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_10
+				add_idea = UKR_blue_water_navy_15
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_13 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_13
+				add_idea = UKR_blue_water_navy_16
+			}
+		}
+		else = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = UKR_blue_water_navy_1
+					add_idea = UKR_blue_water_navy_4
+				}
+			}
+		}
+		}
+		
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_naval_exercises
+		icon = GFX_goal_generic_navy_cruiser
+		x = 45
+		y = 9
+		prerequisite = { focus = UKR_blue_water_navy }
+		cost = 5
+		available = { }
+		bypass = { }
+		
+		completion_reward = {
+		if = {
+			limit = { has_idea = UKR_blue_water_navy_1 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_1
+				add_idea = UKR_blue_water_navy_5
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_2 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_2
+				add_idea = UKR_blue_water_navy_8
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_3 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_3
+				add_idea = UKR_blue_water_navy_10
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_4 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_4
+				add_idea = UKR_blue_water_navy_11
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_6 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_6
+				add_idea = UKR_blue_water_navy_13
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_7 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_7
+				add_idea = UKR_blue_water_navy_14
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_9 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_9
+				add_idea = UKR_blue_water_navy_15
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_blue_water_navy_12 }
+			swap_ideas = {
+				remove_idea = UKR_blue_water_navy_12
+				add_idea = UKR_blue_water_navy_16
+			}
+		}
+		else = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = UKR_blue_water_navy_1
+					add_idea = UKR_blue_water_navy_5
+				}
+			}
+		}
+		}
+		
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 2  has_war = yes }
+		}
+
+	}
+	focus = {
+		id = UKR_fight_famine
+		icon = GFX_focus_generic_farmland
+		x = 33
+		y = 17
+		prerequisite = { focus = UKR_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_timed_idea = { idea = UKR_fight_famine_idea days = 300 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_currency_reform
+		icon = GFX_focus_generic_improve_the_administration
+		x = 35
+		y = 17
+		prerequisite = { focus = UKR_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_currency_reform_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_end_rationing
+		icon = GFX_goal_generic_consumer_goods
+		x = 35
+		y = 18
+		prerequisite = { focus = UKR_currency_reform }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		if = {
+			limit = { has_idea = UKR_currency_reform_idea }
+			swap_ideas = {
+				remove_idea = UKR_currency_reform_idea
+				add_idea = UKR_currency_reform_idea_2
+			}
+		}
+		else = {
+			add_ideas = UKR_currency_reform_idea_2
+		}
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_great_construction
+		icon = GFX_focus_generic_hydroelectric_energy
+		x = 37
+		y = 17
+		prerequisite = { focus = UKR_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_great_construction_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_kolkhoz_merger
+		icon = GFX_focus_generic_farmland
+		x = 35
+		y = 19
+		prerequisite = { focus = UKR_end_rationing }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		if = {
+			limit = { has_idea = UKR_currency_reform_idea_2 }
+			swap_ideas = {
+				remove_idea = UKR_currency_reform_idea_2
+				add_idea = UKR_currency_reform_idea_3
+			}
+		}
+		else_if = {
+			limit = { has_idea = UKR_currency_reform_idea }
+			swap_ideas = {
+				remove_idea = UKR_currency_reform_idea
+				add_idea = UKR_currency_reform_idea_3
+			}
+		}
+		else = {
+			add_ideas = UKR_currency_reform_idea_3
+		}
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_crimea
+		icon = GFX_goal_generic_demand_territory
+		x = 31
+		y = 17
+		prerequisite = { focus = UKR_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_state_core = 137
+		add_state_claim = 137
+		hidden_effect = {
+			SOV = { country_event = { id = UKR_crimea.1 days = 3 } }
+		}
+		}
+		ai_will_do = {
+			base = 3
+		}
+
+	}
+	focus = {
+		id = UKR_kakhovka_hydro
+		icon = GFX_focus_generic_hydroelectric_energy
+		x = 37
+		y = 18
+		prerequisite = { focus = UKR_great_construction }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		every_owned_state = {
+			limit = { state = 196 }
+			add_building_construction = {
+				type = dam
+				level = 1
+				instant_build = yes
+				province = { id = 737 }
+			}
+		}
+		custom_effect_tooltip = {
+			localization_key = building_state_modifier|dam
+		}
+		}
+		ai_will_do = {
+			base = 8
+		}
+
+	}
+	focus = {
+		id = UKR_never_forget
+		icon = GFX_goal_generic_national_unity
+		x = 33
+		y = 18
+		prerequisite = { focus = UKR_fight_famine }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_war_support = 0.15
+		}
+		ai_will_do = {
+			base = 2
+		}
+
+	}
+	focus = {
+		id = UKR_academy_of_sciences
+		icon = GFX_focus_generic_university_1
+		x = 49
+		y = 5
+		prerequisite = { focus = UKR_second_five_year_plan }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_research_slot = 1
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_kyiv_polytechnic
+		icon = GFX_focus_generic_university_2
+		x = 47
+		y = 6
+		prerequisite = { focus = UKR_academy_of_sciences }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_kyiv_polytechnic_idea
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_kharkiv_polytechnic
+		icon = GFX_focus_generic_university_3
+		x = 49
+		y = 6
+		prerequisite = { focus = UKR_academy_of_sciences }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_kharkiv_polytechnic_idea
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_dnipro_polytechnic
+		icon = GFX_focus_generic_university_1
+		x = 51
+		y = 6
+		prerequisite = { focus = UKR_academy_of_sciences }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_dnipro_polytechnic_idea
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_socialist_science
+		icon = GFX_focus_generic_socialist_science
+		x = 49
+		y = 7
+		prerequisite = { focus = UKR_kyiv_polytechnic }
+		prerequisite = { focus = UKR_kharkiv_polytechnic }
+		prerequisite = { focus = UKR_dnipro_polytechnic }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_research_slot = 1
+		add_ideas = UKR_socialist_science_idea
+		}
+		ai_will_do = {
+			base = 4
+		}
+
+	}
+	focus = {
+		id = UKR_south_ukraine_development
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 21
+		y = -1
+		prerequisite = { focus = UKR_build_new_ukraine }
+		cost = 5
+		available = {
+					any_owned_state = {
+						is_owned_and_controlled_by = ROOT  OR = { state = 192 state = 196 state = 197 state = 226 state = 766 }
+					}
+		}
+		bypass = { }
+		completion_reward = {
+		UKR_dev_south = yes
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_west_ukraine_development
+		icon = GFX_focus_generic_africa_infrastructure
+		x = 17
+		y = -1
+		prerequisite = { focus = UKR_build_new_ukraine }
+		cost = 5
+		available = {
+					any_owned_state = {
+						is_owned_and_controlled_by = ROOT  OR = { state = 91 state = 93 state = 200 state = 199 state = 73 state = 80 }
+					}
+		}
+		bypass = { }
+		completion_reward = {
+		UKR_dev_west = yes
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_east_ukraine_development
+		icon = GFX_focus_generic_steel_mill
+		x = 15
+		y = -1
+		prerequisite = { focus = UKR_build_new_ukraine }
+		cost = 5
+		available = {
+					any_owned_state = {
+						is_owned_and_controlled_by = ROOT  OR = { state = 221 state = 227 state = 228 state = 259 }
+					}
+		}
+		bypass = { }
+		completion_reward = {
+		UKR_dev_east = yes
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_north_ukraine_development
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 23
+		y = -1
+		prerequisite = { focus = UKR_build_new_ukraine }
+		cost = 5
+		available = {
+					any_owned_state = {
+						is_owned_and_controlled_by = ROOT  OR = { state = 201 state = 225 state = 202 }
+					}
+		}
+		bypass = { }
+		completion_reward = {
+		UKR_dev_north = yes
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_central_ukraine_development
+		icon = GFX_focus_generic_resource_extraction
+		x = 19
+		y = -1
+		prerequisite = { focus = UKR_build_new_ukraine }
+		cost = 5
+		available = {
+					any_owned_state = {
+						is_owned_and_controlled_by = ROOT  OR = { state = 193 state = 203 state = 198 }
+					}
+		}
+		bypass = { }
+		completion_reward = {
+		UKR_dev_central = yes
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_build_new_ukraine
+		icon = GFX_goal_generic_construction
+		x = 19
+		y = -2
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_heavy_industry
+		icon = GFX_focus_generic_communist_industry
+		x = 18
+		y = 0
+		prerequisite = { focus = UKR_east_ukraine_development focus = UKR_west_ukraine_development focus = UKR_central_ukraine_development focus = UKR_south_ukraine_development focus = UKR_north_ukraine_development }
+		mutually_exclusive = { focus = UKR_light_industry }
+		cost = 1
+		available = { }
+		bypass = { }
+		completion_reward = {
+		random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			add_building_construction = { type = arms_factory level = 4 instant_build = yes }
+		}
+random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			add_building_construction = { type = arms_factory level = 4 instant_build = yes }
+		}
+random_owned_controlled_state = {
+			limit = { is_core_of = ROOT }
+			add_building_construction = { type = arms_factory level = 4 instant_build = yes }
+		}
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_light_industry
+		icon = GFX_goal_generic_production
+		x = 20
+		y = 0
+		prerequisite = { focus = UKR_north_ukraine_development focus = UKR_south_ukraine_development focus = UKR_central_ukraine_development focus = UKR_west_ukraine_development focus = UKR_east_ukraine_development }
+		mutually_exclusive = { focus = UKR_heavy_industry }
+		cost = 1
+		available = { }
+		bypass = { }
+		completion_reward = {
+		UKR_dev_any_small = yes
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_chemical_plant
+		icon = GFX_goal_generic_oil_refinery
+		x = 20
+		y = 1
+		prerequisite = { focus = UKR_light_industry }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_chemical_industry_idea
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_fertilizer_production
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 20
+		y = 2
+		prerequisite = { focus = UKR_chemical_plant }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_fertilizer_production
+		add_ideas = UKR_chemical_industry_idea_2
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_guns_and_rifles
+		icon = GFX_goal_generic_army_artillery
+		x = 18
+		y = 1
+		prerequisite = { focus = UKR_heavy_industry }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_cost_cut_guns_idea
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = UKR_tanks_and_aircraft
+		icon = GFX_focus_generic_army_tanks2
+		x = 16
+		y = 1
+		prerequisite = { focus = UKR_heavy_industry }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_cost_cut_army_idea
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = UKR_warships_and_guns
+		icon = GFX_focus_generic_large_navy
+		x = 14
+		y = 1
+		prerequisite = { focus = UKR_heavy_industry }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_cost_cut_navy_idea
+		}
+		ai_will_do = {
+			base = 1
+			modifier = { factor = 2  has_war = yes }
+		}
+		text_icon = ""
+	}
+	focus = {
+		id = UKR_textile_factory
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 22
+		y = 1
+		prerequisite = { focus = UKR_light_industry }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		UKR_dev_any_small = yes
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_machine_tools
+		icon = GFX_focus_generic_industrial_experts
+		x = 24
+		y = 1
+		prerequisite = { focus = UKR_light_industry }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_tech_bonus = { name = UKR_machine_tools_bonus  bonus = 0.5  uses = 3  category = industry }
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_precision_machinery
+		icon = GFX_focus_generic_industral_devlopment_bucket
+		x = 24
+		y = 2
+		prerequisite = { focus = UKR_machine_tools }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { add_tech_bonus = { name = UKR_machine_tools_bonus  bonus = 2  uses = 1  category = industry } }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_new_looms
+		icon = GFX_goal_generic_production2
+		x = 22
+		y = 2
+		prerequisite = { focus = UKR_textile_factory }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		UKR_dev_any_small = yes
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_military_industrial_complex
+		icon = GFX_focus_generic_stalinist_industry
+		x = 16
+		y = 2
+		prerequisite = { focus = UKR_warships_and_guns }
+		prerequisite = { focus = UKR_tanks_and_aircraft }
+		prerequisite = { focus = UKR_guns_and_rifles }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_mic_idea
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = UKR_consumer_goods_guarantee
+		icon = GFX_goal_generic_consumer_goods
+		x = 22
+		y = 3
+		prerequisite = { focus = UKR_fertilizer_production }
+		prerequisite = { focus = UKR_new_looms }
+		prerequisite = { focus = UKR_precision_machinery }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_consumer_goods_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_anti_abortion_law
+		icon = GFX_focus_generic_population_growth
+		x = 40
+		y = -1
+		prerequisite = { focus = UKR_soviet_legal_code }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			set_variable = { UKR_fp_monthly_population = 0.10 }
+			set_variable = { UKR_fp_conscription = 0 }
+			set_variable = { UKR_fp_consumer_goods = 0 }
+			set_variable = { UKR_fp_stability = 0 }
+			add_dynamic_modifier = { modifier = UKR_dm_family_planning }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fp_start_tt
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_maternity_subsidies
+		icon = GFX_focus_generic_population_growth
+		x = 38
+		y = 0
+		prerequisite = { focus = UKR_anti_abortion_law }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			add_to_variable = { UKR_fp_conscription = 0.03 }
+			add_to_variable = { UKR_fp_consumer_goods = 0.01 }
+			add_to_variable = { UKR_fp_stability = 0.05 }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fp_maternity_subsidies_tt
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_expand_maternity_hospitals
+		icon = GFX_focus_generic_population_growth
+		x = 40
+		y = 0
+		prerequisite = { focus = UKR_anti_abortion_law }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			add_to_variable = { UKR_fp_monthly_population = 0.05 }
+			add_to_variable = { UKR_fp_stability = 0.05 }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fp_expand_maternity_hospitals_tt
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_large_family_awards
+		icon = GFX_focus_generic_population_growth
+		x = 42
+		y = 0
+		prerequisite = { focus = UKR_anti_abortion_law }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			add_to_variable = { UKR_fp_monthly_population = 0.10 }
+			add_to_variable = { UKR_fp_consumer_goods = 0.01 }
+			add_to_variable = { UKR_fp_stability = 0.05 }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fp_large_family_awards_tt
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_childless_tax
+		icon = GFX_focus_generic_population_growth
+		x = 40
+		y = 1
+		prerequisite = { focus = UKR_maternity_subsidies }
+		prerequisite = { focus = UKR_expand_maternity_hospitals }
+		prerequisite = { focus = UKR_large_family_awards }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			add_to_variable = { UKR_fp_consumer_goods = -0.10 }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fp_childless_tax_tt
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_family_law
+		icon = GFX_focus_generic_population_growth
+		x = 40
+		y = 2
+		prerequisite = { focus = UKR_childless_tax }
+		cost = 3
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			add_to_variable = { UKR_fp_monthly_population = 0.03 }
+			add_to_variable = { UKR_fp_stability = 0.15 }
+			force_update_dynamic_modifier = yes
+		}
+		custom_effect_tooltip = UKR_fp_family_law_tt
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_soviet_legal_code
+		icon = GFX_focus_generic_develop_sulawesi
+		x = 45
+		y = -2
+		cost = 1
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_soviet_legal_code_idea
+		add_political_power = 100
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_soviet_judicial_system
+		icon = GFX_focus_generic_court
+		x = 44
+		y = -1
+		prerequisite = { focus = UKR_soviet_legal_code }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_judicial_system_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_universal_conscription_law
+		icon = GFX_goal_tfv_can_forced_quebec_conscription
+		x = 37
+		y = 13
+		prerequisite = { focus = UKR_labour_reserves }
+		prerequisite = { focus = UKR_inevitable_war }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_conscription_law_idea
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = UKR_martial_law
+		icon = GFX_focus_generic_court
+		x = 37
+		y = 14
+		prerequisite = { focus = UKR_universal_conscription_law }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_martial_law_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_state_property_law
+		icon = GFX_focus_generic_court
+		x = 42
+		y = -1
+		prerequisite = { focus = UKR_soviet_legal_code }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_state_property_law_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_abortion_legalized
+		icon = GFX_focus_generic_population_growth
+		x = 40
+		y = 3
+		prerequisite = { focus = UKR_family_law }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = {
+		hidden_effect = {
+			remove_dynamic_modifier = { modifier = UKR_dm_family_planning }
+		}
+		add_ideas = UKR_abortion_legal_idea
+		custom_effect_tooltip = UKR_fp_abortion_legalized_tt
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_postwar_welfare
+		icon = GFX_focus_generic_welfare
+		x = 39
+		y = 17
+		prerequisite = { focus = UKR_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_stability = 0.10
+		add_war_support = 0.10
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_russian_language_required
+		icon = GFX_focus_generic_education
+		x = 48
+		y = -1
+		prerequisite = { focus = UKR_soviet_legal_code }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_opinion_modifier = { target = SOV modifier = UKR_language_opinion }
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_beria
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 46
+		y = -1
+		prerequisite = { focus = UKR_soviet_legal_code }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_nkvd_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_military_tribunal
+		icon = GFX_focus_generic_national_security
+		x = 45
+		y = 0
+		prerequisite = { focus = UKR_soviet_judicial_system }
+		prerequisite = { focus = UKR_beria }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_military_tribunal_idea
+		}
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = UKR_state_security_committee
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 45
+		y = 1
+		prerequisite = { focus = UKR_military_tribunal }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_state_security_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_remember_stalin
+		icon = GFX_focus_generic_soviet_politics
+		x = 34
+		y = 20
+		prerequisite = { focus = UKR_kolkhoz_merger }
+		prerequisite = { focus = UKR_never_forget }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_timed_idea = { idea = UKR_mourn_stalin_idea days = 180 }
+		add_political_power = -100
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_pereyaslav_300
+		icon = GFX_goal_generic_national_unity
+		x = 31
+		y = 20
+		prerequisite = { focus = UKR_never_forget }
+		prerequisite = { focus = UKR_crimea }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_stability = 0.10
+		add_ideas = UKR_unity_idea
+		}
+		ai_will_do = {
+			base = 3
+		}
+	}
+	focus = {
+		id = UKR_khrushchev_government
+		icon = GFX_focus_generic_communist_industry
+		x = 35
+		y = 21
+		prerequisite = { focus = UKR_remember_stalin }
+		mutually_exclusive = { focus = UKR_anti_khrushchev_faction }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_de_stalinization_idea
+		add_popularity = { ideology = democratic popularity = 0.08 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_execute_beria
+		icon = GFX_goal_generic_propaganda
+		x = 36
+		y = 22
+		prerequisite = { focus = UKR_khrushchev_government }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_end_upa
+		icon = GFX_focus_generic_home_defense
+		x = 32
+		y = 22
+		prerequisite = { focus = UKR_khrushchev_government focus = UKR_anti_khrushchev_faction }
+		mutually_exclusive = { focus = UKR_contact_upa }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_warsaw_pact
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 34
+		y = 22
+		prerequisite = { focus = UKR_khrushchev_government }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_20th_congress
+		icon = GFX_goal_generic_political_pressure
+		x = 34
+		y = 23
+		prerequisite = { focus = UKR_warsaw_pact }
+		prerequisite = { focus = UKR_end_upa }
+		prerequisite = { focus = UKR_execute_beria }
+		prerequisite = { focus = UKR_de_stalinization }
+		prerequisite = { focus = UKR_stalins_mantle }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		country_event = { id = UKR_congress.1 days = 2 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_defeat_anti_party_group
+		icon = GFX_focus_generic_national_security
+		x = 34
+		y = 24
+		prerequisite = { focus = UKR_20th_congress }
+		mutually_exclusive = { }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_popularity = { ideology = communism popularity = -0.15 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_education_reform
+		icon = GFX_focus_generic_education
+		x = 49
+		y = 8
+		prerequisite = { focus = UKR_socialist_science }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_research_slot = 1
+		}
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = UKR_21st_congress
+		icon = GFX_goal_generic_propaganda
+		x = 34
+		y = 25
+		prerequisite = { focus = UKR_defeat_anti_party_group }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		country_event = { id = UKR_congress.2 days = 2 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_sixtiers_movement
+		icon = GFX_focus_generic_radio_communication
+		x = 36
+		y = 26
+		prerequisite = { focus = UKR_21st_congress }
+		mutually_exclusive = { focus = UKR_fight_for_brightest_future }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_anti_khrushchev_faction
+		icon = GFX_goal_generic_alliance
+		x = 33
+		y = 21
+		prerequisite = { focus = UKR_remember_stalin }
+		mutually_exclusive = { focus = UKR_khrushchev_government }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_stalin_adherents_idea
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_contact_upa
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 30
+		y = 22
+		prerequisite = { focus = UKR_anti_khrushchev_faction }
+		mutually_exclusive = { focus = UKR_end_upa }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_de_stalinization
+		icon = GFX_focus_generic_soviet_politics
+		x = 38
+		y = 22
+		prerequisite = { focus = UKR_khrushchev_government }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_popularity = { ideology = communism popularity = -0.10 }
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_stalins_mantle
+		icon = GFX_focus_generic_soviet_politics
+		x = 28
+		y = 22
+		prerequisite = { focus = UKR_anti_khrushchev_faction }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+			custom_effect_tooltip = UKR_ap_ukr_stalins_mantle
+		add_ideas = UKR_stalin_adherents_idea_2
+		}
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_fight_for_brightest_future
+		icon = GFX_focus_generic_socialist_science
+		x = 32
+		y = 26
+		prerequisite = { focus = UKR_21st_congress }
+		mutually_exclusive = { focus = UKR_sixtiers_movement }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = UKR_motherland_needs_resources
+		icon = GFX_focus_generic_resource_extraction
+		x = 14
+		y = 7
+		prerequisite = { focus = UKR_nikopol_manganese }
+		prerequisite = { focus = UKR_kryvyi_rih_iron }
+		prerequisite = { focus = UKR_zaporizhzhia_steel }
+		prerequisite = { focus = UKR_donbas_coal }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = {
+		add_ideas = UKR_resource_extraction_idea
+		random_list = {
+			34 = { random_owned_controlled_state = { limit = { is_core_of = ROOT } add_resource = { type = steel amount = 55 } } }
+			33 = { random_owned_controlled_state = { limit = { is_core_of = ROOT } add_resource = { type = aluminium amount = 55 } } }
+			33 = { random_owned_controlled_state = { limit = { is_core_of = ROOT } add_resource = { type = tungsten amount = 55 } } }
+		}
+		}
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+}

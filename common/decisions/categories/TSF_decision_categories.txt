@@ -1,0 +1,7 @@
+# 外高加索：国家代表色
+TSF_color_decisions = {
+	icon = GFX_decision_category_generic_political_actions
+	visible = {
+		original_tag = TSF
+	}
+}

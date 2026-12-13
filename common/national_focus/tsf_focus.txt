@@ -1,0 +1,1855 @@
+focus_tree = {
+	id = TSF_focus
+	country = {
+		factor = 0
+		modifier = { add = 10 tag = TSF }
+	}
+	default = no
+	focus = {
+		id = TSF_focus_start
+		icon = GFX_focus_generic_communist_industry
+		x = 30
+		y = 0
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_baku_oil
+		icon = GFX_goal_generic_oil_refinery
+		x = 28
+		y = 1
+		prerequisite = { focus = TSF_focus_start }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_raise_quotas
+		icon = GFX_focus_generic_communist_industry
+		x = 30
+		y = 1
+		prerequisite = { focus = TSF_focus_start }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_tbilisi_factory
+		icon = GFX_goal_generic_construction
+		x = 32
+		y = 1
+		prerequisite = { focus = TSF_focus_start }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_constitution_draft
+		icon = GFX_focus_generic_develop_sulawesi
+		x = 29
+		y = 2
+		prerequisite = { focus = TSF_baku_oil }
+		prerequisite = { focus = TSF_raise_quotas }
+		prerequisite = { focus = TSF_tbilisi_factory }
+		mutually_exclusive = { focus = TSF_strive_for_unity }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_first_moscow_trial
+		icon = GFX_focus_generic_national_security
+		x = 30
+		y = 3
+		prerequisite = { focus = TSF_constitution_draft focus = TSF_strive_for_unity }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_mobilize_nkvd
+		icon = GFX_focus_generic_national_security
+		x = 29
+		y = 4
+		prerequisite = { focus = TSF_first_moscow_trial }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = TSF_strive_for_unity
+		icon = GFX_goal_generic_alliance
+		x = 31
+		y = 2
+		prerequisite = { focus = TSF_baku_oil }
+		prerequisite = { focus = TSF_raise_quotas }
+		prerequisite = { focus = TSF_tbilisi_factory }
+		mutually_exclusive = { focus = TSF_constitution_draft }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_counter_anti_communism
+		icon = GFX_goal_generic_propaganda
+		x = 31
+		y = 4
+		prerequisite = { focus = TSF_first_moscow_trial }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_eighth_congress_of_soviets
+		icon = GFX_goal_generic_political_pressure
+		x = 30
+		y = 5
+		prerequisite = { focus = TSF_mobilize_nkvd }
+		prerequisite = { focus = TSF_counter_anti_communism }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_constitution_1936
+		icon = GFX_focus_generic_develop_sulawesi
+		x = 30
+		y = 6
+		prerequisite = { focus = TSF_eighth_congress_of_soviets }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_accept_reality
+		icon = GFX_goal_generic_production
+		x = 31
+		y = 7
+		prerequisite = { focus = TSF_constitution_1936 }
+		mutually_exclusive = { focus = TSF_united_caucasus }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_united_caucasus
+		icon = GFX_goal_generic_alliance
+		x = 29
+		y = 7
+		prerequisite = { focus = TSF_constitution_1936 }
+		mutually_exclusive = { focus = TSF_accept_reality }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_abolish_transcaucasian_committee
+		icon = GFX_goal_generic_production
+		x = 32
+		y = 8
+		prerequisite = { focus = TSF_accept_reality }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_census_1937
+		icon = GFX_focus_generic_population_growth
+		x = 28
+		y = 8
+		prerequisite = { focus = TSF_united_caucasus }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_new_constitution
+		icon = GFX_goal_generic_construction
+		x = 30
+		y = 8
+		prerequisite = { focus = TSF_united_caucasus }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_expand_purges
+		icon = GFX_focus_generic_national_security
+		x = 29
+		y = 10
+		prerequisite = { }
+		prerequisite = { }
+		prerequisite = { focus = TSF_second_moscow_trial }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_trial_of_tukhachevsky
+		icon = GFX_goal_generic_CAS
+		x = 28
+		y = 11
+		prerequisite = { focus = TSF_expand_purges }
+		prerequisite = { focus = TSF_expand_nkvd }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_supreme_soviet_election
+		icon = GFX_goal_generic_political_pressure
+		x = 29
+		y = 12
+		prerequisite = { }
+		prerequisite = { }
+		prerequisite = { focus = TSF_trial_of_tukhachevsky }
+		prerequisite = { }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_second_moscow_trial
+		icon = GFX_goal_generic_CAS
+		x = 29
+		y = 9
+		prerequisite = { focus = TSF_census_1937 }
+		prerequisite = { focus = TSF_new_constitution }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_deal_with_old_bolsheviks
+		icon = GFX_goal_generic_CAS
+		x = 30
+		y = 11
+		prerequisite = { }
+		prerequisite = { focus = TSF_expand_purges }
+		prerequisite = { focus = TSF_crush_trotskyists }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_third_moscow_trial
+		icon = GFX_goal_generic_CAS
+		x = 28
+		y = 13
+		prerequisite = { }
+		prerequisite = { }
+		prerequisite = { }
+		prerequisite = { }
+		prerequisite = { focus = TSF_trial_of_tukhachevsky }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_eighteenth_party_congress
+		icon = GFX_goal_generic_political_pressure
+		x = 30
+		y = 14
+		prerequisite = { }
+		prerequisite = { focus = TSF_deal_with_old_bolsheviks }
+		prerequisite = { focus = TSF_supreme_soviet_election }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_second_five_year_plan
+		icon = GFX_goal_generic_air_bomber
+		x = 18
+		y = 8
+		prerequisite = { focus = TSF_united_caucasus }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_crush_trotskyists
+		icon = GFX_goal_generic_air_bomber
+		x = 31
+		y = 10
+		prerequisite = { focus = TSF_second_moscow_trial }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_expand_nkvd
+		icon = GFX_focus_generic_national_security
+		x = 27
+		y = 10
+		prerequisite = { focus = TSF_second_moscow_trial }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_azerbaijan
+		icon = GFX_goal_generic_air_bomber
+		x = 13
+		y = 9
+		prerequisite = { focus = TSF_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_georgia
+		icon = GFX_goal_generic_air_bomber
+		x = 18
+		y = 9
+		prerequisite = { focus = TSF_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_armenia
+		icon = GFX_goal_generic_air_doctrine
+		x = 22
+		y = 9
+		prerequisite = { focus = TSF_second_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_deep_oil_drilling
+		icon = GFX_goal_generic_oil_refinery
+		x = 11
+		y = 10
+		prerequisite = { focus = TSF_azerbaijan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_expand_refineries
+		icon = GFX_focus_generic_offshore_oil_rig
+		x = 13
+		y = 10
+		prerequisite = { focus = TSF_azerbaijan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+		}
+	}
+	focus = {
+		id = TSF_steel_materials
+		icon = GFX_focus_generic_steel_mill
+		x = 17
+		y = 10
+		prerequisite = { focus = TSF_georgia }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_nonferrous_metallurgy
+		icon = GFX_focus_generic_steel_mill
+		x = 21
+		y = 10
+		prerequisite = { focus = TSF_armenia }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_cotton_farms
+		icon = GFX_focus_generic_farmland
+		x = 15
+		y = 10
+		prerequisite = { }
+		prerequisite = { focus = TSF_azerbaijan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_subtropical_produce
+		icon = GFX_focus_generic_agricultural_subsidies
+		x = 19
+		y = 10
+		prerequisite = { focus = TSF_georgia }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_grapes_tobacco_livestock
+		icon = GFX_focus_generic_farmland
+		x = 23
+		y = 10
+		prerequisite = { focus = TSF_armenia }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_campaign_against_religion
+		icon = GFX_goal_generic_propaganda
+		x = 33
+		y = 4
+		prerequisite = { }
+		prerequisite = { focus = TSF_first_moscow_trial }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_close_temples
+		icon = GFX_goal_generic_propaganda
+		x = 32
+		y = 5
+		prerequisite = { focus = TSF_campaign_against_religion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_third_five_year_plan
+		icon = GFX_goal_generic_air_doctrine
+		x = 18
+		y = 11
+		prerequisite = { focus = TSF_deep_oil_drilling }
+		prerequisite = { focus = TSF_expand_refineries }
+		prerequisite = { focus = TSF_cotton_farms }
+		prerequisite = { focus = TSF_steel_materials }
+		prerequisite = { focus = TSF_subtropical_produce }
+		prerequisite = { focus = TSF_nonferrous_metallurgy }
+		prerequisite = { focus = TSF_grapes_tobacco_livestock }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_blood_of_industry
+		icon = GFX_focus_generic_stalinist_industry
+		x = 16
+		y = 12
+		prerequisite = { focus = TSF_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_cotton_base
+		icon = GFX_focus_generic_farmland
+		x = 18
+		y = 12
+		prerequisite = { focus = TSF_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_defence_industry
+		icon = GFX_goal_generic_army_artillery
+		x = 20
+		y = 12
+		prerequisite = { focus = TSF_third_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_motherland_needs_oil
+		icon = GFX_focus_generic_offshore_oil_rig
+		x = 16
+		y = 14
+		prerequisite = { focus = TSF_blood_of_industry }
+		mutually_exclusive = { focus = TSF_motherland_needs_shells }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_motherland_needs_shells
+		icon = GFX_goal_generic_army_artillery
+		x = 20
+		y = 14
+		prerequisite = { focus = TSF_defence_industry }
+		mutually_exclusive = { focus = TSF_motherland_needs_oil }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_expand_textile_mills
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 18
+		y = 13
+		prerequisite = { focus = TSF_cotton_base }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_industrial_modernization
+		icon = GFX_focus_generic_stalinist_industry
+		x = 18
+		y = 15
+		prerequisite = { focus = TSF_motherland_needs_oil focus = TSF_motherland_needs_shells }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_placeholder
+		icon = GFX_goal_generic_air_doctrine
+		x = 80
+		y = 0
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_loyal_to_moscow
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 32
+		y = 3
+		prerequisite = { focus = TSF_strive_for_unity }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_dissolution
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 31
+		y = 9
+		prerequisite = { focus = TSF_abolish_transcaucasian_committee }
+		mutually_exclusive = { focus = TSF_request_join_rsfsr }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_request_join_rsfsr
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 33
+		y = 9
+		prerequisite = { focus = TSF_abolish_transcaucasian_committee }
+		mutually_exclusive = { focus = TSF_dissolution }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_expel_religious_figures
+		icon = GFX_focus_generic_court
+		x = 34
+		y = 5
+		prerequisite = { focus = TSF_campaign_against_religion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_beria
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 26
+		y = 11
+		prerequisite = { focus = TSF_expand_nkvd }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_soviet_relations
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 51
+		y = 4
+		prerequisite = { focus = TSF_loyal_to_moscow }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_cultural_exchange
+		icon = GFX_goal_generic_air_doctrine
+		x = 40
+		y = 5
+		prerequisite = { focus = TSF_soviet_relations }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_research_exchange
+		icon = GFX_goal_generic_air_fighter
+		x = 46
+		y = 5
+		prerequisite = { focus = TSF_soviet_relations }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_military_exchange
+		icon = GFX_goal_generic_air_fighter
+		x = 55
+		y = 5
+		prerequisite = { focus = TSF_soviet_relations }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = TSF_follow_supreme_soviet
+		icon = GFX_goal_generic_political_pressure
+		x = 63
+		y = 5
+		prerequisite = { focus = TSF_soviet_relations }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_strengthen_mountain_troops
+		icon = GFX_focus_generic_army_attack
+		x = 52
+		y = 6
+		prerequisite = { focus = TSF_military_exchange }
+		mutually_exclusive = { focus = TSF_expand_special_forces }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = TSF_expand_special_forces
+		icon = GFX_focus_generic_home_defense
+		x = 55
+		y = 6
+		prerequisite = { focus = TSF_military_exchange }
+		mutually_exclusive = { focus = TSF_strengthen_mountain_troops }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = TSF_promote_russian_language
+		icon = GFX_focus_generic_court
+		x = 39
+		y = 6
+		prerequisite = { focus = TSF_cultural_exchange }
+		mutually_exclusive = { focus = TSF_minority_protection }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_minority_protection
+		icon = GFX_goal_generic_air_fighter2
+		x = 41
+		y = 6
+		prerequisite = { focus = TSF_cultural_exchange }
+		mutually_exclusive = { focus = TSF_promote_russian_language }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_request_technical_support
+		icon = GFX_focus_generic_education
+		x = 45
+		y = 6
+		prerequisite = { focus = TSF_research_exchange }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_share_research
+		icon = GFX_focus_generic_socialist_science
+		x = 47
+		y = 6
+		prerequisite = { focus = TSF_research_exchange }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_new_academy_of_sciences
+		icon = GFX_focus_generic_socialist_science
+		x = 46
+		y = 7
+		prerequisite = { }
+		prerequisite = { focus = TSF_request_technical_support focus = TSF_share_research }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_new_textbooks
+		icon = GFX_focus_generic_education
+		x = 38
+		y = 7
+		prerequisite = { focus = TSF_promote_russian_language }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_respect_self_determination
+		icon = GFX_goal_generic_air_fighter2
+		x = 40
+		y = 7
+		prerequisite = { focus = TSF_minority_protection }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_revoke_deportation_order
+		icon = GFX_goal_generic_air_fighter2
+		x = 42
+		y = 7
+		prerequisite = { focus = TSF_minority_protection }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_russian_settlers
+		icon = GFX_goal_generic_air_fighter2
+		x = 37
+		y = 8
+		prerequisite = { focus = TSF_new_textbooks }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_mediate_ethnic_tensions
+		icon = GFX_goal_generic_air_fighter
+		x = 41
+		y = 8
+		prerequisite = { focus = TSF_respect_self_determination }
+		prerequisite = { focus = TSF_revoke_deportation_order }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_assimilation
+		icon = GFX_goal_generic_air_fighter
+		x = 39
+		y = 9
+		prerequisite = { }
+		prerequisite = { focus = TSF_minority_relocation }
+		prerequisite = { focus = TSF_russian_settlers focus = TSF_mediate_ethnic_tensions }
+		mutually_exclusive = { focus = TSF_suppress_resistance }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_suppress_resistance
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 41
+		y = 9
+		prerequisite = { focus = TSF_mediate_ethnic_tensions }
+		mutually_exclusive = { focus = TSF_assimilation }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_minority_relocation
+		icon = GFX_goal_generic_air_naval_bomber
+		x = 39
+		y = 8
+		prerequisite = { focus = TSF_new_textbooks }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_failed_unification
+		icon = GFX_goal_generic_air_naval_bomber
+		x = 41
+		y = 10
+		prerequisite = { focus = TSF_suppress_resistance }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_new_caucasus_committee
+		icon = GFX_goal_generic_air_naval_bomber
+		x = 41
+		y = 11
+		prerequisite = { focus = TSF_failed_unification }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_autonomous_districts
+		icon = GFX_goal_generic_air_naval_bomber
+		x = 39
+		y = 11
+		prerequisite = { focus = TSF_failed_unification }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_limited_autonomy
+		icon = GFX_goal_generic_air_production
+		x = 43
+		y = 11
+		prerequisite = { focus = TSF_failed_unification }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_petroleum_research
+		icon = GFX_goal_generic_air_production
+		x = 47
+		y = 8
+		prerequisite = { focus = TSF_share_research }
+		prerequisite = { focus = TSF_new_academy_of_sciences }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_university_expansion
+		icon = GFX_goal_generic_air_production
+		x = 45
+		y = 8
+		prerequisite = { focus = TSF_request_technical_support }
+		prerequisite = { focus = TSF_new_academy_of_sciences }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_geological_survey
+		icon = GFX_focus_generic_steel
+		x = 49
+		y = 8
+		prerequisite = { focus = TSF_new_academy_of_sciences }
+		prerequisite = { focus = TSF_heavy_excavation_equipment }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_resource_cities
+		icon = GFX_focus_generic_steel
+		x = 48
+		y = 9
+		prerequisite = { focus = TSF_petroleum_research }
+		prerequisite = { focus = TSF_geological_survey }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_socialist_science
+		icon = GFX_goal_generic_propaganda
+		x = 45
+		y = 10
+		prerequisite = { }
+		prerequisite = { focus = TSF_tbilisi_university }
+		prerequisite = { focus = TSF_yerevan_university }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_border_troops
+		icon = GFX_focus_generic_army_attack
+		x = 58
+		y = 6
+		prerequisite = { focus = TSF_military_exchange }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = TSF_reconnaissance_company
+		icon = GFX_focus_generic_home_defense
+		x = 57
+		y = 7
+		prerequisite = { focus = TSF_border_troops }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_mountain_training
+		icon = GFX_goal_generic_air_production
+		x = 51
+		y = 7
+		prerequisite = { focus = TSF_strengthen_mountain_troops }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = TSF_jungle_training
+		icon = GFX_goal_generic_alliance
+		x = 53
+		y = 7
+		prerequisite = { focus = TSF_strengthen_mountain_troops }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_shock_troops
+		icon = GFX_goal_generic_alliance
+		x = 55
+		y = 7
+		prerequisite = { focus = TSF_expand_special_forces }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_upgrade_communications
+		icon = GFX_focus_generic_air_research_boost
+		x = 59
+		y = 7
+		prerequisite = { focus = TSF_border_troops }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_homeland_defence
+		icon = GFX_goal_generic_alliance
+		x = 58
+		y = 8
+		prerequisite = { focus = TSF_reconnaissance_company }
+		prerequisite = { focus = TSF_upgrade_communications }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_annihilation_warfare
+		icon = GFX_goal_generic_alliance
+		x = 52
+		y = 8
+		prerequisite = { focus = TSF_mountain_training focus = TSF_jungle_training focus = TSF_shock_troops }
+		mutually_exclusive = { focus = TSF_guerrilla_warfare }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_guerrilla_warfare
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 54
+		y = 8
+		prerequisite = { focus = TSF_shock_troops focus = TSF_jungle_training focus = TSF_mountain_training }
+		mutually_exclusive = { focus = TSF_annihilation_warfare }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = TSF_defend_the_homeland
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 55
+		y = 9
+		prerequisite = { focus = TSF_guerrilla_warfare focus = TSF_annihilation_warfare }
+		prerequisite = { focus = TSF_homeland_defence }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_atheist_propaganda
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 33
+		y = 6
+		prerequisite = { focus = TSF_close_temples }
+		prerequisite = { focus = TSF_expel_religious_figures }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_do_svidaniya
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 33
+		y = 10
+		prerequisite = { focus = TSF_request_join_rsfsr }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_heavy_excavation_equipment
+		icon = GFX_focus_generic_coal_mining
+		x = 49
+		y = 6
+		prerequisite = { focus = TSF_research_exchange }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_expand_nkvd_internal
+		icon = GFX_goal_generic_amphibious_assault
+		x = 61
+		y = 6
+		prerequisite = { focus = TSF_follow_supreme_soviet }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_train_spies
+		icon = GFX_goal_generic_amphibious_assault
+		x = 63
+		y = 6
+		prerequisite = { focus = TSF_follow_supreme_soviet }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_hunt_foreign_spies
+		icon = GFX_goal_generic_amphibious_assault
+		x = 65
+		y = 6
+		prerequisite = { focus = TSF_follow_supreme_soviet }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_expand_security_organs
+		icon = GFX_goal_generic_amphibious_assault
+		x = 64
+		y = 7
+		prerequisite = { focus = TSF_train_spies }
+		prerequisite = { focus = TSF_hunt_foreign_spies }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_crush_counter_revolution
+		icon = GFX_goal_generic_army_artillery2
+		x = 62
+		y = 7
+		prerequisite = { focus = TSF_expand_nkvd_internal }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_security_of_the_federation
+		icon = GFX_goal_generic_army_artillery2
+		x = 63
+		y = 8
+		prerequisite = { focus = TSF_crush_counter_revolution }
+		prerequisite = { focus = TSF_expand_security_organs }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_tbilisi_university
+		icon = GFX_goal_generic_army_artillery2
+		x = 44
+		y = 9
+		prerequisite = { focus = TSF_university_expansion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_yerevan_university
+		icon = GFX_goal_generic_army_artillery2
+		x = 46
+		y = 9
+		prerequisite = { focus = TSF_university_expansion }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_purge_the_right
+		icon = GFX_goal_generic_army_artillery
+		x = 28
+		y = 15
+		prerequisite = { focus = TSF_third_moscow_trial }
+		prerequisite = { focus = TSF_eighteenth_party_congress }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_operation_duck
+		icon = GFX_goal_generic_army_artillery
+		x = 26
+		y = 16
+		prerequisite = { focus = TSF_purge_the_right }
+		prerequisite = { focus = TSF_beria }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_follow_stalins_footsteps
+		icon = GFX_focus_generic_soviet_politics
+		x = 30
+		y = 16
+		prerequisite = { focus = TSF_purge_the_right }
+		prerequisite = { focus = TSF_eighteenth_party_congress }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_ensure_government_loyalty
+		icon = GFX_goal_generic_army_doctrines
+		x = 31
+		y = 12
+		prerequisite = { focus = TSF_deal_with_old_bolsheviks }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_mine_rare_metals
+		icon = GFX_focus_generic_resource_extraction
+		x = 16
+		y = 17
+		prerequisite = { }
+		prerequisite = { }
+		prerequisite = { }
+		prerequisite = { focus = TSF_motherland_needs_metal focus = TSF_advanced_equipment }
+		mutually_exclusive = { focus = TSF_expand_mobilization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_advanced_equipment
+		icon = GFX_goal_generic_army_doctrines
+		x = 18
+		y = 16
+		prerequisite = { focus = TSF_industrial_modernization }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_motherland_needs_metal
+		icon = GFX_focus_generic_resource_extraction
+		x = 16
+		y = 15
+		prerequisite = { focus = TSF_motherland_needs_oil }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_motherland_needs_soldiers
+		icon = GFX_goal_tfv_can_forced_quebec_conscription
+		x = 20
+		y = 15
+		prerequisite = { focus = TSF_motherland_needs_shells }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_expand_mobilization
+		icon = GFX_goal_tfv_can_forced_quebec_conscription
+		x = 20
+		y = 17
+		prerequisite = { focus = TSF_motherland_needs_soldiers }
+		mutually_exclusive = { focus = TSF_mine_rare_metals }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+			modifier = { factor = 3  has_war = yes }
+		}
+	}
+	focus = {
+		id = TSF_fourth_five_year_plan
+		icon = GFX_goal_generic_army_doctrines
+		x = 24
+		y = 18
+		prerequisite = { focus = TSF_mine_rare_metals focus = TSF_expand_mobilization }
+		prerequisite = { }
+		prerequisite = { focus = TSF_little_father }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_warsaw_economic_agreement
+		icon = GFX_goal_generic_army_doctrines
+		x = 24
+		y = 20
+		prerequisite = { focus = TSF_comecon }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_comecon
+		icon = GFX_goal_generic_army_motorized
+		x = 24
+		y = 19
+		prerequisite = { focus = TSF_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_transform_nature
+		icon = GFX_focus_generic_hydroelectric_energy
+		x = 26
+		y = 19
+		prerequisite = { focus = TSF_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_little_father
+		icon = GFX_focus_generic_soviet_politics
+		x = 30
+		y = 17
+		prerequisite = { focus = TSF_follow_stalins_footsteps }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_missile_base
+		icon = GFX_focus_generic_air_research_boost
+		x = 28
+		y = 19
+		prerequisite = { focus = TSF_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_socialist_construction
+		icon = GFX_goal_generic_army_motorized
+		x = 32
+		y = 17
+		prerequisite = { focus = TSF_follow_stalins_footsteps }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_terror_of_capitalism
+		icon = GFX_focus_generic_radio_communication
+		x = 28
+		y = 17
+		prerequisite = { focus = TSF_purge_the_right }
+		prerequisite = { focus = TSF_follow_stalins_footsteps }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_arteries_of_industry
+		icon = GFX_goal_generic_army_motorized
+		x = 22
+		y = 19
+		prerequisite = { focus = TSF_fourth_five_year_plan }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 8
+			modifier = { factor = 1.5  date < 1940.1.1 }
+		}
+	}
+	focus = {
+		id = TSF_socialist_vanguard
+		icon = GFX_focus_generic_radio_communication
+		x = 31
+		y = 18
+		prerequisite = { focus = TSF_little_father }
+		prerequisite = { focus = TSF_socialist_construction }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_economic_reform
+		icon = GFX_goal_generic_consumer_goods
+		x = 32
+		y = 19
+		prerequisite = { focus = TSF_socialist_construction }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_end_rationing
+		icon = GFX_goal_generic_consumer_goods
+		x = 32
+		y = 20
+		prerequisite = { focus = TSF_economic_reform }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+	focus = {
+		id = TSF_merge_kolkhozy
+		icon = GFX_goal_generic_army_motorized
+		x = 33
+		y = 18
+		prerequisite = { focus = TSF_socialist_construction }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 4
+		}
+	}
+	focus = {
+		id = TSF_closer_to_moscow
+		icon = GFX_goal_generic_army_tanks
+		x = 51
+		y = 5
+		prerequisite = { focus = TSF_soviet_relations }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = {
+			base = 2
+		}
+	}
+}

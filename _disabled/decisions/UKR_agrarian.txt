@@ -1,0 +1,83 @@
+####################################################################
+# 农业改革（任务型决议 / mission）
+# 开局自动倒计时 720 天；农业精神升到三级 = 完成；超时 = 失败
+####################################################################
+
+UKR_agrarian_reform = {
+
+	UKR_agri_reform_mission = {
+		icon = GFX_decision_generic_construction
+		allowed = { original_tag = UKR }
+
+		# 原版 mission 的标准写法（参考 AFG_radical_students_countdown）：
+		# available = 目标已达成；activation = 目标尚未达成 -> 自动开始倒计时
+		available = { has_country_flag = UKR_agri_reform_done }
+		activation = { NOT = { has_country_flag = UKR_agri_reform_done } }
+
+		days_mission_timeout = 720
+		fire_only_once = yes
+		is_good = yes
+
+		complete_effect = {
+			set_country_flag = UKR_agri_reform_done
+			add_timed_idea = {
+				idea = UKR_agri_success_idea
+				days = 365
+			}
+			add_political_power = 50
+		}
+
+		timeout_effect = {
+			set_country_flag = UKR_agri_reform_failed
+			add_ideas = UKR_agri_failure_idea
+			add_stability = -0.05
+		}
+	}
+
+	# ---------- 延长改革期限（给任务倒计时加天数）----------
+	UKR_agri_extend = {
+		icon = generic_construction
+		allowed = { tag = UKR }
+		visible = {
+			NOT = { has_country_flag = UKR_agri_reform_done }
+			NOT = { has_country_flag = UKR_agri_reform_failed }
+		}
+		available = {
+			has_political_power > 74
+			check_variable = { var = UKR_agri_extend value = 2 compare = less_than }
+		}
+		cost = 75
+		days_re_enable = 180
+		effect = {
+			add_days_mission_timeout = {
+				mission = UKR_agri_reform_mission
+				days = 180
+			}
+			add_to_variable = { UKR_agri_extend = 1 }
+			add_stability = -0.02
+		}
+		custom_effect_tooltip = UKR_agri_extend_tt
+		ai_will_do = { base = 4 }
+	}
+
+	# ---------- 失败后：收拾残局 ----------
+	UKR_agri_recover = {
+		icon = generic_civil_support
+		allowed = { tag = UKR }
+		visible = {
+			has_idea = UKR_agri_failure_idea
+		}
+		available = {
+			has_political_power > 149
+		}
+		cost = 150
+		days_remove = 365
+		complete_effect = {
+			remove_ideas = UKR_agri_failure_idea
+			clr_country_flag = UKR_agri_reform_failed
+			add_stability = 0.03
+		}
+		custom_effect_tooltip = UKR_agri_recover_tt
+		ai_will_do = { base = 3 }
+	}
+}

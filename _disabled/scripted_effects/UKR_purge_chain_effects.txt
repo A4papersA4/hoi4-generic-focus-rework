@@ -1,0 +1,24 @@
+# 已缓存：大清洗/伤痕移除效果（从未被任何事件、国策、决议调用）
+# 配套精神见 _disabled/ideas/UKR_purge_chain.txt
+UKR_rehabilitate_officers_effect = {
+	if = {
+		limit = {
+			has_idea = UKR_army_purge_idea
+			check_variable = { var = UKR_cadre_pool value = 6 compare = greater_than_or_equals }
+		}
+		remove_ideas = UKR_army_purge_idea
+		add_ideas = UKR_rehabilitated_officers
+	}
+}
+UKR_close_party_transition_effect = {
+	if = {
+		limit = { has_idea = UKR_party_line_choice_idea }
+		remove_ideas = UKR_party_line_choice_idea
+	}
+	add_ideas = UKR_party_purge_idea
+
+	# 大清洗收口：这一轮真的被清洗掉的人
+	# 巴利茨基（内务人民委员，1937 年被清洗）、科西奥尔（第一书记，1939 年被清洗）
+	set_country_flag = UKR_purged_balytsky
+	set_country_flag = UKR_purged_kosior
+}

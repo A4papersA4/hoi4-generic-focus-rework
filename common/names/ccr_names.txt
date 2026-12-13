@@ -1,0 +1,77 @@
+##############################################################################
+# common_country_change — 随机角色名字池
+#
+# 用途：TSF（外高加索苏维埃联邦社会主义共和国）是本 mod 新增 tag，
+#      原版 common/names/00_names.txt 里没有它的池子，导致开局随机角色
+#      生成失败并刷出：
+#        Failed to generate a name for a character of origins ...
+#      这里补齐一份外高加索（格鲁吉亚 / 亚美尼亚 / 阿塞拜疆）混合名字池。
+#
+# 取词来源：原版 00_names.txt 的 GEO / ARM / AZR 三个块，
+#          只取其中纯 ASCII 拼写，避免把原文件里的非 ASCII 字符读错带进来。
+# 结构对齐最近的邻国 GEO / ARM：male/female 各给 names，surnames 与 callsigns 放 tag 层。
+# 本文件只新增 TSF 一个键，不覆盖原版任何已存在的 tag。
+##############################################################################
+
+TSF = {
+	male = {
+		names = {
+			# Georgian
+			Aleksandre Avtandil Besarion Butchu Datiko Davit Egnate Evgeni Filipp Giorgi Grigol
+			Gulichino Iakob Ioseb Iosef Irakli Kalenike Kale Karlo Lavrenti Mikheil Niko Nikoloz
+			Noe Pavel Polikarp Kandid Radjeb Shalva Semon Sergo Silibistro Tamaz Varlam Valiko Zurab
+			# Armenian
+			Adroushan Agheksanter Alex Anag Anania Aramazt Aram Aran Ararad Ari Arman Asbourag
+			Askanaz Avetik Avetis Artashes Barkev Dajad Erik Garegin Ghougas Gomidas Gor Hamo
+			Harutiun Hayk Hovhannes Khoren Krikor Magar Malkhas Markar Mikaiel Mouron Movses Narek
+			Nbad Norayr Nshan Parsegh Pertag Samvel Sarhad Sasoun Serj Set Serop Sirak Sirakan
+			Soukias Teotig Tevan Tigran Vahe Vanagan Varos Zaven Yeghishe
+			# Azerbaijani
+			Abbas Abdulla Ahmad Akif Ali Alibala Arif Anar Azer Bakhtiyar Baysangur Chingiz Dadash
+			Davud Elnur Elshan Farrukh Farhad Gafur Gasym Geray Hamid Hasan Heydar Ibrahim Ikhtiyar
+			Ilkin Isgandar Ismayil Jafar Javad Javid Jeyhun Kamal Kamran Kanan Latif Mabud Mahmud
+			Maharram Mammad Manaf Mirkhalyg Mukhtar Murad Musa Mustafa Nadir Nariman Nazim Niftaly
+			Orkhan Osman Rasim Rasul Rauf Said Sabir Samad Sarkhan Tofig Toghrul Vagif Yusif Yunus
+			Ziya Zakariyya
+		}
+	}
+	female = {
+		names = {
+			# Georgian
+			Alexandra Ana Ekaterine Ketevan Kato Kristine Ladia Manana Mariam Mariko Maia Marta
+			Nana Natela Natia Nina Nino Sephora Tamar
+			# Armenian
+			Anna Anahit Ani Elen Mane Mary Milena Nare
+			# Azerbaijani
+			Aida Almaz Amina Aydan Ayna Dilbar Dostu Fatima Farida Firuza Humay Jamila Khadija
+			Khuraman Lamiya Leman Leyla Madina Matanat Naila Nargiz Nigar Nazrin Rana Rahila Saadat
+			Sabina Sakina Saida Sevda Sevinj Shafa Shams Solmaz Tomiris Tutu Vajiha Zhala
+		}
+	}
+	surnames = {
+		# Georgian
+		Abkhazivili Amilakhvari Amirejibi Bagration Berdzenishvili Beria Beridze Bolkvadze
+		Charkviani Chkheidze Cherkezishvili Chikovani Dzjughasjvili Eliava Eristavi Galogre
+		Gegechkori Geladze Gelashvili Giorgadze Jaqeli Jibladze Jolbordi Jugheli Kapanadze
+		Kartvelishvili Kavtaradze Koreneva Kvaratskhelia Kvinitadze Lapachi Lomidze
+		Lordkipanidze Machabeli Makharadze Mdivani Megrelishvili Molodini Mukhrani Ninoshvili
+		Nozadze Orbeli Ordzhonikidze Prangishvili Ramishvili Sharashidze Shermadini Sivisive
+		Somkhishivili Surameli Svanidze Tsereteli Tsiklauri Zhordania
+		# Armenian
+		Aharonian Adontz Arshakuni Artashesian Assarian Aviet Azatyan Babaian Babalian Bagratuni
+		Bakunts Banaian Boshian Boyajian Esmerian Gamburyan Gamerikian Hakobjanian Hintlian
+		Ishkhanian Kajaznuni Kasabian Kasparian Khachatourian Khatisan Khorenatsi Krikorian
+		Mamikonian Manoogian Manvelian Markarian Minassian Mirzoyan Narcessian Nzhdeh Ohanjanyan
+		Pashayan Petrosian Pilosyan Rodnoian Sahakyan Samuelian Sarian Sasounyan Seropian
+		Shirakatsi Shiraz Skendarian Suzmeyan Tatiossian Tigranyan Tovmasian Tumanian Yeghiayan
+		Yerevanian Zakaryan Zornakyan
+		# Azerbaijani
+		Abbasli Agharzayev Ahmadzada Akhundzada Alizada Alibeyli Arablinski Arifoghlu Bayramli
+		Baghirzada Bakikhanov Chilingirzada Dadashov Feyzullayev Genceli Hamidli Hasanzada
+		Hajibeyli Hajinski Ibrahimli Ildirim Imanov Isparzada Garabeyli Garakhanov Garayev Gayibov
+		Jabbarli Javadov Mammadbeyli Mammadli Maharramov Mehmandarov Mirza Muradkhanli Muradli
+		Narimanov Narimanbeyli Oghuz Rajabli Sadighli Seyidzada Sharifov Shikhlinski Tofigzada
+		Topchubashov Velikhanli
+	}
+	callsigns = { Absheron Ararat Aragats Baku Borchali Caspian Elbrus Erevan Gartal Karabakh Kazbek Kura Kurukh Nakhchivan Ordubad Sabail Sevan Shahin Talysh Tbilisi Ulduz }
+}

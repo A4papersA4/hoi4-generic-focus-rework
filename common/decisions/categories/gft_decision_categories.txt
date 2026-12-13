@@ -1,0 +1,25 @@
+# HOI4 1.14+ 起，决议分类必须在 common/decisions/categories/ 下单独定义，
+# 否则 common/decisions/*.txt 里同名块里的决议不会出现在界面上。
+
+gft_resource_category = {
+	icon = generic_construction
+	allowed = {
+		has_completed_focus = gft_resource_extraction_plan
+	}
+	visible = {
+		has_completed_focus = gft_resource_extraction_plan
+	}
+	priority = 100
+}
+
+gft_education_category = {
+	icon = generic_research
+	allowed = {
+		has_completed_focus = gft_edu_study_abroad
+	}
+	visible = {
+		has_completed_focus = gft_edu_study_abroad
+	}
+	priority = 100
+}
+

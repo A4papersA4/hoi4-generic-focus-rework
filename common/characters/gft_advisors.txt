@@ -1,0 +1,46 @@
+characters = {
+	GFT_armor_chief = {
+		name = GFT_armor_chief
+		advisor = {
+			slot = army_chief
+			idea_token = GFT_armor_chief
+			allowed = { always = yes }
+			traits = { gft_advisor_armor }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	GFT_strategy_chief = {
+		name = GFT_strategy_chief
+		advisor = {
+			slot = army_chief
+			idea_token = GFT_strategy_chief
+			allowed = { always = yes }
+			traits = { gft_advisor_strategy }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	GFT_artillery_chief = {
+		name = GFT_artillery_chief
+		advisor = {
+			slot = army_chief
+			idea_token = GFT_artillery_chief
+			allowed = { always = yes }
+			traits = { gft_advisor_artillery }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	GFT_militia_chief = {
+		name = GFT_militia_chief
+		advisor = {
+			slot = army_chief
+			idea_token = GFT_militia_chief
+			allowed = { always = yes }
+			traits = { gft_advisor_militia }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+}

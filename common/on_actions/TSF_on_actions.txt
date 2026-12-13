@@ -1,0 +1,21 @@
+# 苏联开局收编加盟共和国
+# 原版写法：在【宗主国】作用域里 set_autonomy，target = 附庸，参数名是 autonomous_state
+on_actions = {
+
+	on_startup = {
+		effect = {
+			SOV = {
+				set_autonomy = {
+					target = UKR
+					autonomous_state = autonomy_union_republic
+					freedom_level = 0.35
+				}
+				set_autonomy = {
+					target = TSF
+					autonomous_state = autonomy_union_republic
+					freedom_level = 0.35
+				}
+			}
+		}
+	}
+}

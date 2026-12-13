@@ -1,0 +1,218 @@
+characters = {
+
+	TSF_lavrentiy_beria = {
+		name = TSF_lavrentiy_beria
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_lavrentiy_beria
+			allowed = { original_tag = TSF }
+			traits = { prince_of_terror }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_filipp_makharadze = {
+		name = TSF_filipp_makharadze
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_filipp_makharadze
+			allowed = { original_tag = TSF }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_mikhail_tskhakaya = {
+		name = TSF_mikhail_tskhakaya
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_mikhail_tskhakaya
+			allowed = { original_tag = TSF }
+			traits = { ideological_crusader }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_shalva_eliava = {
+		name = TSF_shalva_eliava
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_shalva_eliava
+			allowed = { original_tag = TSF }
+			traits = { captain_of_industry }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_abel_yenukidze = {
+		name = TSF_abel_yenukidze
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_abel_yenukidze
+			allowed = { original_tag = TSF }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_agasi_khanjian = {
+		name = TSF_agasi_khanjian
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_agasi_khanjian
+			allowed = { original_tag = TSF }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_amatuni_amatuni = {
+		name = TSF_amatuni_amatuni
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_amatuni_amatuni
+			allowed = { original_tag = TSF }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_grigory_arutyunov = {
+		name = TSF_grigory_arutyunov
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_grigory_arutyunov
+			allowed = { original_tag = TSF }
+			traits = { ideological_crusader }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_anastas_mikoyan = {
+		name = TSF_anastas_mikoyan
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_anastas_mikoyan
+			allowed = { original_tag = TSF }
+			traits = { financial_expert }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_yeghishe_charents = {
+		name = TSF_yeghishe_charents
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_yeghishe_charents
+			allowed = { original_tag = TSF }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_avetik_isahakyan = {
+		name = TSF_avetik_isahakyan
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_avetik_isahakyan
+			allowed = { original_tag = TSF }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_martiros_saryan = {
+		name = TSF_martiros_saryan
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_martiros_saryan
+			allowed = { original_tag = TSF }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_mir_jafar_bagirov = {
+		name = TSF_mir_jafar_bagirov
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_mir_jafar_bagirov
+			allowed = { original_tag = TSF }
+			traits = { prince_of_terror }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_sultan_medzhid_efendiyev = {
+		name = TSF_sultan_medzhid_efendiyev
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_sultan_medzhid_efendiyev
+			allowed = { original_tag = TSF }
+			traits = { silent_workhorse }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_aina_sultanova = {
+		name = TSF_aina_sultanova
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_aina_sultanova
+			allowed = { original_tag = TSF }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_samed_vurgun = {
+		name = TSF_samed_vurgun
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_samed_vurgun
+			allowed = { original_tag = TSF }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_uzeir_hajibeyov = {
+		name = TSF_uzeir_hajibeyov
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_uzeir_hajibeyov
+			allowed = { original_tag = TSF }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	TSF_huseyn_javid = {
+		name = TSF_huseyn_javid
+		advisor = {
+			slot = political_advisor
+			idea_token = TSF_huseyn_javid
+			allowed = { original_tag = TSF }
+			traits = { popular_figurehead }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+}

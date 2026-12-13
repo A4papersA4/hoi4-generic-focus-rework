@@ -1,0 +1,9 @@
+# 乌克兰：国家代表色（换色决议的类别声明）
+# 1.14+ 要求决议类别必须在 common/decisions/categories/ 里声明
+UKR_color_decisions = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 95
+	visible_when_empty = no
+	allowed = { original_tag = UKR }
+	visible = { always = yes }
+}

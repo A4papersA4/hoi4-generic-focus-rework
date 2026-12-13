@@ -1,0 +1,36 @@
+﻿add_namespace = UKR_exile
+
+# ================= 流亡提示（由 on_capitulation 调出，仅乌克兰） =================
+country_event = {
+	id = UKR_exile.1
+	title = UKR_exile.1.t
+	desc = UKR_exile.1.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_exile.1.a
+		# 占位奖励：流亡政府维持运转（指挥点数 + 稳定度铺垫）
+		add_command_power = 100
+		add_stability = 0.05
+		# TODO：战后回归机制（解放基辅后 set_capital 回家、清 flag）
+		# TODO：游击队决议/事件（S3M4 流亡分支），武装起义配合苏军反攻
+	}
+}
+
+# ================= 战后回归（骨架，由解放事件调出 TODO） =================
+# country_event = {
+# 	id = UKR_exile.2
+# 	title = UKR_exile.2.t
+# 	desc = UKR_exile.2.d
+# 	picture = GFX_report_event_001
+# 	is_triggered_only = yes
+# 	option = {
+# 		name = UKR_exile.2.a
+# 		# 基辅州 193 重新属于我们 → 首都迁回基辅（province 3568）
+# 		set_capital = 3568
+# 		clr_country_flag = UKR_in_exile
+# 		# TODO: 恢复傀儡关系 or 独立，看战后结算
+# 	}
+# }

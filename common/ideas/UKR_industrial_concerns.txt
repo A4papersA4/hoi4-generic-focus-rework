@@ -1,0 +1,75 @@
+####################################################################
+# 乌克兰特色工业企业（industrial_concern 槽位）
+####################################################################
+
+ideas = {
+	industrial_concern = {
+
+		UKR_concern_pivdenstal = { # 南方钢铁托拉斯
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = UKR }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.12
+				production_speed_industrial_complex_factor = 0.1
+				consumer_goods_factor = 0.03
+			}
+		}
+
+		UKR_concern_donbas_coal = { # 顿巴斯煤炭联合体
+			picture = generic_industrial_concern_2
+			allowed = { original_tag = UKR }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.2
+				production_speed_buildings_factor = 0.1
+				production_speed_rail_way_factor = 0.15
+			}
+		}
+
+		UKR_concern_dnipro_chem = { # 第聂伯化工集团
+			picture = generic_industrial_concern_3
+			allowed = { original_tag = UKR }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.15
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory_powered = 0.1
+			}
+		}
+
+		UKR_concern_kharkiv_mash = { # 哈尔科夫机械制造
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = UKR }
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.2
+				industrial_capacity_factory = 0.08
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+
+		UKR_concern_kyiv_bud = { # 基辅建设托拉斯
+			picture = generic_industrial_concern_2
+			allowed = { original_tag = UKR }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.25
+				production_speed_infrastructure_factor = 0.2
+			}
+		}
+
+		UKR_concern_blacksea_shi = { # 黑海航运公司
+			picture = generic_industrial_concern_3
+			allowed = { original_tag = UKR }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.12
+				naval_invasion_capacity = 5
+				naval_invasion_planning_bonus_speed = 0.2
+			}
+		}
+
+
+	}
+}

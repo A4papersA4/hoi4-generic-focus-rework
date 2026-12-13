@@ -1,0 +1,57 @@
+####################################################################
+# Ukraine 1936 division names
+# Latin transliteration on purpose: keeps the file pure ASCII
+####################################################################
+
+UKR_INF_01 = {
+	name = "Territorial Rifle Division"
+	for_countries = { UKR }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "Terytorialna Dyviziia"
+	ordered = {
+		1 = { "Kyivska Terytorialna Dyviziia" }
+		2 = { "Tavriiska Terytorialna Dyviziia" }
+		3 = { "Slobozhanska Terytorialna Dyviziia" }
+		4 = { "Podilska Terytorialna Dyviziia" }
+		5 = { "Poliska Terytorialna Dyviziia" }
+		6 = { "Prydniprovska Terytorialna Dyviziia" }
+		7 = { "Chernihivska Terytorialna Dyviziia" }
+	}
+}
+
+UKR_CAV_01 = {
+	name = "Cavalry Division"
+	for_countries = { UKR }
+	can_use = { always = yes }
+	division_types = { "cavalry" }
+	fallback_name = "Kinna Dyviziia"
+	ordered = {
+		1 = { "Volynska Kinna Dyviziia" }
+		2 = { "Siverska Kinna Dyviziia" }
+	}
+}
+
+UKR_ARM_01 = {
+	name = "Tank Brigade"
+	for_countries = { UKR }
+	can_use = { always = yes }
+	division_types = { "light_armor" }
+	fallback_name = "Tankova Bryhada"
+	ordered = {
+		1 = { "Kharkivska Tankova Bryhada" }
+		2 = { "Zaporizka Tankova Bryhada" }
+	}
+}
+
+UKR_GAR_01 = {
+	name = "Garrison Brigade"
+	for_countries = { UKR }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "Harnizonna Bryhada"
+	ordered = {
+		1 = { "Kyivska Harnizonna Bryhada" }
+		2 = { "Odeska Harnizonna Bryhada" }
+	}
+}

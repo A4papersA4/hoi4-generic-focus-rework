@@ -1,0 +1,8 @@
+opinion_modifiers = {
+
+	# 俄语必修：苏乌互相好感
+	UKR_language_opinion = {
+		value = 20
+		months = 0
+	}
+}

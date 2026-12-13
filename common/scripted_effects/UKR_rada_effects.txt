@@ -1,0 +1,103 @@
+####################################################################
+# 最高苏维埃 · 效果
+####################################################################
+
+# 席位归一化：夹到 0 以上，并把总和拉回 100（差额由本土派吸收）
+UKR_rada_normalize_effect = {
+	if = {
+		limit = { check_variable = { var = UKR_seat_moscow value = 0 compare = less_than } }
+		set_variable = { UKR_seat_moscow = 0 }
+	}
+	if = {
+		limit = { check_variable = { var = UKR_seat_local value = 0 compare = less_than } }
+		set_variable = { UKR_seat_local = 0 }
+	}
+	if = {
+		limit = { check_variable = { var = UKR_seat_national value = 0 compare = less_than } }
+		set_variable = { UKR_seat_national = 0 }
+	}
+	set_variable = { UKR_seat_sum = 0 }
+	add_to_variable = { UKR_seat_sum = UKR_seat_moscow }
+	add_to_variable = { UKR_seat_sum = UKR_seat_local }
+	add_to_variable = { UKR_seat_sum = UKR_seat_national }
+	subtract_from_variable = { UKR_seat_sum = 100 }
+	subtract_from_variable = { UKR_seat_local = UKR_seat_sum }
+	if = {
+		limit = { check_variable = { var = UKR_seat_local value = 0 compare = less_than } }
+		set_variable = { UKR_seat_local = 0 }
+	}
+}
+
+# 季度结算：信任回归 + 派系效果
+UKR_rada_quarter_effect = {
+	# 信任每季度向 0 回归 1 点
+	if = {
+		limit = { check_variable = { var = UKR_moscow_trust value = 0 compare = greater_than } }
+		subtract_from_variable = { UKR_moscow_trust = 1 }
+	}
+	else_if = {
+		limit = { check_variable = { var = UKR_moscow_trust value = 0 compare = less_than } }
+		add_to_variable = { UKR_moscow_trust = 1 }
+	}
+
+	# 莫斯科派占多数：信任缓慢回升
+	if = {
+		limit = { check_variable = { var = UKR_seat_moscow value = 60 compare = greater_than_or_equals } }
+		add_to_variable = { UKR_moscow_trust = 2 }
+	}
+	# 民族派抬头：觉醒上涨、信任下滑
+	if = {
+		limit = { check_variable = { var = UKR_seat_national value = 40 compare = greater_than_or_equals } }
+		add_to_variable = { UKR_national_awakening = 2 }
+		subtract_from_variable = { UKR_moscow_trust = 3 }
+	}
+	# 本土派过半：稳定
+	if = {
+		limit = { check_variable = { var = UKR_seat_local value = 50 compare = greater_than_or_equals } }
+		add_stability = 0.01
+	}
+
+	# ===== 多数派精神：席位真正影响国家 =====
+	# 先清掉上一季度的多数派精神，再按当前席位挂上新的
+	remove_ideas = UKR_rada_moscow_majority
+	remove_ideas = UKR_rada_local_majority
+	remove_ideas = UKR_rada_national_majority
+	remove_ideas = UKR_rada_balanced
+
+	if = {
+		limit = { check_variable = { var = UKR_seat_moscow value = 50 compare = greater_than_or_equals } }
+		add_ideas = UKR_rada_moscow_majority
+	}
+	else_if = {
+		limit = { check_variable = { var = UKR_seat_local value = 50 compare = greater_than_or_equals } }
+		add_ideas = UKR_rada_local_majority
+	}
+	else_if = {
+		limit = { check_variable = { var = UKR_seat_national value = 50 compare = greater_than_or_equals } }
+		add_ideas = UKR_rada_national_majority
+	}
+	else = {
+		add_ideas = UKR_rada_balanced
+	}
+
+
+	# ===== 自动小法案：每季度按多数派自动通过一项小议案 =====
+	# 大法案（预算、乌克兰化、中央集权、平反、公投）仍然要玩家手动点
+	if = {
+		limit = { check_variable = { var = UKR_seat_moscow value = 50 compare = greater_than_or_equals } }
+		add_political_power = 10
+	}
+	else_if = {
+		limit = { check_variable = { var = UKR_seat_local value = 50 compare = greater_than_or_equals } }
+		add_stability = 0.01
+	}
+	else_if = {
+		limit = { check_variable = { var = UKR_seat_national value = 50 compare = greater_than_or_equals } }
+		add_to_variable = { UKR_national_awakening = 1 }
+	}
+	else = {
+		add_political_power = 5
+	}
+
+	UKR_refresh_trust_state_effect = yes
+}

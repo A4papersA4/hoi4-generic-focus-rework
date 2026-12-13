@@ -1,0 +1,241 @@
+####################################################################
+# 乌克兰诊断钩子
+# 用法：控制台 set_country_flag UKR_debug_on  →  每月输出一次
+#       控制台 clr_country_flag UKR_debug_on   →  关闭
+# 输出：game.log（游戏根目录 logs/game.log）+ 控制台
+#      变量全量转储在 logs/UKR_debug.txt
+####################################################################
+
+# 把国家所有变量转储到文件（含临时变量）
+UKR_debug_dump = {
+	print_variables = {
+		file = UKR_debug.txt
+		text = "===== UKR variable dump ====="
+		append = yes
+		print_global = yes
+	}
+	log = "UKRDBG|dump written to logs/UKR_debug.txt"
+}
+
+# 逐条验证「我不确定」的机制，每条打印 YES/NO
+UKR_debug_selfcheck = {
+	# 1) 动态修正 / 变量体系是否初始化成功
+	if = {
+		limit = { check_variable = { UKR_moscow_trust = 0 } }
+		log = "UKRDBG|1 var UKR_moscow_trust EXISTS"
+	}
+	else = {
+		log = "UKRDBG|1 var UKR_moscow_trust MISSING-or-nonzero"
+	}
+
+	# 2) $STATES$ 文本参数替换是否生效（区域开发国策调用后才有意义）
+	if = {
+		limit = { check_variable = { UKR_dev_runs > 0 } }
+		log = "UKRDBG|2 UKR_dev_civ_in_states RAN (param substitution works)"
+	}
+
+	# 3) 持续国策条件用的国策是否真的完成过（换掉 flag 之后验证）
+	if = {
+		limit = { has_completed_focus = UKR_third_five_year_plan }
+		log = "UKRDBG|3 cf condition UKR_third_five_year_plan TRUE"
+	}
+
+	# 4) 领袖替换是否生效（赫鲁晓夫上台国策后）
+	if = {
+		limit = { has_idea = UKR_union_republic_status_3 }
+		log = "UKRDBG|4 union_republic_status_3 granted (swap chain ok)"
+	}
+
+	# 5) 是否有投降/流亡状态残留
+	if = {
+		limit = { has_country_flag = UKR_exile_done }
+		log = "UKRDBG|5 UKR in exile state"
+	}
+
+	# 6) 修复类修正是否有目标（重建工程队持续国策依赖）
+	if = {
+		limit = { has_damaged_buildings = yes }
+		log = "UKRDBG|6 has_damaged_buildings = YES (trigger valid)"
+	}
+	else = {
+		# 条件为 false 本身不证明 trigger 合法，只看 error.log 有没有 invalid trigger
+		log = "UKRDBG|6 has_damaged_buildings = NO"
+	}
+}
+
+# 修正层探针：三条动态修正链的挂载状态 + 变量当前值，
+# 以及蓝水海军 16 态格当前停在哪个状态。
+# 只在 set_country_flag UKR_debug_on 时由 on_monthly 调用。
+# 数值同时由 UKR_debug_dump 的 print_variables 写进 logs/UKR_debug.txt，
+# 若 log 里的 [?var] 未被替换，以 dump 文件的数字为准。
+UKR_debug_chain_probe = {
+	if = {
+		limit = { has_dynamic_modifier = { modifier = UKR_dm_family_planning } }
+		log = "UKRDBG|DM family_planning=ATTACHED UKR_fp_monthly_population=[?UKR_fp_monthly_population|G3] UKR_fp_conscription=[?UKR_fp_conscription|G3] UKR_fp_consumer_goods=[?UKR_fp_consumer_goods|G3] UKR_fp_stability=[?UKR_fp_stability|G3]"
+	}
+	else = {
+		log = "UKRDBG|DM family_planning=DETACHED"
+	}
+	if = {
+		limit = { has_dynamic_modifier = { modifier = UKR_dm_collectivization } }
+		log = "UKRDBG|DM collectivization=ATTACHED UKR_col_factory=[?UKR_col_factory|G3] UKR_col_efficiency_gain=[?UKR_col_efficiency_gain|G3] UKR_col_retention=[?UKR_col_retention|G3] UKR_col_consumer_goods=[?UKR_col_consumer_goods|G3] UKR_col_civil_build=[?UKR_col_civil_build|G3]"
+	}
+	else = {
+		log = "UKRDBG|DM collectivization=DETACHED"
+	}
+	if = {
+		limit = { has_dynamic_modifier = { modifier = UKR_dm_black_sea_fishing } }
+		log = "UKRDBG|DM black_sea_fishing=ATTACHED UKR_fish_consumer_goods=[?UKR_fish_consumer_goods|G3] UKR_fish_naval_base=[?UKR_fish_naval_base|G3] UKR_fish_civ_build=[?UKR_fish_civ_build|G3] UKR_fish_convoy_cost=[?UKR_fish_convoy_cost|G3]"
+	}
+	else = {
+		log = "UKRDBG|DM black_sea_fishing=DETACHED"
+	}
+
+	# 蓝水海军：16 态格里当前持有哪些（正常应当只有一个）
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_1 }
+		log = "UKRDBG|BWN state=_1"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_2 }
+		log = "UKRDBG|BWN state=_2"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_3 }
+		log = "UKRDBG|BWN state=_3"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_4 }
+		log = "UKRDBG|BWN state=_4"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_5 }
+		log = "UKRDBG|BWN state=_5"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_6 }
+		log = "UKRDBG|BWN state=_6"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_7 }
+		log = "UKRDBG|BWN state=_7"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_8 }
+		log = "UKRDBG|BWN state=_8"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_9 }
+		log = "UKRDBG|BWN state=_9"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_10 }
+		log = "UKRDBG|BWN state=_10"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_11 }
+		log = "UKRDBG|BWN state=_11"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_12 }
+		log = "UKRDBG|BWN state=_12"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_13 }
+		log = "UKRDBG|BWN state=_13"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_14 }
+		log = "UKRDBG|BWN state=_14"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_15 }
+		log = "UKRDBG|BWN state=_15"
+	}
+	if = {
+		limit = { has_idea = UKR_blue_water_navy_16 }
+		log = "UKRDBG|BWN state=_16"
+	}
+
+	# 各 swap 链的最高持有等级（用来确认链是否走到底）
+	if = {
+		limit = { has_idea = UKR_famine_trauma }
+		log = "UKRDBG|CHAIN 大饥荒=UKR_famine_trauma"
+	}
+	if = {
+		limit = { has_idea = UKR_famine_trauma_1 }
+		log = "UKRDBG|CHAIN 大饥荒=UKR_famine_trauma_1"
+	}
+	if = {
+		limit = { has_idea = UKR_famine_trauma_2 }
+		log = "UKRDBG|CHAIN 大饥荒=UKR_famine_trauma_2"
+	}
+	if = {
+		limit = { has_idea = UKR_famine_trauma_3 }
+		log = "UKRDBG|CHAIN 大饥荒=UKR_famine_trauma_3"
+	}
+	if = {
+		limit = { has_idea = UKR_disability_pension_idea }
+		log = "UKRDBG|CHAIN 抚恤=UKR_disability_pension_idea"
+	}
+	if = {
+		limit = { has_idea = UKR_veteran_pension_idea }
+		log = "UKRDBG|CHAIN 抚恤=UKR_veteran_pension_idea"
+	}
+	if = {
+		limit = { has_idea = UKR_labour_book_idea }
+		log = "UKRDBG|CHAIN 劳动=UKR_labour_book_idea"
+	}
+	if = {
+		limit = { has_idea = UKR_labour_discipline_idea }
+		log = "UKRDBG|CHAIN 劳动=UKR_labour_discipline_idea"
+	}
+	if = {
+		limit = { has_idea = UKR_census_idea }
+		log = "UKRDBG|CHAIN 人口普查=UKR_census_idea"
+	}
+	if = {
+		limit = { has_idea = UKR_census_idea_2 }
+		log = "UKRDBG|CHAIN 人口普查=UKR_census_idea_2"
+	}
+	if = {
+		limit = { has_idea = UKR_union_republic_status }
+		log = "UKRDBG|CHAIN 加盟国地位=UKR_union_republic_status"
+	}
+	if = {
+		limit = { has_idea = UKR_union_republic_status_2 }
+		log = "UKRDBG|CHAIN 加盟国地位=UKR_union_republic_status_2"
+	}
+	if = {
+		limit = { has_idea = UKR_union_republic_status_3 }
+		log = "UKRDBG|CHAIN 加盟国地位=UKR_union_republic_status_3"
+	}
+	if = {
+		limit = { has_idea = UKR_currency_reform_idea }
+		log = "UKRDBG|CHAIN 货币改革=UKR_currency_reform_idea"
+	}
+	if = {
+		limit = { has_idea = UKR_currency_reform_idea_2 }
+		log = "UKRDBG|CHAIN 货币改革=UKR_currency_reform_idea_2"
+	}
+	if = {
+		limit = { has_idea = UKR_currency_reform_idea_3 }
+		log = "UKRDBG|CHAIN 货币改革=UKR_currency_reform_idea_3"
+	}
+	if = {
+		limit = { has_idea = UKR_chemical_industry_idea }
+		log = "UKRDBG|CHAIN 化肥=UKR_chemical_industry_idea"
+	}
+	if = {
+		limit = { has_idea = UKR_chemical_industry_idea_2 }
+		log = "UKRDBG|CHAIN 化肥=UKR_chemical_industry_idea_2"
+	}
+	if = {
+		limit = { has_idea = UKR_stalin_adherents_idea }
+		log = "UKRDBG|CHAIN 斯大林拥趸=UKR_stalin_adherents_idea"
+	}
+	if = {
+		limit = { has_idea = UKR_stalin_adherents_idea_2 }
+		log = "UKRDBG|CHAIN 斯大林拥趸=UKR_stalin_adherents_idea_2"
+	}
+}

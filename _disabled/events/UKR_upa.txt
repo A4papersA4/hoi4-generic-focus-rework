@@ -1,0 +1,30 @@
+﻿add_namespace = UKR_upa
+
+# ============================================================
+# 西乌克兰抵抗（阶段 2）
+# 触发：UKR_upa_strength ≥ 40 时由 on_monthly 触发一次
+# ============================================================
+
+country_event = {
+	id = UKR_upa.1
+	title = UKR_upa.1.t
+	desc = UKR_upa.1.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_upa.1.a
+		# 加大镇压力度
+		add_to_variable = { UKR_upa_strength = -10 }
+		add_stability = -0.05
+		army_experience = 10
+	}
+	option = {
+		name = UKR_upa.1.b
+		# 谈判：给西乌克兰一些自治
+		add_to_variable = { UKR_upa_strength = -20 }
+		add_to_variable = { UKR_national_awakening = 5 }
+		add_political_power = -50
+	}
+}

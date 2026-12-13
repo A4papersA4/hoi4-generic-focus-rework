@@ -1,0 +1,13 @@
+# HOI4 脚本对字节很敏感（UTF-8 BOM、CRLF、本地化 yml 的键行格式）。
+# 关掉所有换行/编码归一化，保证 clone 下来和作者磁盘上的字节一致。
+* -text
+
+# 明确标为二进制，便于 diff / merge 时不乱试
+*.dds   binary
+*.png   binary
+*.tga   binary
+*.xlsx  binary
+*.zip   binary
+
+# 本地化文件必须保留 BOM，不要被任何工具"修复"成无 BOM
+*.yml   -text diff

@@ -1,0 +1,19 @@
+scripted_gui = {
+
+	UKR_dashboard_gui = {
+		context_type = decision_category
+		window_name = "UKR_dashboard_window"
+
+		properties = {
+			UKR_dash_seats = {
+				text = "UKR_dash_seats_text"
+			}
+			UKR_dash_trust = {
+				text = "UKR_dash_trust_text"
+			}
+			UKR_dash_agri = {
+				text = "UKR_dash_agri_text"
+			}
+		}
+	}
+}

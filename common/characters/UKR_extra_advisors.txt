@@ -1,0 +1,166 @@
+characters = {
+
+	UKR_pavel_postyshev = {
+		name = UKR_pavel_postyshev
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_pavel_postyshev
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_hardliner }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_grigory_petrovsky = {
+		name = UKR_grigory_petrovsky
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_grigory_petrovsky
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_soviet_loyalist }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_demian_korotchenko = {
+		name = UKR_demian_korotchenko
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_demian_korotchenko
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_security_chief }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_mykola_skrypnyk = {
+		name = UKR_mykola_skrypnyk
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_mykola_skrypnyk
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_reformer_chief }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_ivan_dubovyi = {
+		name = UKR_ivan_dubovyi
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_ivan_dubovyi
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_industrializer }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_vasyl_poroiko = {
+		name = UKR_vasyl_poroiko
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_vasyl_poroiko
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_mic_boss }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_oleksandr_serdiuk = {
+		name = UKR_oleksandr_serdiuk
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_oleksandr_serdiuk
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_kolkhoz_boss }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_stepan_ivashchenko = {
+		name = UKR_stepan_ivashchenko
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_stepan_ivashchenko
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_agrarian_chief }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_ivan_kondratiev = {
+		name = UKR_ivan_kondratiev
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_ivan_kondratiev
+			allowed = { original_tag = UKR }
+			traits = { UKR_trait_planner }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+
+	UKR_sergei_rudenko = {
+		name = UKR_sergei_rudenko
+		advisor = {
+			slot = air_chief
+			idea_token = UKR_sergei_rudenko
+			allowed = { original_tag = UKR }
+			traits = { air_chief_reform_3 }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	UKR_ivan_kozhedub = {
+		name = UKR_ivan_kozhedub
+		advisor = {
+			slot = air_chief
+			idea_token = UKR_ivan_kozhedub
+			allowed = { original_tag = UKR }
+			traits = { air_chief_all_weather_3 }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	UKR_amet_khan_sultan = {
+		name = UKR_amet_khan_sultan
+		advisor = {
+			slot = air_chief
+			idea_token = UKR_amet_khan_sultan
+			allowed = { original_tag = UKR }
+			traits = { air_chief_ground_support_3 }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	UKR_pyotr_stefanovsky = {
+		name = UKR_pyotr_stefanovsky
+		advisor = {
+			slot = air_chief
+			idea_token = UKR_pyotr_stefanovsky
+			allowed = { original_tag = UKR }
+			traits = { air_chief_safety_3 }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+	UKR_nikolai_kamanin = {
+		name = UKR_nikolai_kamanin
+		advisor = {
+			slot = air_chief
+			idea_token = UKR_nikolai_kamanin
+			allowed = { original_tag = UKR }
+			traits = { air_chief_night_operations_3 }
+			cost = 100
+			ai_will_do = { factor = 1 }
+		}
+	}
+}

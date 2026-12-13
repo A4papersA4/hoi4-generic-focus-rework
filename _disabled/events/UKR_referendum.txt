@@ -1,0 +1,89 @@
+﻿add_namespace = UKR_referendum
+
+####################################################################
+# 乌克兰国策重置 · 公投事件链
+# 法理外壳：1936 苏联宪法第 17 条（加盟共和国自由退出权）
+# 程序外壳：1939 年西乌克兰人民议会（利沃夫）的表决形式
+# 注意：1936–1960 年真实历史中乌克兰未举行过此类公投，本链为 alt-history
+####################################################################
+
+# ==================== 一读通过 ====================
+country_event = {
+	id = UKR_referendum.1
+	title = UKR_referendum.1.t
+	desc = UKR_referendum.1.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_referendum.1.a
+		add_political_power = 50
+		set_country_flag = UKR_bill_1_passed
+	}
+}
+
+# ==================== 公投通过 · 独立宣言 ====================
+country_event = {
+	id = UKR_referendum.2
+	title = UKR_referendum.2.t
+	desc = UKR_referendum.2.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_referendum.2.a
+		# 脱离苏联
+		if = {
+			limit = { is_puppet_of = SOV }
+			SOV = { release = UKR }
+		}
+		set_country_flag = UKR_independent
+		clr_country_flag = UKR_referendum_window_open
+		add_stability = 0.10
+		add_war_support = 0.10
+		# 苏联的反应（恢复宪法秩序行动）
+		country_event = { id = UKR_pressure.5 days = 7 }
+	}
+}
+
+# ==================== 公投有争议 · 东西分裂 ====================
+country_event = {
+	id = UKR_referendum.3
+	title = UKR_referendum.3.t
+	desc = UKR_referendum.3.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_referendum.3.a
+		# 西部另行成立政权，内战
+		clr_country_flag = UKR_referendum_window_open
+		add_stability = -0.15
+		start_civil_war = {
+			ideology = neutrality
+			ruling_party = communism
+			size = 0.40
+			states = { 73 90 91 93 200 }
+			states_filter = { is_core_of = UKR }
+		}
+	}
+}
+
+# ==================== 公投失败 ====================
+country_event = {
+	id = UKR_referendum.4
+	title = UKR_referendum.4.t
+	desc = UKR_referendum.4.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_referendum.4.a
+		# 最讽刺的惩罚：投票失败，反而被逼着去清洗
+		clr_country_flag = UKR_referendum_window_open
+		add_to_variable = { UKR_moscow_trust = -25 }
+		add_stability = -0.10
+		set_country_flag = UKR_purge_system_started
+		UKR_refresh_trust_state_effect = yes
+	}
+}

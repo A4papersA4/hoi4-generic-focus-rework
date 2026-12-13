@@ -1,0 +1,48 @@
+####################################################################
+# 乌克兰国策重置 · 触发器
+# 命名规范：UKR_<用途>
+# 本文件只放 trigger；effect 见 common/scripted_effects/UKR_pressure_effects.txt
+# 依赖原版：SOV_paranoia_system_active_flag / SOV_paranoia_is_*_level
+####################################################################
+
+# 大清洗系统是否在运行：莫斯科还在洗 + 乌克兰已接入
+UKR_purge_system_active = {
+	has_country_flag = UKR_purge_system_started
+	SOV = { has_country_flag = SOV_paranoia_system_active_flag }
+}
+
+# 本期配额未交满
+UKR_purge_quota_unmet = {
+	check_variable = { var = UKR_purge_delivered value = UKR_purge_quota compare = less_than }
+}
+
+# 距上次交付 ≥ 60 天（原版用同样的 flag 计时写法，见 07_nsb_on_actions.txt:1828）
+UKR_purge_off_cooldown = {
+	OR = {
+		NOT = { has_country_flag = UKR_last_purge_flag }
+		has_country_flag = { flag = UKR_last_purge_flag days > 60 }
+	}
+}
+
+# 干部池见底（会反噬）
+UKR_cadre_exhausted = {
+	check_variable = { var = UKR_cadre_pool value = 4 compare = less_than }
+}
+
+# 公投窗口：窗口已开 + 已拿到法理通道 + 尚未独立
+UKR_referendum_ready = {
+	has_country_flag = UKR_referendum_window_open
+	has_country_flag = UKR_secession_right_claimed
+	NOT = { has_country_flag = UKR_independent }
+}
+
+# 苏联已经崩解到乌克兰可以单飞（兼容原版苏联内战）
+UKR_sov_state_collapsed = {
+	OR = {
+		NOT = { SOV = { exists = yes } }
+		SOV = { has_civil_war = yes }
+		SOV = { has_country_flag = SOV_collapse_flag }
+		has_global_flag = SOV_soviet_civil_war
+		UKR = { NOT = { is_puppet_of = SOV } }
+	}
+}

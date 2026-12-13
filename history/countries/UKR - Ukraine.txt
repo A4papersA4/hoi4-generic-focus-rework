@@ -1,0 +1,200 @@
+capital = 202 #Kiev
+
+# 1936 开局战斗序列：history/units/UKR_1936.txt
+# （5 个步兵师 / 2 个骑兵师 / 1 个坦克旅，配 UKR_1936_names 名表）
+oob = "UKR_1936"
+
+set_research_slots = 3
+
+# ================= 开局科技（1936 年红军标准 + 本地工业基础）=================
+# 复查结论：删掉原版可释放国家模板里的海军科技（黑海舰队直属苏联，乌克兰无海军），
+#           补上 construction1 / excavation1，去掉没有地形的山地兵科技。
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	tech_recon = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_military_police = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	paratroopers = 1
+	construction1 = 1
+	excavation1 = 1
+}
+
+# 陆军条令：1936 年红军条令为「大规模突击」
+set_grand_doctrine = mass_assault
+
+# 空军（未装 By Blood Alone 时的旧科技树）
+if = {
+	limit = {
+		NOT = { has_dlc = "By Blood Alone" }
+	}
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		early_bomber = 1
+	}
+}
+
+# 坦克（No Step Back 分支）
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+}
+
+# ================= 空军 =================
+# 史实：1936 年乌克兰境内没有独立空军，航空兵属红军空军基辅军区。
+# 所以不给初始联队，只给基础机架科技，飞机由玩家自己造。
+if = {
+	limit = {
+		has_dlc = "By Blood Alone"
+	}
+	set_technology = {
+		iw_small_airframe = 1
+	}
+	else = {
+		set_technology = {
+			early_fighter = 1
+		}
+	}
+}
+
+# ================= 海运 =================
+# 史实：黑海舰队直属苏联，乌克兰没有军舰；但黑海航运公司存在，给运输船科技与少量船队。
+if = {
+	limit = {
+		NOT = { has_dlc = "Man the Guns" }
+	}
+	set_technology = {
+		transport = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		mtg_transport = 1
+	}
+}
+
+set_popularities = {
+	democratic = 20
+	fascism = 30
+	communism = 50
+}
+
+# ================= 乌克兰国策重置 MOD 补充 =================
+
+# 乌克兰苏维埃共和国：共党执政、无自由选举
+set_politics = {
+	ruling_party = communism
+	elections_allowed = no
+	last_election = "1932.1.1"
+	election_frequency = 48
+}
+
+# 政党显示名（UKR_Communist_Party 是自定义子意识形态，只能用于领袖，不能用于 ruling_party）
+set_party_name = {
+	ideology = communism
+	long_name = UKR_communism_party_long
+	name = UKR_communism_party
+}
+
+# 开局国家精神（史实背景：大饥荒创伤 / 加盟共和国地位 / 集体农庄等）
+# 学习原版苏联开局：政治状态 + 法律 + 产业
+
+# 开局法律（配傀儡军队状态）
+add_ideas = {
+	# 开局 debuff：大饥荒的余波（稳定-20% 生产效率-20% 生产上限-20% 科研-10%）
+	UKR_famine_trauma
+	# 开局 buff：加盟国地位（政治点-5% 每日共产支持率+0.01）
+	UKR_union_republic_status
+	partial_economic_mobilisation
+	limited_conscription
+}
+
+# ================= 开局产线 =================
+# 州历史合计：军用工厂 8 / 民用工厂 17
+# 产线写在 history/units/UKR_1936.txt 的 instant_effect 里（原版 DEN/LUX 同款写法），
+# 国家历史里的 add_equipment_production 不生效，勿再放回此处。
+
+# 起始库存：补足 8 个师 20% 的装备缺口
+add_equipment_to_stockpile = {
+	type = infantry_equipment_1
+	amount = 3000
+}
+add_equipment_to_stockpile = {
+	type = artillery_equipment_1
+	amount = 240
+}
+add_equipment_to_stockpile = {
+	type = support_equipment_1
+	amount = 120
+}
+add_equipment_to_stockpile = {
+	type = motorized_equipment_1
+	amount = 80
+}
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 40
+}
+
+# 开局地位：苏联的「一体化傀儡」（对应史实上的加盟共和国，不是普通傀儡国）
+#   史实依据：1922 年苏联成立后，乌克兰苏维埃社会主义共和国是苏联的加盟共和国——
+#   有自己的宪法、政府和名义上的外交权，但没有独立军队、独立货币和独立外交决策，
+#   联共（布）基辅分局受莫斯科直接领导，1937 年宪法后名义主权进一步收紧。
+#   游戏里最接近的模型是 autonomy_integrated_puppet：
+#     最低自由度 0.2 / 人力全部上缴 / 25% 民用工厂、75% 军用工厂输送给宗主 /
+#     不能自主宣战 / 不能被拒绝参战 / 不能派间谍
+#   比原来的 autonomy_puppet（自由度 0.4、人力 90%）更贴近「加盟共和国」。
+SOV = {
+	set_autonomy = {
+		target = UKR
+		autonomous_state = autonomy_integrated_puppet
+	}
+}
+
+# ================= 角色 =================
+# 政治：三位领袖候选人（按意识形态切换）
+recruit_character = UKR_mykhailo_omelianovych_pavlenko
+recruit_character = UKR_stepan_bandera
+recruit_character = UKR_nikita_krushchyov
+recruit_character = UKR_kost_levytsky
+# 陆军：
+recruit_character = UKR_pavlo_shandruk
+recruit_character = UKR_semyon_timoshenko
+recruit_character = UKR_grigory_kulik
+recruit_character = UKR_rodion_malinovsky
+recruit_character = UKR_kirill_moskalenko
+recruit_character = UKR_pavel_rybalko
+recruit_character = UKR_andrey_yeryomenko
+recruit_character = UKR_ivan_chernyakhovsky
+recruit_character = UKR_nikolay_vatutin
+recruit_character = UKR_sidor_kovpak
+# 海军：史实无海军，留作未来舰队司令（建舰队后可用）
+recruit_character = UKR_sergey_gorshkov
+recruit_character = UKR_filipp_oktyabrsky
+recruit_character = UKR_vladimir_kasatonov
+recruit_character = UKR_Stanislav_Kosior_ukr
+promote_character = UKR_Stanislav_Kosior_ukr
+set_stability = 0.4
+set_war_support = 0.25

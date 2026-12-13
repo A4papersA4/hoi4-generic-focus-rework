@@ -1,0 +1,839 @@
+# 尼古拉耶夫黑海造船厂（舰船） + 尼古拉耶夫舰载航空设计局（舰载机）
+
+UKR_black_sea_shipyard = {
+	name = UKR_black_sea_shipyard
+	icon = GFX_idea_generic_naval_manufacturer_2
+	allowed = {
+		original_tag = UKR
+		has_dlc = "Arms Against Tyranny"
+	}
+	equipment_type = { mio_cat_eq_all_battleship mio_cat_eq_all_cruiser mio_cat_eq_all_destroyer ship_hull_submarine }
+	research_categories = { mio_cat_tech_all_capital_ship_and_modules mio_cat_tech_all_cruiser_and_modules mio_cat_tech_all_destroyer_and_modules mio_cat_tech_all_submarine_and_modules }
+	tree_header_text = {
+		text = mio_header_design_and_production
+		x = 2
+	}
+	tree_header_text = {
+		text = mio_header_equipment_and_specialization
+		x = 8
+	}
+	trait = {
+		token = UKR_ship_root
+		name = UKR_ship_root
+		icon = GFX_generic_mio_trait_icon_armor_value
+		special_trait_background = yes
+		position = { x = 5 y = 0 }
+		equipment_bonus = {
+			armor_value = 0.08
+		}
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_hull_1
+		name = UKR_ship_hull_1
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 0 y = 1 }
+		any_parent = { UKR_ship_root }
+		equipment_bonus = {
+			armor_value = 0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_hull_2
+		name = UKR_ship_hull_2
+		icon = GFX_generic_mio_trait_icon_unique
+		position = { x = 0 y = 2 }
+		any_parent = { UKR_ship_hull_1 }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+	}
+	trait = {
+		token = UKR_ship_hull_3
+		name = UKR_ship_hull_3
+		icon = GFX_generic_mio_trait_icon_hg_attack
+		position = { x = 0 y = 3 }
+		any_parent = { UKR_ship_hull_2 }
+		equipment_bonus = {
+			armor_value = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_sub_1
+		name = UKR_ship_sub_1
+		icon = GFX_generic_mio_trait_icon_unique
+		position = { x = 1 y = 1 }
+		any_parent = { UKR_ship_root }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_sub_2
+		name = UKR_ship_sub_2
+		icon = GFX_generic_mio_trait_icon_sub_visibility
+		position = { x = 1 y = 2 }
+		any_parent = { UKR_ship_sub_1 }
+		equipment_bonus = {
+			sub_visibility = -0.05
+		}
+	}
+	trait = {
+		token = UKR_ship_sub_3
+		name = UKR_ship_sub_3
+		icon = GFX_generic_mio_trait_icon_sub_attack
+		position = { x = 1 y = 3 }
+		any_parent = { UKR_ship_sub_2 }
+		equipment_bonus = {
+			sub_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_gun_1
+		name = UKR_ship_gun_1
+		icon = GFX_generic_mio_trait_icon_hg_attack
+		position = { x = 2 y = 1 }
+		any_parent = { UKR_ship_root }
+		equipment_bonus = {
+			hg_attack = 0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_gun_2
+		name = UKR_ship_gun_2
+		icon = GFX_generic_mio_trait_icon_lg_attack
+		position = { x = 2 y = 2 }
+		any_parent = { UKR_ship_gun_1 }
+		equipment_bonus = {
+			anti_air_attack = 0.05
+		}
+	}
+	trait = {
+		token = UKR_ship_gun_3
+		name = UKR_ship_gun_3
+		icon = GFX_generic_mio_trait_icon_lg_attack
+		position = { x = 2 y = 3 }
+		any_parent = { UKR_ship_gun_2 }
+		equipment_bonus = {
+			hg_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_amph_1
+		name = UKR_ship_amph_1
+		icon = GFX_generic_mio_trait_icon_torpedo_attack
+		position = { x = 3 y = 1 }
+		any_parent = { UKR_ship_root }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_amph_2
+		name = UKR_ship_amph_2
+		icon = GFX_generic_mio_trait_icon_torpedo_attack
+		position = { x = 3 y = 2 }
+		any_parent = { UKR_ship_amph_1 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_invasion
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_ship_amph_3
+		name = UKR_ship_amph_3
+		icon = GFX_generic_mio_trait_icon_naval_strike_attack
+		position = { x = 3 y = 3 }
+		any_parent = { UKR_ship_amph_2 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_amphib
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_ship_cv_1
+		name = UKR_ship_cv_1
+		icon = GFX_generic_mio_trait_icon_naval_strike_attack
+		position = { x = 4 y = 1 }
+		any_parent = { UKR_ship_root }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_cv_2
+		name = UKR_ship_cv_2
+		icon = GFX_generic_mio_trait_icon_naval_strike_targetting
+		position = { x = 4 y = 2 }
+		any_parent = { UKR_ship_cv_1 }
+		equipment_bonus = {
+			armor_value = 0.05
+		}
+	}
+	trait = {
+		token = UKR_ship_cv_3
+		name = UKR_ship_cv_3
+		icon = GFX_generic_mio_trait_icon_naval_strike_targetting
+		position = { x = 4 y = 3 }
+		any_parent = { UKR_ship_cv_2 }
+		equipment_bonus = {
+			carrier_size = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_slip_1
+		name = UKR_ship_slip_1
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 6 y = 1 }
+		any_parent = { UKR_ship_root }
+		production_bonus = {
+			production_cost_factor = -0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_slip_2
+		name = UKR_ship_slip_2
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 6 y = 2 }
+		any_parent = { UKR_ship_slip_1 }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = UKR_ship_slip_3
+		name = UKR_ship_slip_3
+		icon = GFX_generic_mio_trait_icon_naval_range
+		position = { x = 6 y = 3 }
+		any_parent = { UKR_ship_slip_2 }
+		production_bonus = {
+			production_cost_factor = -0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_block_1
+		name = UKR_ship_block_1
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 7 y = 1 }
+		any_parent = { UKR_ship_root }
+		production_bonus = {
+			production_efficiency_cap_factor = 0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_block_2
+		name = UKR_ship_block_2
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x = 7 y = 2 }
+		any_parent = { UKR_ship_block_1 }
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+	trait = {
+		token = UKR_ship_block_3
+		name = UKR_ship_block_3
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x = 7 y = 3 }
+		any_parent = { UKR_ship_block_2 }
+		production_bonus = {
+			production_capacity_factor = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_expand_1
+		name = UKR_ship_expand_1
+		icon = GFX_generic_mio_trait_icon_naval_range
+		position = { x = 8 y = 1 }
+		any_parent = { UKR_ship_root }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_3
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_ship_expand_2
+		name = UKR_ship_expand_2
+		icon = GFX_generic_mio_trait_icon_naval_speed
+		position = { x = 8 y = 2 }
+		any_parent = { UKR_ship_expand_1 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_5
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_ship_expand_3
+		name = UKR_ship_expand_3
+		icon = GFX_generic_mio_trait_icon_naval_speed
+		position = { x = 8 y = 3 }
+		any_parent = { UKR_ship_expand_2 }
+		production_bonus = {
+			production_capacity_factor = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_dry_1
+		name = UKR_ship_dry_1
+		icon = GFX_generic_mio_trait_icon_sub_attack
+		position = { x = 9 y = 1 }
+		any_parent = { UKR_ship_root }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_3
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_ship_dry_2
+		name = UKR_ship_dry_2
+		icon = GFX_generic_mio_trait_icon_sub_visibility
+		position = { x = 9 y = 2 }
+		any_parent = { UKR_ship_dry_1 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_5
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_ship_dry_3
+		name = UKR_ship_dry_3
+		icon = GFX_generic_mio_trait_icon_sub_detection
+		position = { x = 9 y = 3 }
+		any_parent = { UKR_ship_dry_2 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_8
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_ship_mob_1
+		name = UKR_ship_mob_1
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 10 y = 1 }
+		any_parent = { UKR_ship_root }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.03
+		}
+	}
+	trait = {
+		token = UKR_ship_mob_2
+		name = UKR_ship_mob_2
+		icon = GFX_generic_mio_trait_icon_sub_detection
+		position = { x = 10 y = 2 }
+		any_parent = { UKR_ship_mob_1 }
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+	trait = {
+		token = UKR_ship_mob_3
+		name = UKR_ship_mob_3
+		icon = GFX_generic_mio_trait_icon_surface_detection
+		position = { x = 10 y = 3 }
+		any_parent = { UKR_ship_mob_2 }
+		production_bonus = {
+			production_capacity_factor = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_ocean
+		name = UKR_ship_ocean
+		icon = GFX_generic_mio_trait_icon_surface_detection
+		special_trait_background = yes
+		position = { x = 1 y = 4 }
+		all_parents = { UKR_ship_hull_3  UKR_ship_gun_3 }
+		mutually_exclusive = { UKR_ship_blockade }
+		equipment_bonus = {
+			hg_attack = 0.15
+			naval_range = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_blockade
+		name = UKR_ship_blockade
+		icon = GFX_generic_mio_trait_icon_surface_visibility
+		special_trait_background = yes
+		position = { x = 3 y = 4 }
+		all_parents = { UKR_ship_sub_3  UKR_ship_gun_3 }
+		mutually_exclusive = { UKR_ship_ocean }
+		equipment_bonus = {
+			sub_attack = 0.12
+			hg_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_combine
+		name = UKR_ship_combine
+		icon = GFX_generic_mio_trait_icon_surface_visibility
+		special_trait_background = yes
+		position = { x = 6 y = 4 }
+		all_parents = { UKR_ship_slip_3  UKR_ship_block_3 }
+		mutually_exclusive = { UKR_ship_mob2 }
+		production_bonus = {
+			production_capacity_factor = 0.15
+			production_cost_factor = -0.08
+		}
+	}
+	trait = {
+		token = UKR_ship_mob2
+		name = UKR_ship_mob2
+		icon = GFX_generic_mio_trait_icon_mines
+		special_trait_background = yes
+		position = { x = 9 y = 4 }
+		all_parents = { UKR_ship_block_3  UKR_ship_mob_3 }
+		mutually_exclusive = { UKR_ship_combine }
+		production_bonus = {
+			production_capacity_factor = 0.12
+		}
+		equipment_bonus = {
+			naval_speed = 0.05
+		}
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_10
+				}
+			}
+		}
+	}
+}
+
+UKR_naval_aviation_bureau = {
+	name = UKR_naval_aviation_bureau
+	icon = GFX_idea_generic_air_manufacturer_2
+	allowed = {
+		original_tag = UKR
+		has_dlc = "Arms Against Tyranny"
+	}
+	equipment_type = { small_plane_naval_bomber_airframe cv_small_plane_airframe cv_small_plane_cas_airframe cv_small_plane_naval_bomber_airframe small_plane_cas_airframe }
+	research_categories = { mio_cat_all_naval_bomber_and_modules mio_cat_all_cas_and_modules }
+	tree_header_text = {
+		text = mio_header_aircraft_weapons
+		x = 2
+	}
+	tree_header_text = {
+		text = mio_header_equipment_and_specialization
+		x = 8
+	}
+	trait = {
+		token = UKR_navalair_root
+		name = UKR_navalair_root
+		icon = GFX_generic_mio_trait_icon_air_agility
+		special_trait_background = yes
+		position = { x = 5 y = 0 }
+		equipment_bonus = {
+			air_agility = -0.03
+		}
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.08
+		}
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_carrier_5
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_navalair_fighter_1
+		name = UKR_navalair_fighter_1
+		icon = GFX_generic_mio_trait_icon_unique
+		position = { x = 0 y = 1 }
+		any_parent = { UKR_navalair_root }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_navalair_fighter_2
+		name = UKR_navalair_fighter_2
+		icon = GFX_generic_mio_trait_icon_air_agility
+		position = { x = 0 y = 2 }
+		any_parent = { UKR_navalair_fighter_1 }
+		equipment_bonus = {
+			air_agility = 0.05
+		}
+	}
+	trait = {
+		token = UKR_navalair_fighter_3
+		name = UKR_navalair_fighter_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_combat
+		position = { x = 0 y = 3 }
+		any_parent = { UKR_navalair_fighter_2 }
+		equipment_bonus = {
+			air_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_torp_1
+		name = UKR_navalair_torp_1
+		icon = GFX_generic_mio_trait_icon_unique
+		position = { x = 1 y = 1 }
+		any_parent = { UKR_navalair_root }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_navalair_torp_2
+		name = UKR_navalair_torp_2
+		icon = GFX_generic_mio_department_icon_plane_fighter_combat
+		position = { x = 1 y = 2 }
+		any_parent = { UKR_navalair_torp_1 }
+		equipment_bonus = {
+			naval_strike_attack = 0.05
+		}
+	}
+	trait = {
+		token = UKR_navalair_torp_3
+		name = UKR_navalair_torp_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_conversion
+		position = { x = 1 y = 3 }
+		any_parent = { UKR_navalair_torp_2 }
+		equipment_bonus = {
+			naval_strike_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_dive_1
+		name = UKR_navalair_dive_1
+		icon = GFX_generic_mio_department_icon_plane_fighter_conversion
+		position = { x = 2 y = 1 }
+		any_parent = { UKR_navalair_root }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_navalair_dive_2
+		name = UKR_navalair_dive_2
+		icon = GFX_generic_mio_trait_icon_air_ground_attack
+		position = { x = 2 y = 2 }
+		any_parent = { UKR_navalair_dive_1 }
+		equipment_bonus = {
+			air_ground_attack = 0.05
+		}
+	}
+	trait = {
+		token = UKR_navalair_dive_3
+		name = UKR_navalair_dive_3
+		icon = GFX_generic_mio_trait_icon_air_ground_attack
+		position = { x = 2 y = 3 }
+		any_parent = { UKR_navalair_dive_2 }
+		equipment_bonus = {
+			air_ground_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_asw_1
+		name = UKR_navalair_asw_1
+		icon = GFX_generic_mio_department_icon_plane_fighter_technology
+		position = { x = 3 y = 1 }
+		any_parent = { UKR_navalair_root }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_navalair_asw_2
+		name = UKR_navalair_asw_2
+		icon = GFX_generic_mio_department_icon_plane_fighter_technology
+		position = { x = 3 y = 2 }
+		any_parent = { UKR_navalair_asw_1 }
+		equipment_bonus = {
+			surface_detection = 0.05
+		}
+	}
+	trait = {
+		token = UKR_navalair_asw_3
+		name = UKR_navalair_asw_3
+		icon = GFX_generic_mio_trait_icon_air_superiority
+		position = { x = 3 y = 3 }
+		any_parent = { UKR_navalair_asw_2 }
+		equipment_bonus = {
+			sub_detection = 0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_engine_1
+		name = UKR_navalair_engine_1
+		icon = GFX_generic_mio_trait_icon_air_superiority
+		position = { x = 4 y = 1 }
+		any_parent = { UKR_navalair_root }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_navalair_engine_2
+		name = UKR_navalair_engine_2
+		icon = GFX_generic_mio_trait_icon_night_penalty
+		position = { x = 4 y = 2 }
+		any_parent = { UKR_navalair_engine_1 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_carrier_5
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_navalair_engine_3
+		name = UKR_navalair_engine_3
+		icon = GFX_generic_mio_trait_icon_night_penalty
+		position = { x = 4 y = 3 }
+		any_parent = { UKR_navalair_engine_2 }
+		equipment_bonus = {
+			maximum_speed = 0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_mass_1
+		name = UKR_navalair_mass_1
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x = 6 y = 1 }
+		any_parent = { UKR_navalair_root }
+		production_bonus = {
+			production_capacity_factor = 0.03
+		}
+	}
+	trait = {
+		token = UKR_navalair_mass_2
+		name = UKR_navalair_mass_2
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x = 6 y = 2 }
+		any_parent = { UKR_navalair_mass_1 }
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+	trait = {
+		token = UKR_navalair_mass_3
+		name = UKR_navalair_mass_3
+		icon = GFX_generic_mio_trait_icon_weight
+		position = { x = 6 y = 3 }
+		any_parent = { UKR_navalair_mass_2 }
+		production_bonus = {
+			production_capacity_factor = 0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_cost_1
+		name = UKR_navalair_cost_1
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 7 y = 1 }
+		any_parent = { UKR_navalair_root }
+		production_bonus = {
+			production_cost_factor = -0.03
+		}
+	}
+	trait = {
+		token = UKR_navalair_cost_2
+		name = UKR_navalair_cost_2
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 7 y = 2 }
+		any_parent = { UKR_navalair_cost_1 }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = UKR_navalair_cost_3
+		name = UKR_navalair_cost_3
+		icon = GFX_generic_mio_trait_icon_weight
+		position = { x = 7 y = 3 }
+		any_parent = { UKR_navalair_cost_2 }
+		production_bonus = {
+			production_cost_factor = -0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_fold_1
+		name = UKR_navalair_fold_1
+		icon = GFX_generic_mio_trait_icon_strategic_attack
+		position = { x = 8 y = 1 }
+		any_parent = { UKR_navalair_root }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_carrier_3
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_navalair_fold_2
+		name = UKR_navalair_fold_2
+		icon = GFX_generic_mio_trait_icon_strategic_attack
+		position = { x = 8 y = 2 }
+		any_parent = { UKR_navalair_fold_1 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_carrier_5
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_navalair_fold_3
+		name = UKR_navalair_fold_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_combat
+		position = { x = 8 y = 3 }
+		any_parent = { UKR_navalair_fold_2 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_carrier_8
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_navalair_maint_1
+		name = UKR_navalair_maint_1
+		icon = GFX_generic_mio_department_icon_plane_fighter_combat
+		position = { x = 9 y = 1 }
+		any_parent = { UKR_navalair_root }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_3
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_navalair_maint_2
+		name = UKR_navalair_maint_2
+		icon = GFX_generic_mio_department_icon_plane_fighter_engine
+		position = { x = 9 y = 2 }
+		any_parent = { UKR_navalair_maint_1 }
+		equipment_bonus = {
+			reliability = 0.05
+		}
+	}
+	trait = {
+		token = UKR_navalair_maint_3
+		name = UKR_navalair_maint_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_engine
+		position = { x = 9 y = 3 }
+		any_parent = { UKR_navalair_maint_2 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_8
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_navalair_war_1
+		name = UKR_navalair_war_1
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 10 y = 1 }
+		any_parent = { UKR_navalair_root }
+		production_bonus = {
+			production_efficiency_cap_factor = 0.03
+		}
+	}
+	trait = {
+		token = UKR_navalair_war_2
+		name = UKR_navalair_war_2
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 10 y = 2 }
+		any_parent = { UKR_navalair_war_1 }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+	trait = {
+		token = UKR_navalair_war_3
+		name = UKR_navalair_war_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_production
+		position = { x = 10 y = 3 }
+		any_parent = { UKR_navalair_war_2 }
+		production_bonus = {
+			production_capacity_factor = 0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_system
+		name = UKR_navalair_system
+		icon = GFX_generic_mio_department_icon_plane_fighter_production
+		special_trait_background = yes
+		position = { x = 1 y = 4 }
+		all_parents = { UKR_navalair_torp_3  UKR_navalair_dive_3 }
+		mutually_exclusive = { UKR_navalair_air }
+		equipment_bonus = {
+			naval_strike_attack = 0.15
+		}
+	}
+	trait = {
+		token = UKR_navalair_air
+		name = UKR_navalair_air
+		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		special_trait_background = yes
+		position = { x = 3 y = 4 }
+		all_parents = { UKR_navalair_fighter_3  UKR_navalair_asw_3 }
+		mutually_exclusive = { UKR_navalair_system }
+		equipment_bonus = {
+			air_attack = 0.12
+			air_agility = 0.1
+		}
+	}
+	trait = {
+		token = UKR_navalair_combine
+		name = UKR_navalair_combine
+		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		special_trait_background = yes
+		position = { x = 6 y = 4 }
+		all_parents = { UKR_navalair_mass_3  UKR_navalair_cost_3 }
+		mutually_exclusive = { UKR_navalair_mob }
+		production_bonus = {
+			production_capacity_factor = 0.15
+			production_cost_factor = -0.08
+		}
+	}
+	trait = {
+		token = UKR_navalair_mob
+		name = UKR_navalair_mob
+		icon = GFX_generic_mio_department_icon_plane_fighter_line_efficiency
+		special_trait_background = yes
+		position = { x = 9 y = 4 }
+		all_parents = { UKR_navalair_mass_3  UKR_navalair_war_3 }
+		mutually_exclusive = { UKR_navalair_combine }
+		production_bonus = {
+			production_capacity_factor = 0.12
+			production_efficiency_cap_factor = 0.1
+		}
+	}
+}

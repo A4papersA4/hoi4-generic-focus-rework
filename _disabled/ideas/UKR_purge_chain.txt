@@ -1,0 +1,67 @@
+# 已缓存：大清洗系统（暂时没有设计意图，不参与加载）
+# 恢复方式：把本文件移回 common/ideas/ 并在 on_actions 里重新接上触发
+# 注意：UKR_rehabilitate_officers_effect / UKR_close_party_transition_effect 一并在
+#       _disabled/scripted_effects/UKR_purge_chain_effects.txt 里
+
+ideas = {
+	country = {
+UKR_army_purge_idea = { # 军队清洗 · 苏联大清洗系统结束后自动消失
+			allowed = { tag = UKR }
+			removal_cost = -1
+			cancel = {
+				SOV = {
+					NOT = { has_country_flag = SOV_paranoia_system_active_flag }
+				}
+			}
+			picture = generic_purge
+			modifier = {
+				army_org_factor = -0.15
+				army_morale_factor = -0.15
+				experience_gain_army_factor = -0.35
+			}
+		}
+		UKR_party_purge_idea = { # 党内整肃 · 永久
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_secret_police
+			modifier = {
+				communism_drift = 0.03
+				political_power_factor = 0.03
+				drift_defence_factor = 0.05
+			}
+		}
+		UKR_party_line_choice_idea = { # 党内斗争（永久）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				stability_factor = -0.15
+				political_power_factor = -0.15
+			}
+		}
+		UKR_great_purge_idea = { # 大清洗（永久）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_oppression
+			modifier = {
+				stability_factor = -0.15
+			}
+		}
+		UKR_rehabilitated_officers = { # 复职军官（治伤后替换 UKR_army_purge_idea）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				experience_gain_army_factor = 0.05
+			}
+		}
+		UKR_party_renewal = { # 党内更新（1939 平反后替换 UKR_great_purge_idea）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				stability_factor = 0.05
+			}
+		}
+	}
+}

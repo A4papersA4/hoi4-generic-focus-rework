@@ -1,0 +1,1642 @@
+# =============================================================================
+# 通用国策树（工业 / 陆军 / 空军）—— 57 个国策
+#
+# 本文件覆盖原版 common/national_focus/generic.txt：
+#   * 树 id 沿用原版 generic_focus，兼容原版 23 处 has_focus_tree = generic_focus
+#   * search_filter_prios 为原版全局定义，原样保留（国策筛选按钮排序用）
+#   * 原版 generic 树的 56 个国策（army_effort / industrial_effort /
+#     liberty_ethos / technology_sharing ...）随本文件一并被替换
+#
+# 约定：
+#   * 所有 focus id 使用 gft_ 前缀，ASCII 小写 + 下划线
+#   * 名称与描述在 localisation/simp_chinese/new_focus_l_simp_chinese.yml
+#   * 字段顺序：id > icon > prerequisite > mutually_exclusive > x > y > cost
+#                > search_filters > available_if_capitulated
+#                > continue_if_invalid > cancel_if_invalid
+#                > available > bypass > completion_reward > ai_will_do
+#   * 空 available / bypass / completion_reward 与 ai_will_do = { factor = 1 }
+#     属于默认行为，一律不写
+#
+# 待办：
+#   * 57 个 focus 的 completion_reward 目前全部为空 —— 点了没有任何效果
+# =============================================================================
+
+search_filter_prios = {
+	FOCUS_FILTER_POLITICAL = 1010
+	
+	FOCUS_FILTER_RESEARCH = 522
+	
+	FOCUS_FILTER_INDUSTRY = 509
+
+	FOCUS_FILTER_BALANCE_OF_POWER = 200
+	FOCUS_FILTER_SOV_POLITICAL_PARANOIA = 111
+	FOCUS_FILTER_PROPAGANDA = 110
+	FOCUS_FILTER_MISSIOLINI = 110
+	FOCUS_FILTER_ARMY_XP = 103
+	FOCUS_FILTER_NAVY_XP = 102
+	FOCUS_FILTER_AIR_XP = 101
+
+}
+
+focus_tree = {
+	id = generic_focus
+	country = {
+		factor = 1
+	}
+	default = yes
+	reset_on_civilwar = no
+	initial_show_position = { focus = gft_emphasis_construction }
+
+	focus = {
+		id = gft_emphasis_construction
+		icon = GFX_goal_generic_construction2
+		x = 4
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = gft_idea_building_slots
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_heavy_industry
+		icon = GFX_focus_generic_industry_1
+		prerequisite = {
+			focus = gft_emphasis_construction
+		}
+		x = 0
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_heavy_industry
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_light_industry
+		icon = GFX_focus_generic_industry_3
+		prerequisite = {
+			focus = gft_emphasis_construction
+		}
+		x = 9
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			add_ideas = gft_idea_construction_speed
+			capital_scope = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_resource_extraction
+		icon = GFX_focus_generic_resource_extraction
+		prerequisite = {
+			focus = gft_emphasis_construction
+		}
+		x = 4
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			random_owned_controlled_state = {
+				random_list = {
+					1 = {
+						add_resource = {
+							type = steel
+							amount = 10
+						}
+					}
+					1 = {
+						add_resource = {
+							type = steel
+							amount = 20
+						}
+					}
+					1 = {
+						add_resource = {
+							type = steel
+							amount = 30
+						}
+					}
+					1 = {
+						add_resource = {
+							type = aluminium
+							amount = 10
+						}
+					}
+					1 = {
+						add_resource = {
+							type = aluminium
+							amount = 20
+						}
+					}
+					1 = {
+						add_resource = {
+							type = aluminium
+							amount = 30
+						}
+					}
+					1 = {
+						add_resource = {
+							type = rubber
+							amount = 10
+						}
+					}
+					1 = {
+						add_resource = {
+							type = rubber
+							amount = 20
+						}
+					}
+					1 = {
+						add_resource = {
+							type = rubber
+							amount = 30
+						}
+					}
+					1 = {
+						add_resource = {
+							type = tungsten
+							amount = 10
+						}
+					}
+					1 = {
+						add_resource = {
+							type = tungsten
+							amount = 20
+						}
+					}
+					1 = {
+						add_resource = {
+							type = tungsten
+							amount = 30
+						}
+					}
+					1 = {
+						add_resource = {
+							type = chromium
+							amount = 10
+						}
+					}
+					1 = {
+						add_resource = {
+							type = chromium
+							amount = 20
+						}
+					}
+					1 = {
+						add_resource = {
+							type = chromium
+							amount = 30
+						}
+					}
+					1 = {
+						add_resource = {
+							type = oil
+							amount = 10
+						}
+					}
+					1 = {
+						add_resource = {
+							type = oil
+							amount = 20
+						}
+					}
+					1 = {
+						add_resource = {
+							type = oil
+							amount = 30
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_national_resource_bureau
+		icon = GFX_focus_generic_mineral_prospecting
+		prerequisite = {
+			focus = gft_resource_extraction
+		}
+		x = 4
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			add_ideas = gft_idea_resource_nationalization
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_textile_machinery
+		icon = GFX_focus_CHL_enlarge_the_textile_industries
+		prerequisite = {
+			focus = gft_light_industry
+		}
+		x = 8
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			capital_scope = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_chemical_plant
+		icon = GFX_focus_SIA_chemical_imports
+		prerequisite = {
+			focus = gft_light_industry
+		}
+		x = 6
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		continue_if_invalid = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			add_ideas = gft_idea_chemical_plant
+			capital_scope = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_coal_steel_complex
+		icon = GFX_focus_generic_steel_mill
+		prerequisite = { focus = gft_heavy_industry }
+		x = 2
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			capital_scope = {
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_resource = {
+					type = coal
+					amount = 5
+				}
+			}
+			random_owned_controlled_state = {
+				add_resource = {
+					type = steel
+					amount = 5
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_machinery_center
+		icon = GFX_focus_generic_industrial_experts
+		prerequisite = { focus = gft_heavy_industry }
+		x = 0
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_machinery
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+			add_ideas = gft_idea_rifle_cost
+			capital_scope = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_national_grid
+		icon = GFX_focus_generic_electrification
+		prerequisite = { focus = gft_heavy_industry }
+		x = -2
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_grid_expansion
+		icon = GFX_focus_generic_energy
+		prerequisite = { focus = gft_national_grid }
+		x = -2
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_rubber_industry
+		icon = GFX_focus_generic_rubber
+		prerequisite = { focus = gft_light_industry }
+		x = 10
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		available = {
+			has_tech = rubber_processing
+		}
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = rubber
+					amount = 15
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_machine_tools
+		icon = GFX_focus_generic_modernize_industry
+		prerequisite = { focus = gft_machinery_center }
+		x = 0
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		available = {
+			has_tech = basic_machine_tools
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_machine_tools
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_domestic_fertilizer
+		icon = GFX_focus_CHI_found_fertiliser_plant
+		prerequisite = { focus = gft_chemical_plant }
+		x = 6
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_fertilizer
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_handicraft_coop
+		icon = GFX_focus_generic_workers
+		prerequisite = { focus = gft_light_industry }
+		x = 12
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_handicraft
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_light_industry_machinery
+		icon = GFX_focus_generic_mass_production
+		prerequisite = { focus = gft_handicraft_coop }
+		x = 12
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_light_machinery
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_heavy_machinery_plant
+		icon = GFX_focus_generic_industry_2
+		prerequisite = { focus = gft_machine_tools }
+		x = 0
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_heavy_machinery
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_five_year_plan
+		icon = GFX_focus_ROM_our_own_five_year_plans
+		prerequisite = { focus = gft_heavy_industry }
+		x = -4
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_timed_idea = {
+				idea = gft_idea_five_year_plan
+				days = 730
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_uniform_supply
+		icon = GFX_focus_generic_military_industry
+		prerequisite = { focus = gft_textile_machinery }
+		x = 8
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_uniform_supply
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_resource_extraction_plan
+		icon = GFX_focus_generic_mining_industry
+		prerequisite = { focus = gft_national_resource_bureau }
+		x = 4
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			custom_effect_tooltip = gft_tt_unlock_resource_decisions
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_blast_furnaces
+		icon = GFX_focus_generic_steel
+		prerequisite = { focus = gft_coal_steel_complex }
+		x = 2
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			capital_scope = {
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_resource = {
+					type = coal
+					amount = 12
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_aircraft_manufacturing
+		icon = GFX_focus_generic_aircraft_production
+		prerequisite = { focus = gft_rubber_industry }
+		x = 10
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_aircraft_cost
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_synthetic_oil
+		icon = GFX_goal_generic_oil_refinery
+		prerequisite = { focus = gft_emphasis_construction }
+		x = -6
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			capital_scope = {
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_fuel_industry
+		icon = GFX_focus_generic_stockpile_fuel
+		prerequisite = { focus = gft_synthetic_oil }
+		x = -6
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_fuel_industry
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_nonferrous_smelting
+		icon = GFX_focus_generic_aluminum
+		prerequisite = { focus = gft_blast_furnaces }
+		x = 2
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			capital_scope = {
+				add_resource = {
+					type = aluminium
+					amount = 15
+				}
+				add_resource = {
+					type = chromium
+					amount = 15
+				}
+				add_resource = {
+					type = tungsten
+					amount = 15
+				}
+			}
+			add_ideas = gft_idea_resource_efficiency
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_army_effort
+		icon = GFX_focus_generic_army_attack
+		x = -12
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			army_experience = 50
+			add_doctrine_cost_reduction = {
+				name = gft_army_card
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_decentralization
+		icon = GFX_focus_generic_self_management
+		prerequisite = { focus = gft_army_effort }
+		mutually_exclusive = { focus = gft_centralization }
+		x = -14
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_decentralization
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_centralization
+		icon = GFX_focus_generic_improve_the_administration_2
+		prerequisite = { focus = gft_army_effort }
+		mutually_exclusive = { focus = gft_decentralization }
+		x = -10
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_centralization
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_armored_warfare
+		icon = GFX_focus_generic_army_tanks2
+		prerequisite = { focus = gft_decentralization focus = gft_centralization }
+		mutually_exclusive = { focus = gft_grand_battle_plan focus = gft_militia_forces focus = gft_superior_firepower }
+		x = -15
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			recruit_character = GFT_armor_chief
+		}
+		ai_will_do = { factor = 12 }
+
+
+
+	}
+	focus = {
+		id = gft_grand_battle_plan
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = gft_decentralization focus = gft_centralization }
+		mutually_exclusive = { focus = gft_armored_warfare focus = gft_superior_firepower focus = gft_militia_forces }
+		x = -13
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			recruit_character = GFT_strategy_chief
+		}
+		ai_will_do = { factor = 12 }
+
+
+
+	}
+	focus = {
+		id = gft_superior_firepower
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = gft_centralization focus = gft_decentralization }
+		mutually_exclusive = { focus = gft_grand_battle_plan focus = gft_militia_forces focus = gft_armored_warfare }
+		x = -11
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			recruit_character = GFT_artillery_chief
+		}
+		ai_will_do = { factor = 12 }
+
+
+
+	}
+	focus = {
+		id = gft_militia_forces
+		icon = GFX_focus_generic_limited_social_mobilization
+		prerequisite = { focus = gft_centralization focus = gft_decentralization }
+		mutually_exclusive = { focus = gft_superior_firepower focus = gft_grand_battle_plan focus = gft_armored_warfare }
+		x = -9
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		available_if_capitulated = yes
+		completion_reward = {
+			recruit_character = GFT_militia_chief
+		}
+		ai_will_do = { factor = 12 }
+
+
+
+	}
+	focus = {
+		id = gft_mass_movement
+		icon = GFX_focus_generic_full_social_mobilization
+		prerequisite = { focus = gft_militia_forces }
+		x = -9
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_mass_movement
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_armored_spearhead
+		icon = GFX_focus_generic_tank_assault
+		prerequisite = { focus = gft_armored_warfare }
+		x = -15
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_spearhead
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = armor
+			}
+			add_ideas = gft_idea_tank_breakthrough
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_mechanization
+		icon = GFX_focus_generic_mechanized
+		prerequisite = { focus = gft_armored_spearhead }
+		x = -15
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_motor
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = motorized_equipment
+			}
+			add_ideas = gft_idea_mechanized_org
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_guerrilla_warfare
+		icon = GFX_focus_CHI_guerrilla_warfare
+		prerequisite = { focus = gft_mass_movement }
+		x = -9
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_guerrilla
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_careful_planning
+		icon = GFX_focus_generic_combined_arms
+		prerequisite = { focus = gft_grand_battle_plan }
+		x = -13
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_careful_planning
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_surprise_attack
+		icon = GFX_focus_generic_infiltration
+		prerequisite = { focus = gft_careful_planning }
+		x = -13
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_surprise_attack
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_artillery_barrage
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = gft_superior_firepower }
+		x = -11
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_artillery_barrage
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_overwhelming_firepower
+		icon = GFX_focus_generic_railway_gun
+		prerequisite = { focus = gft_artillery_barrage }
+		x = -11
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_rocket_artillery
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_army_modernization
+		icon = GFX_focus_chi_army_reform
+		prerequisite = { focus = gft_surprise_attack focus = gft_mechanization focus = gft_overwhelming_firepower focus = gft_guerrilla_warfare }
+		x = -12
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_army_modernization
+		}
+		ai_will_do = { factor = 12 }
+
+
+	}
+	focus = {
+		id = gft_air_force_reform
+		icon = GFX_focus_generic_air_research_boost
+		x = -25
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			air_experience = 50
+			add_doctrine_cost_reduction = {
+				name = gft_air_reform
+				cost_reduction = 0.25
+				uses = 1
+				category = air_doctrine
+			}
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_fighters
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = { focus = gft_air_force_reform }
+		mutually_exclusive = { focus = gft_close_air_support focus = gft_bombers }
+		x = -22
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_fighters
+				bonus = 1.0
+				uses = 1
+				category = light_fighter
+			}
+			air_experience = 25
+			add_ideas = gft_idea_air_superiority
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_bombers
+		icon = GFX_goal_generic_air_bomber
+		prerequisite = { focus = gft_air_force_reform }
+		mutually_exclusive = { focus = gft_fighters focus = gft_close_air_support }
+		x = -18
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_bombers
+				bonus = 1.0
+				uses = 1
+				category = cat_strategic_bomber
+			}
+			air_experience = 25
+			add_ideas = gft_idea_strategic_bombing
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_close_air_support
+		icon = GFX_focus_generic_cas_aircraft
+		prerequisite = { focus = gft_air_force_reform }
+		mutually_exclusive = { focus = gft_fighters focus = gft_bombers }
+		x = -20
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_cas
+				bonus = 1.0
+				uses = 1
+				category = cas_bomber
+			}
+			air_experience = 25
+			add_ideas = gft_idea_close_air_support
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_aviation_club
+		icon = GFX_focus_generic_pilot_training
+		prerequisite = { focus = gft_air_force_reform }
+		x = -28
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = {
+				name = gft_aviation
+				bonus = 1.0
+				uses = 1
+				category = light_fighter
+			}
+			add_ideas = gft_idea_aviation_club
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_women_pilots
+		icon = GFX_focus_generic_women_in_military
+		prerequisite = { focus = gft_air_force_reform }
+		x = -31
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_manpower = 2000
+			set_rule = {
+				can_generate_female_aces = yes
+			}
+			add_ideas = gft_idea_women_pilots
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_paratroopers
+		icon = GFX_focus_generic_paratrooper
+		prerequisite = { focus = gft_air_force_reform }
+		x = -25
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = {
+				name = gft_para
+				bonus = 1.0
+				uses = 1
+				technology = paratroopers
+			}
+			add_equipment_to_stockpile = {
+				type = transport_plane_equipment
+				amount = 50
+			}
+			add_ideas = gft_idea_paratroopers
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_air_force_reorganization
+		icon = GFX_focus_JAP_unify_the_air_forces
+		prerequisite = { focus = gft_aviation_club }
+		x = -28
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			air_experience = 50
+			add_ideas = gft_idea_unified_air_force
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_air_logistics_reform
+		icon = GFX_focus_generic_supply_line
+		prerequisite = { focus = gft_air_force_reorganization }
+		x = -30
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			air_experience = 25
+			add_equipment_to_stockpile = {
+				type = transport_plane_equipment
+				amount = 25
+			}
+			add_ideas = gft_idea_air_logistics
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_rotor_wing_aircraft
+		icon = GFX_focus_generic_early_helicopter
+		prerequisite = { focus = gft_fighters focus = gft_close_air_support focus = gft_bombers }
+		x = -20
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_breakthrough_progress = {
+				specialization = specialization_air
+				value = 0.5
+			}
+			add_tech_bonus = {
+				name = gft_heli
+				bonus = 0.15
+				uses = 1
+				category = rocketry
+			}
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_rocket_research
+		icon = GFX_focus_rocketry
+		prerequisite = { focus = gft_rotor_wing_aircraft }
+		x = -20
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = {
+				name = gft_rocketry
+				bonus = 3.0
+				uses = 1
+				category = rocketry
+			}
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_radar_network
+		icon = GFX_goal_generic_radar
+		prerequisite = { focus = gft_air_force_reorganization }
+		x = -26
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = {
+				name = gft_radar
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = gft_idea_radar_network
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_sky_warriors
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = { focus = gft_air_force_reorganization }
+		x = -28
+		y = 4
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			air_experience = 25
+			add_ideas = gft_idea_sky_warriors
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_rulers_of_the_sky
+		icon = GFX_focus_generic_jet_planes
+		prerequisite = { focus = gft_air_logistics_reform }
+		prerequisite = { focus = gft_sky_warriors }
+		prerequisite = { focus = gft_radar_network }
+		x = -28
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		available_if_capitulated = yes
+		completion_reward = {
+			air_experience = 50
+			add_ideas = gft_idea_rulers_of_the_sky
+		}
+		ai_will_do = { factor = 8 }
+
+
+	}
+	focus = {
+		id = gft_production_from_life
+		icon = GFX_focus_generic_full_employment
+		prerequisite = { focus = gft_domestic_fertilizer }
+		prerequisite = { focus = gft_uniform_supply }
+		prerequisite = { focus = gft_aircraft_manufacturing }
+		prerequisite = { focus = gft_light_industry_machinery }
+		x = 9
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_production_from_life
+		}
+		ai_will_do = { factor = 25 }
+
+
+	}
+	focus = {
+		id = gft_self_sufficiency
+		icon = GFX_focus_BRA_autarky
+		prerequisite = { focus = gft_production_from_life }
+		x = 9
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_self_sufficiency
+		}
+		ai_will_do = { factor = 25 }
+
+	}
+	focus = {
+		id = gft_education_reform
+		icon = GFX_focus_generic_education
+		x = -5
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_tech_bonus = {
+				name = gft_electronics_card
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+		}
+
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_literacy_campaign
+		icon = GFX_focus_ROM_improve_rural_literacy
+		prerequisite = { focus = gft_education_reform }
+		x = -4
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = gft_idea_edu_literacy
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_talent_return
+		icon = GFX_focus_NOR_moscows_education_centers
+		prerequisite = { focus = gft_education_reform }
+		x = -10
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_edu_talent
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_vocational_school
+		icon = GFX_focus_BEL_antwerp_maritime_academy
+		prerequisite = { focus = gft_education_reform }
+		x = -6
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_edu_vocational
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_national_university
+		icon = GFX_focus_generic_university_1
+		prerequisite = { focus = gft_education_reform }
+		x = -2
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = gft_idea_edu_university
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_night_school
+		icon = GFX_focus_generic_university_2
+		prerequisite = { focus = gft_edu_vocational_school focus = gft_edu_literacy_campaign }
+		x = -5
+		y = 9
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_edu_night_school
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_literacy_rate
+		icon = GFX_focus_SWE_education_reform
+		prerequisite = { focus = gft_edu_night_school }
+		prerequisite = { focus = gft_edu_literacy_campaign }
+		x = -4
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_edu_literacy_rate
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_apprenticeship
+		icon = GFX_focus_IRQ_baghdad_colleges_of_engineering_and_education
+		prerequisite = { focus = gft_edu_night_school }
+		prerequisite = { focus = gft_edu_vocational_school }
+		x = -6
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_edu_apprenticeship
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_national_academy
+		icon = GFX_focus_research
+		prerequisite = { focus = gft_edu_national_university }
+		x = -2
+		y = 9
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = gft_idea_edu_academy
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_study_abroad
+		icon = GFX_focus_generic_university_3
+		prerequisite = { focus = gft_edu_national_academy }
+		x = -2
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			custom_effect_tooltip = gft_tt_unlock_study_abroad
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_compulsory_education
+		icon = GFX_focus_POL_nationalist_education
+		prerequisite = { focus = gft_education_reform }
+		x = -8
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_edu_compulsory
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_teachers_college
+		icon = GFX_focus_AUS_womens_education_initiative
+		prerequisite = { focus = gft_edu_compulsory_education }
+		x = -8
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_ideas = gft_idea_edu_teachers
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_research_friendly
+		icon = GFX_focus_research2
+		prerequisite = { focus = gft_education_reform }
+		x = 0
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			custom_effect_tooltip = gft_tt_unlock_research_sharing
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_science_without_borders
+		icon = GFX_focus_generic_socialist_science
+		prerequisite = { focus = gft_edu_research_friendly }
+		x = 0
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			custom_effect_tooltip = gft_tt_unlock_science_exchange
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = gft_edu_science_nation
+		icon = GFX_focus_AFG_education_reform
+		prerequisite = { focus = gft_edu_apprenticeship }
+		prerequisite = { focus = gft_edu_teachers_college }
+		prerequisite = { focus = gft_edu_literacy_rate }
+		prerequisite = { focus = gft_edu_study_abroad }
+		x = -5
+		y = 11
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = yes
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = gft_idea_edu_science_nation
+		}
+
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = generic_focus_new
+		icon = GFX_goal_unknown
+		x = 23
+		y = 1
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_2
+		icon = GFX_goal_unknown
+		x = 16
+		y = 2
+		prerequisite = { focus = generic_focus_new }
+		mutually_exclusive = { focus = generic_focus_new_3 focus = generic_focus_new_4 }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_3
+		icon = GFX_goal_unknown
+		x = 18
+		y = 2
+		prerequisite = { focus = generic_focus_new }
+		mutually_exclusive = { focus = generic_focus_new_2 focus = generic_focus_new_4 }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_4
+		icon = GFX_goal_unknown
+		x = 20
+		y = 2
+		prerequisite = { focus = generic_focus_new }
+		mutually_exclusive = { focus = generic_focus_new_3 focus = generic_focus_new_2 }
+		cost = 5
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+}

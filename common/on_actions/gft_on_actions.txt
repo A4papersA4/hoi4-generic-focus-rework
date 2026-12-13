@@ -1,0 +1,16 @@
+# 「科研友好型国家」：开启后每月给一张科技加成卡
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { has_country_flag = gft_research_sharing_on }
+				add_tech_bonus = {
+					name = gft_sharing_monthly
+					bonus = 1.0
+					uses = 1
+					category = industry
+				}
+			}
+		}
+	}
+}

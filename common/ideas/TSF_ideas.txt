@@ -1,0 +1,18 @@
+ideas = {
+
+	country = {
+
+		# 巴库油田：苏联最大的石油产地，也是最好炸的目标
+		TSF_baku_oil_idea = {
+			picture = generic_fuel_reserves
+			removal_cost = -1
+
+			modifier = {
+				production_oil_factor = 0.25
+				fuel_gain_factor = 0.15
+			}
+		}
+
+
+	}
+}

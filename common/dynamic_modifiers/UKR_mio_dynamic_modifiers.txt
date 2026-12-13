@@ -1,0 +1,72 @@
+####################################################################
+# 军工组织专用动态修正
+# 用途：MIO trait 里 equipment_bonus 表达不了的属性（修理/夜战/侦察）
+# 用法：trait 的 on_complete = { FROM = { add_dynamic_modifier = { modifier = <id> } } }
+####################################################################
+
+UKR_mio_dyn_repair_3 = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	repair_speed_factor = 0.03
+}
+
+UKR_mio_dyn_repair_5 = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	repair_speed_factor = 0.05
+}
+
+UKR_mio_dyn_repair_8 = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	repair_speed_factor = 0.08
+}
+
+UKR_mio_dyn_night_fighter = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_air_air_combat_trainer_commonwealth_2d
+	air_night_penalty = -0.05
+}
+
+UKR_mio_dyn_recon = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_intel_bonus
+	recon_factor = 0.04
+}
+
+UKR_mio_dyn_repair_10 = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	repair_speed_factor = 0.10
+}
+
+UKR_mio_dyn_invasion = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	naval_invasion_capacity = 5
+}
+
+UKR_mio_dyn_amphib = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus
+	amphibious_invasion_defence = 0.08
+}
+
+UKR_mio_dyn_carrier_3 = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_intel_bonus
+	carrier_capacity_penalty_reduction = -0.03
+}
+
+UKR_mio_dyn_carrier_5 = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_intel_bonus
+	carrier_capacity_penalty_reduction = -0.05
+}
+
+UKR_mio_dyn_carrier_8 = { #NATIONAL SPIRIT
+	enable = { always = yes }
+	icon = GFX_idea_generic_intel_bonus
+	carrier_capacity_penalty_reduction = -0.08
+}
+

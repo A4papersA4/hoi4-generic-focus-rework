@@ -1,0 +1,53 @@
+spriteTypes = {
+
+	# 斯坦尼斯拉夫·科西奥尔（用户提供头像）
+	spriteType = {
+		name = "GFX_portrait_UKR_Stanislav_Kosior"
+		texturefile = "gfx/leaders/UKR/Stanislav_Kosior.dds"
+	}
+
+	# 乌克兰国策重置 · 领袖肖像注册
+	spriteType = {
+		name = "GFX_portrait_UKR_nikita_khrushchev"
+		texturefile = "gfx/leaders/UKR/Nikita_Khrushchev.dds"
+	}
+
+	# 顾问图标（复用原版苏联同名人物的肖像 dds）
+	spriteType = {
+		name = "GFX_idea_grigory_kulik"
+		texturefile = "gfx/leaders/SOV/Portrait_Soviet_Grigory_Kulik.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_rodion_malinovsky"
+		texturefile = "gfx/leaders/SOV/Portrait_Soviet_Rodion_Malinovsky.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_kirill_moskalenko"
+		texturefile = "gfx/leaders/SOV/Portrait_Soviet_Kirill_Moskalenko.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_pavel_rybalko"
+		texturefile = "gfx/leaders/SOV/portrait_SOV_pavel_rybalko.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_andrey_yeryomenko"
+		texturefile = "gfx/leaders/SOV/Portrait_Soviet_Andrey_Yeryomenko.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ivan_chernyakhovsky"
+		texturefile = "gfx/leaders/SOV/Portrait_Soviet_Ivan_Chernyakhovsky.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_nikolay_vatutin"
+		texturefile = "gfx/leaders/SOV/Portrait_Soviet_Nikolai_Fyodorovich_Vatutin.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_filipp_oktyabrsky"
+		texturefile = "gfx/leaders/SOV/Portrait_Soviet_Filipp_Oktyabrsky.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_sidor_kovpak"
+		texturefile = "gfx/leaders/SOV/portrait_SOV_sidor_kovpak.dds"
+	}
+
+}

@@ -1,0 +1,58 @@
+﻿add_namespace = UKR_trotsky
+
+# ============================================================
+# 托洛茨基联动：苏联走反对派/托派路线时，乌克兰必须表态
+# 触发：on_monthly 检测全局 flag 与苏联国策
+# ============================================================
+
+# 托洛茨基被交到斯大林手里（原版 AAT 事件链的全局 flag）
+country_event = {
+	id = UKR_trotsky.1
+	title = UKR_trotsky.1.t
+	desc = UKR_trotsky.1.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_trotsky.1.a
+		# 配合清洗：交出几个“托派分子”，莫斯科记你一功
+		add_to_variable = { UKR_moscow_trust = 10 }
+		UKR_refresh_trust_state_effect = yes
+		UKR_purge_one_character_effect = yes
+		add_stability = -0.05
+	}
+	option = {
+		name = UKR_trotsky.1.b
+		# 拖延：不主动交人，莫斯科不高兴
+		add_to_variable = { UKR_moscow_trust = -10 }
+		UKR_refresh_trust_state_effect = yes
+		add_stability = 0.05
+	}
+}
+
+# 苏联出现「右派与托派联盟」
+country_event = {
+	id = UKR_trotsky.2
+	title = UKR_trotsky.2.t
+	desc = UKR_trotsky.2.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_trotsky.2.a
+		# 呼应托洛茨基：不断革命，乌克兰也可以谈自治
+		add_to_variable = { UKR_moscow_trust = -20 }
+		add_to_variable = { UKR_national_awakening = 10 }
+		army_experience = 20
+		UKR_refresh_trust_state_effect = yes
+	}
+	option = {
+		name = UKR_trotsky.2.b
+		# 忠于斯大林：把托派当成新的清洗理由
+		add_to_variable = { UKR_moscow_trust = 15 }
+		UKR_refresh_trust_state_effect = yes
+		add_stability = 0.05
+	}
+}

@@ -1,0 +1,154 @@
+####################################################################
+# 乌克兰国策通用效果
+# 注意：HOI4 的 scripted_effect 不支持 $参数$ 替换，所以这里全部写死，不做参数化
+####################################################################
+
+UKR_dev_west = {
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 91 state = 93 state = 200 state = 199 state = 73 state = 80 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 91 state = 93 state = 200 state = 199 state = 73 state = 80 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 91 state = 93 state = 200 state = 199 state = 73 state = 80 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+}
+
+UKR_dev_north = {
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 201 state = 225 state = 202 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 201 state = 225 state = 202 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 201 state = 225 state = 202 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+}
+
+UKR_dev_central = {
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 193 state = 203 state = 198 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 193 state = 203 state = 198 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 193 state = 203 state = 198 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+}
+
+UKR_dev_east = {
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 221 state = 227 state = 228 state = 259 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 221 state = 227 state = 228 state = 259 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 221 state = 227 state = 228 state = 259 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+}
+
+UKR_dev_south = {
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 192 state = 196 state = 197 state = 226 state = 766 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 192 state = 196 state = 197 state = 226 state = 766 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 192 state = 196 state = 197 state = 226 state = 766 } }
+		random_list = {
+			34 = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			33 = { add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+		}
+	}
+}
+
+UKR_dev_any_small = {
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 192 state = 193 state = 196 state = 197 state = 198 state = 199 state = 200 state = 201 state = 202 state = 203 state = 221 state = 225 state = 226 state = 227 state = 228 state = 259 } }
+		add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 192 state = 193 state = 196 state = 197 state = 198 state = 199 state = 200 state = 201 state = 202 state = 203 state = 221 state = 225 state = 226 state = 227 state = 228 state = 259 } }
+		add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = ROOT  OR = { state = 192 state = 193 state = 196 state = 197 state = 198 state = 199 state = 200 state = 201 state = 202 state = 203 state = 221 state = 225 state = 226 state = 227 state = 228 state = 259 } }
+		add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+	}
+}

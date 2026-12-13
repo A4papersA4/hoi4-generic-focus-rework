@@ -1,0 +1,396 @@
+## 乌克兰国策重置 · on_actions
+## HOI4 允许多文件同名 action 块合并执行（原版各 DLC 均如此）
+## 注意：action 块内效果直接书写（无需 ROOT = {} 包装）；
+##       on_capitulation 的 ROOT 即投降国、FROM 即胜利者
+## 纪律：effect 顶层不能裸写 limit，必须包在 if = { limit = { ... } ... } 里
+
+on_actions = {
+
+	# ========== 变量初始化 ==========
+	# 放在 on_startup 而不是 history 文件：history 对口令支持不完整
+	# 注意：on_startup 本身没有国家 scope（error.log: tag 报 Invalid Scope / provided: None），
+	#      必须用 every_country 进入国家 scope，否则整段效果被跳过、压力变量永远是空的。
+	on_startup = {
+		effect = {
+
+			every_country = {
+				limit = { tag = UKR }
+				UKR_init_pressure_variables_effect = yes
+				UKR_refresh_trust_state_effect = yes
+	
+			}
+
+			# 诊断钩子：开局跑一次自检（on_startup 无国家 scope，用 UKR = { } 进入）
+			UKR = {
+				UKR_debug_selfcheck = yes
+			}
+
+			# ========== 国策追加链 · 动态修正变量初始化 ==========
+			# 依据：dynamic_modifiers 把修正值写成变量名（原版 SOV/DEN 范式）。
+			# 必须显式置 0：add_to_variable 作用在未定义变量上行为不可靠。
+			UKR = {
+				# 计划生育链（设计表 96–119：反堕胎法起点 + 五个追加）
+				set_variable = { UKR_fp_monthly_population = 0 }
+				set_variable = { UKR_fp_conscription = 0 }
+				set_variable = { UKR_fp_consumer_goods = 0 }
+				set_variable = { UKR_fp_stability = 0 }
+
+				# 集体化链（设计表 15 / 27 / 38 / 47 / 48）
+				set_variable = { UKR_col_factory = 0 }
+				set_variable = { UKR_col_efficiency_gain = 0 }
+				set_variable = { UKR_col_retention = 0 }
+				set_variable = { UKR_col_consumer_goods = 0 }
+				set_variable = { UKR_col_civil_build = 0 }
+
+				# 黑海渔业链（设计表 31 / 42 / 50）
+				set_variable = { UKR_fish_consumer_goods = 0 }
+				set_variable = { UKR_fish_naval_base = 0 }
+				set_variable = { UKR_fish_civ_build = 0 }
+				set_variable = { UKR_fish_convoy_cost = 0 }
+			}
+
+		}
+	}
+
+	# ========== 莫斯科压力阶梯 + 清洗季度推进 ==========
+	# 原版没有 on_civil_war_start，但这里有更细的阈值需求，统一用 on_monthly
+	on_monthly = {
+		effect = {
+			# 诊断钩子：控制台 set_country_flag UKR_debug_on 后每月输出
+			if = {
+				limit = { tag = UKR  has_country_flag = UKR_debug_on }
+				UKR_debug_selfcheck = yes
+				UKR_debug_chain_probe = yes
+				UKR_debug_dump = yes
+			}
+
+			if = {
+				limit = { tag = UKR }
+				UKR_purge_cycle_tick_effect = yes
+
+				# 月度刷新：信任跨 ±50 时切换 UKR_central_favor / UKR_under_suspicion。
+				# 之前只有 on_startup 调过一次，国策/决议改了 trust 之后状态精神不会跟着变。
+				UKR_refresh_trust_state_effect = yes
+
+				# 干部池下限保护：初始 12，单条国策可能一次扣 20，不夹会在面板上显示负数。
+				clamp_variable = { var = UKR_cadre_pool min = 0 max = 100 }
+
+				# ========== 国策追加链 · 动态修正自愈 ==========
+				# 旧存档（动态修正尚未挂载）或异常路径下补挂，避免「点完国策没效果」。
+				if = {
+					limit = {
+						has_completed_focus = UKR_anti_abortion_law
+						NOT = { has_dynamic_modifier = { modifier = UKR_dm_family_planning } }
+					}
+					add_dynamic_modifier = { modifier = UKR_dm_family_planning }
+					force_update_dynamic_modifier = yes
+				}
+				if = {
+					limit = {
+						has_completed_focus = UKR_collectivization
+						NOT = { has_dynamic_modifier = { modifier = UKR_dm_collectivization } }
+					}
+					add_dynamic_modifier = { modifier = UKR_dm_collectivization }
+					force_update_dynamic_modifier = yes
+				}
+				if = {
+					limit = {
+						has_completed_focus = UKR_black_sea_fishing
+						NOT = { has_dynamic_modifier = { modifier = UKR_dm_black_sea_fishing } }
+					}
+					add_dynamic_modifier = { modifier = UKR_dm_black_sea_fishing }
+					force_update_dynamic_modifier = yes
+				}
+
+				if = {
+					limit = { has_country_flag = UKR_independent }
+					# 已独立：阶梯不再上升，交给 UKR_pressure.5 处理
+				}
+				else_if = {
+					limit = {
+						NOT = { has_country_flag = UKR_pressure_L1_done }
+						check_variable = { var = UKR_moscow_trust value = 0 compare = less_than }
+						SOV = { exists = yes }
+						SOV = { has_country_flag = SOV_paranoia_system_active_flag }
+						SOV = { check_variable = { var = SOV_paranoia value = 50 compare = greater_than_or_equals } }
+					}
+					set_country_flag = UKR_pressure_L1_done
+# [已停用事件] country_event = { id = UKR_pressure.1 days = 3 }
+				}
+				else_if = {
+					limit = {
+						has_country_flag = UKR_pressure_L1_done
+						NOT = { has_country_flag = UKR_pressure_L2_done }
+						OR = {
+							check_variable = { var = UKR_purge_debt value = 2 compare = greater_than_or_equals }
+							AND = {
+								SOV = { exists = yes }
+								SOV = { check_variable = { var = SOV_paranoia value = 65 compare = greater_than_or_equals } }
+							}
+						}
+					}
+					set_country_flag = UKR_pressure_L2_done
+# [已停用事件] country_event = { id = UKR_pressure.2 days = 3 }
+				}
+				else_if = {
+					limit = {
+						has_country_flag = UKR_pressure_L2_done
+						NOT = { has_country_flag = UKR_pressure_L3_done }
+						SOV = { exists = yes }
+						SOV = { check_variable = { var = SOV_paranoia value = 75 compare = greater_than_or_equals } }
+					}
+					set_country_flag = UKR_pressure_L3_done
+# [已停用事件] country_event = { id = UKR_pressure.3 days = 3 }
+				}
+				else_if = {
+					limit = {
+						has_country_flag = UKR_pressure_L3_done
+						NOT = { has_country_flag = UKR_pressure_L4_done }
+						SOV = { exists = yes }
+						SOV = { check_variable = { var = SOV_paranoia value = 85 compare = greater_than_or_equals } }
+					}
+					set_country_flag = UKR_pressure_L4_done
+# [已停用事件] country_event = { id = UKR_pressure.4 days = 3 }
+				}
+			}
+
+			# ========== 国名沿革（史实） ==========
+			# 1936 开局：乌克兰社会主义苏维埃共和国（УСРР）
+			# 1937.12.5 苏联新宪法后：乌克兰苏维埃社会主义共和国（УРСР）
+			# 独立后：乌克兰人民共和国
+			if = {
+				limit = { tag = UKR }
+				if = {
+					limit = {
+						has_country_flag = UKR_independent
+						NOT = { has_country_flag = UKR_name_unr_set }
+					}
+					set_country_flag = UKR_name_unr_set
+					set_cosmetic_tag = UKR_unr
+				}
+				else_if = {
+					limit = {
+						date > 1937.12.5
+						NOT = { has_country_flag = UKR_name_1937_set }
+					}
+					set_country_flag = UKR_name_1937_set
+					set_cosmetic_tag = UKR_soviet_1937
+				}
+			}
+
+			# ========== 托洛茨基联动（与苏联反对派线） ==========
+			# 原版：托洛茨基在墨西哥（AAT_trotsky_in_mexico），可能被交给斯大林（AAT_trotsky_sent_to_stalin）
+			#       苏联还有「右派与托派联盟」国策（SOV_the_bloc_of_rights_and_trotskyites）
+			if = {
+				limit = {
+					tag = UKR
+					has_global_flag = AAT_trotsky_sent_to_stalin
+					NOT = { has_country_flag = UKR_trotsky_purged_seen }
+				}
+				set_country_flag = UKR_trotsky_purged_seen
+# [已停用事件] country_event = { id = UKR_trotsky.1 days = 3 }
+			}
+			if = {
+				limit = {
+					tag = UKR
+					NOT = { has_country_flag = UKR_trotsky_bloc_seen }
+					SOV = { has_completed_focus = SOV_the_bloc_of_rights_and_trotskyites }
+				}
+				set_country_flag = UKR_trotsky_bloc_seen
+# [已停用事件] country_event = { id = UKR_trotsky.2 days = 3 }
+			}
+
+			# ========== 阶段 2 · 西乌克兰抵抗 ==========
+			# UPA 强度 ≥ 40 时触发一次游击战事件
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_upa_strength value = 40 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_upa_event_seen }
+				}
+				set_country_flag = UKR_upa_event_seen
+# [已停用事件] country_event = { id = UKR_upa.1 days = 3 }
+			}
+
+			# ========== 最高苏维埃：季度结算 ==========
+			# 每 3 个月跑一次：信任向 0 回归、按席位给效果
+			if = {
+				limit = { tag = UKR }
+				add_to_variable = { UKR_rada_tick = 1 }
+				if = {
+					limit = { check_variable = { var = UKR_rada_tick value = 3 compare = greater_than_or_equals } }
+					set_variable = { UKR_rada_tick = 0 }
+					UKR_rada_quarter_effect = yes
+				}
+			}
+
+
+			# [已缓存] 1939 平反窗口：依赖的 UKR_great_purge_idea 已移入 _disabled/
+
+			# ========== 五年计划进度里程碑 ==========
+			# 每幕完成 10 个国策 → +60 PP；完成 15 个 → 稳定/战争支持/陆军经验
+			# 幕门本身只要求本幕完成 6 个，不会因为选错分支卡死
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act1_progress value = 10 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act1_m10 }
+				}
+				set_country_flag = UKR_act1_m10
+				add_political_power = 60
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act1_progress value = 15 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act1_m15 }
+				}
+				set_country_flag = UKR_act1_m15
+				add_stability = 0.03
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act2_progress value = 10 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act2_m10 }
+				}
+				set_country_flag = UKR_act2_m10
+				add_political_power = 60
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act2_progress value = 15 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act2_m15 }
+				}
+				set_country_flag = UKR_act2_m15
+				add_war_support = 0.03
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act3_progress value = 10 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act3_m10 }
+				}
+				set_country_flag = UKR_act3_m10
+				add_political_power = 60
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act3_progress value = 15 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act3_m15 }
+				}
+				set_country_flag = UKR_act3_m15
+				army_experience = 25
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act4_progress value = 10 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act4_m10 }
+				}
+				set_country_flag = UKR_act4_m10
+				add_political_power = 60
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act4_progress value = 15 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act4_m15 }
+				}
+				set_country_flag = UKR_act4_m15
+				add_stability = 0.03
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act5_progress value = 10 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act5_m10 }
+				}
+				set_country_flag = UKR_act5_m10
+				add_political_power = 60
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act5_progress value = 15 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act5_m15 }
+				}
+				set_country_flag = UKR_act5_m15
+				add_stability = 0.03
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act6_progress value = 10 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act6_m10 }
+				}
+				set_country_flag = UKR_act6_m10
+				add_political_power = 60
+			}
+			if = {
+				limit = {
+					tag = UKR
+					check_variable = { var = UKR_act6_progress value = 15 compare = greater_than_or_equals }
+					NOT = { has_country_flag = UKR_act6_m15 }
+				}
+				set_country_flag = UKR_act6_m15
+				add_stability = 0.03
+			}
+
+		}
+	}
+
+	# ========== 流亡机制 ==========
+	on_capitulation = {
+		effect = {
+			if = {
+				limit = {
+					tag = UKR
+					NOT = { has_country_flag = UKR_exile_done }
+				}
+				set_country_flag = UKR_exile_done
+
+				# 流亡判定：苏联（共产国际）还在 → 流亡莫斯科
+				if = {
+					limit = {
+						SOV = {
+							exists = yes
+							has_capitulated = no
+						}
+					}
+					# 流亡莫斯科（州 219 Moscow Area，含 province 6380），保留共产国际阵营身份
+					set_capital = { state = 219 }
+					set_country_flag = UKR_exile_in_moscow
+					custom_effect_tooltip = UKR_exile_tooltip_moscow
+				}
+				else_if = {
+					limit = {
+						ENG = { exists = yes }
+					}
+					# 苏联也已沦陷 → 流亡伦敦（州 126 Greater London Area，含 province 6103）
+					set_capital = { state = 126 }
+					set_country_flag = UKR_exile_in_london
+					custom_effect_tooltip = UKR_exile_tooltip_london
+				}
+
+				# 通知玩家：乌克兰进入流亡状态
+# [已停用事件] country_event = { id = UKR_exile.1 }
+			}
+		}
+	}
+
+	# ========== 流亡政府回归 ==========
+	on_exile_government_reinstated = {
+		effect = {
+			if = {
+				limit = { tag = UKR }
+				clr_country_flag = UKR_exile_done
+				clr_country_flag = UKR_exile_in_moscow
+				clr_country_flag = UKR_exile_in_london
+				clr_country_flag = UKR_in_exile
+			}
+		}
+	}
+}

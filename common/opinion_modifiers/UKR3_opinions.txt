@@ -1,0 +1,18 @@
+opinion_modifiers = {
+
+	UKR3_soviet_trust = {
+		value = 25
+	}
+
+	UKR3_soviet_hostility = {
+		value = -25
+	}
+
+	UKR3_western_goodwill = {
+		value = 25
+	}
+
+	UKR3_european_partnership = {
+		value = 25
+	}
+}

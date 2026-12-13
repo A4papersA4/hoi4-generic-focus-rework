@@ -1,0 +1,45 @@
+####################################################################
+# 国策追加链 · 国家级动态修正（变量驱动）
+# 范式照抄原版 common/dynamic_modifiers/0_dynamic_modifiers.txt
+#   - 数值写变量名，运行时从国家变量取
+#   - icon 指定后才会出现在国家精神面板
+#   - 默认按天刷新；国策里用 force_update_dynamic_modifier = yes 立即生效
+####################################################################
+
+UKR_dm_family_planning = { # 计划生育（设计表第 96–119 行）
+	icon = GFX_idea_generic_production_bonus
+	enable = { always = yes }
+
+	monthly_population    = UKR_fp_monthly_population
+	conscription_factor   = UKR_fp_conscription
+	consumer_goods_factor = UKR_fp_consumer_goods
+	stability_factor      = UKR_fp_stability
+}
+
+UKR_dm_collectivization = { # 集体化（设计表第 15 / 27 / 38 / 47 / 48 行）
+	icon = GFX_idea_generic_agrarian_reform
+	enable = { always = yes }
+
+	industrial_capacity_factory                = UKR_col_factory
+	production_factory_efficiency_gain_factor  = UKR_col_efficiency_gain
+	line_change_production_efficiency_factor   = UKR_col_retention
+	consumer_goods_factor                      = UKR_col_consumer_goods
+	production_speed_industrial_complex_factor = UKR_col_civil_build
+}
+
+UKR_dm_black_sea_fishing = { # 黑海渔业（设计表第 31 / 42 / 50 行）
+	icon = GFX_idea_generic_navy_bonus
+	# 暂时取消：失去黑海全部沿海州（192 敖德萨 / 196 赫尔松 / 197 尼古拉耶夫 / 766 南比萨拉比亚 / 137 克里米亚）
+	# 设计表原文还有「制海权 <= 50」，1.20 没有海权触发器，只能近似为「仍控制沿海州」
+	enable = {
+		any_controlled_state = {
+			is_coastal = yes
+			OR = { state = 192 state = 196 state = 197 state = 766 state = 137 }
+		}
+	}
+
+	consumer_goods_factor                      = UKR_fish_consumer_goods
+	production_speed_naval_base_factor         = UKR_fish_naval_base
+	production_speed_industrial_complex_factor = UKR_fish_civ_build
+	convoy_design_cost_factor                  = UKR_fish_convoy_cost
+}

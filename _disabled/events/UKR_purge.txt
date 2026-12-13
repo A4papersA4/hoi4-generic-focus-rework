@@ -1,0 +1,38 @@
+﻿add_namespace = UKR_purge
+
+country_event = {
+	id = UKR_purge.1
+	title = UKR_purge.1.t
+	desc = UKR_purge.1.d
+	picture = GFX_report_event_001
+	is_triggered_only = yes
+	option = {
+		name = UKR_purge.1.a
+	}
+}
+
+# 1939 平反窗口：大清洗结束后 8 个月内可以平反，错过永久保留 UKR_great_purge_idea
+country_event = {
+	id = UKR_purge.2
+	title = UKR_purge.2.t
+	desc = UKR_purge.2.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_purge.2.a
+		# 平反：换掉清洗精神，但莫斯科会不高兴
+		remove_ideas = UKR_great_purge_idea
+		add_ideas = UKR_party_renewal
+		add_to_variable = { UKR_moscow_trust = -5 }
+		UKR_refresh_trust_state_effect = yes
+	}
+	option = {
+		name = UKR_purge.2.b
+		# 继续清洗：不动
+		add_to_variable = { UKR_moscow_trust = 10 }
+		UKR_refresh_trust_state_effect = yes
+		add_stability = 0.05
+	}
+}

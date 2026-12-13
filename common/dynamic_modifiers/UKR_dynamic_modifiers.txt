@@ -1,0 +1,69 @@
+####################################################################
+# 乌克兰国策重置 · 动态修正（州级）
+# 用法： state scope 内 add_dynamic_modifier = { modifier = <id> }
+####################################################################
+
+UKR_kiev_monument_modifier = { # 基辅纪念碑（202 州）
+	icon = GFX_idea_generic_build_infrastructure
+	enable = { always = yes }
+	state_production_speed_buildings_factor = 0.10
+	local_resources_factor = 0.25
+	local_manpower = 0.15
+	production_speed_buildings_factor = 0.10
+}
+
+UKR_dnieper_rail_modifier = { # 第聂伯河铁路桥 / 顿巴斯铁路（区域强化）
+	icon = GFX_idea_generic_build_infrastructure
+	enable = { always = yes }
+	local_supplies = 0.15
+	production_speed_buildings_factor = 0.10
+}
+
+UKR_kiev_district_modifier = { # 基辅特别军区（区域后勤强化）
+	icon = GFX_idea_generic_fortify_the_borders
+	enable = { always = yes }
+	local_supplies = 0.10
+	local_manpower = 0.10
+}
+
+	# 基辅纪念建筑群（由国策激励；作用域：基辅州）
+	UKR_kyiv_memorial_modifier = {
+		icon = GFX_idea_generic_agrarian_reform
+		local_supplies = 0.15
+		local_resources_factor = 0.10
+		production_speed_buildings_factor = 0.10
+	}
+
+	# 焦炭工业：从煤炭中获取能源
+	UKR_coke_energy_modifier = {
+		icon = GFX_idea_generic_improved_industries
+		energy_gain_factor = 0.05
+	}
+
+UKR3_polissia_basing_modifier = { # 波利西亚森林基地（州级）
+	icon = GFX_idea_generic_guerilla_warfare
+	enable = { always = yes }
+	local_supplies = 0.10
+	local_manpower = 0.10
+}
+
+UKR_donbas_power_modifier = { # 顿巴斯火电站（227 州）
+	icon = GFX_idea_generic_production_bonus
+	enable = { always = yes }
+	local_resources_factor = 0.15
+	state_production_speed_buildings_factor = 0.05
+}
+
+UKR_new_core_build_modifier = { # 新收复地区：建设与稳定
+	icon = build_infrastructure
+	enable = { always = yes }
+	state_production_speed_buildings_factor = 0.10
+	resistance_growth = -0.10
+}
+
+UKR_new_core_resource_modifier = { # 新收复地区：资源开发
+	icon = improved_industries
+	enable = { always = yes }
+	state_production_speed_buildings_factor = 0.05
+	local_resources_factor = 0.10
+}

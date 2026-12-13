@@ -1,0 +1,44 @@
+leader_traits = {
+
+	# 党务组织者（赫鲁晓夫班底）
+	UKR3_party_organizer = {
+		sprite = 13
+		political_power_gain = 0.10
+		stability_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+
+	# 盖特曼正统性（王朝继承）
+	UKR3_hetman_legitimacy = {
+		sprite = 13
+		stability_factor = 0.10
+		war_support_factor = 0.05
+		ai_will_do = { factor = 1 }
+	}
+	Steel_First_Secretary = {
+		ai_will_do = { factor = 1 }
+		consumer_goods_factor = 0.05
+		stability_factor = 0.05
+		political_power_factor = 0.1
+	}
+	Collectivization_executor = {
+		ai_will_do = { factor = 1 }
+		industrial_capacity_factory = 0.1
+		conscription_factor = 0.05
+		production_speed_industrial_complex_factor = 0.05
+		communism_drift = 0.01
+		war_support_factor = -0.1
+	}
+	Party_organizer = {
+		ai_will_do = { factor = 1 }
+		political_power_factor = 0.1
+		stability_factor = 0.1
+	}
+	The_rebuilders_of_Ukraine = {
+		ai_will_do = { factor = 1 }
+		production_speed_industrial_complex_factor = 0.1
+		research_speed_factor = 0.05
+		consumer_goods_factor = -0.05
+		ai_focus_war_production_factor = 0.2
+	}
+}

@@ -1,0 +1,644 @@
+ideas = {
+	country = {
+
+	UKR3_ace_regiment_idea = {
+		picture = generic_air_fighter
+		modifier = {
+			picture = generic_production_bonus
+			build_cost_ic = -0.10
+			air_agility_factor = 0.05
+		}
+	}
+
+	UKR3_agri_reform_idea = {
+		picture = generic_agrarian_reform
+		modifier = {
+			picture = generic_production_bonus
+			consumer_goods_factor = -0.05
+			stability_factor = 0.05
+			research_speed_factor = 0.02
+		}
+	}
+
+	UKR3_arms_industry_idea = {
+		picture = generic_industrial_concern_3
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.05
+			production_factory_efficiency_gain_factor = 0.05
+			consumer_goods_factor = 0.03
+		}
+	}
+
+	UKR3_b0_cadre_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = 0.10
+			stability_factor = 0.05
+		}
+	}
+
+	UKR3_b0_constitution_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.10
+			political_power_gain = 0.10
+		}
+	}
+
+	UKR3_b0_propaganda_idea = {
+		picture = generic_oppression
+		modifier = {
+			picture = generic_production_bonus
+			war_support_factor = 0.10
+			stability_factor = 0.05
+		}
+	}
+
+	UKR3_b0_purge_idea = {
+		picture = generic_purge
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = 0.15
+			stability_factor = -0.10
+			army_morale_factor = -0.05
+		}
+	}
+
+	UKR3_b0_secret_police_idea = {
+		picture = generic_secret_police
+		modifier = {
+			picture = generic_production_bonus
+			suppression_factor = 0.25
+			stability_factor = 0.05
+			political_power_gain = -0.05
+		}
+	}
+
+	UKR3_b1_five_year_idea = {
+		picture = generic_build_infrastructure
+		modifier = {
+			picture = generic_production_bonus
+			production_speed_buildings_factor = 0.10
+			consumer_goods_factor = 0.05
+		}
+	}
+
+	UKR3_b1_republic_status_idea = {
+		picture = generic_improved_industries
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = -0.10
+			stability_factor = 0.10
+			production_speed_buildings_factor = 0.05
+		}
+	}
+
+	UKR3_b1_war_cc_idea = {
+		picture = generic_reserve_divisions
+		modifier = {
+			picture = generic_production_bonus
+			war_support_factor = 0.10
+			recruitable_population_factor = 0.03
+		}
+	}
+
+	UKR3_b2_forest_army_idea = {
+		picture = generic_reserve_divisions
+		modifier = {
+			picture = generic_production_bonus
+			army_morale_factor = 0.10
+			recruitable_population_factor = 0.03
+			stability_factor = -0.05
+		}
+	}
+
+	UKR3_b2_national_communism_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = 0.10
+			stability_factor = 0.05
+			industrial_capacity_factory = 0.05
+		}
+	}
+
+	UKR3_b2_sovereignty_idea = {
+		picture = generic_fortify_the_borders
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = 0.15
+			war_support_factor = 0.05
+			stability_factor = -0.05
+		}
+	}
+
+	UKR3_b3_coalition_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.10
+			political_power_gain = -0.05
+			production_speed_buildings_factor = 0.05
+		}
+	}
+
+	UKR3_b3_un_idea = {
+		picture = generic_spy_intel
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = 0.10
+			stability_factor = 0.05
+		}
+	}
+
+	UKR3_b3_unr_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.10
+			political_power_gain = 0.10
+		}
+	}
+
+	UKR3_b4_army_idea = {
+		picture = generic_army_war_college
+		modifier = {
+			picture = generic_production_bonus
+			army_morale_factor = 0.10
+			war_support_factor = 0.05
+		}
+	}
+
+	UKR3_b4_church_idea = {
+		picture = generic_oppression
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.10
+			recruitable_population_factor = 0.02
+		}
+	}
+
+	UKR3_b4_conservative_idea = {
+		picture = generic_agrarian_society
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.10
+			consumer_goods_factor = 0.03
+		}
+	}
+
+	UKR3_b4_hetman_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.05
+			political_power_gain = 0.10
+			consumer_goods_factor = 0.03
+		}
+	}
+
+	UKR3_b4_land_idea = {
+		picture = generic_agrarian_reform
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.10
+			consumer_goods_factor = 0.05
+		}
+	}
+
+	UKR3_collective_farm_idea = {
+		picture = generic_mild_economic_recovery
+		modifier = {
+			picture = generic_production_bonus
+			production_speed_buildings_factor = 0.05
+			consumer_goods_factor = 0.03
+		}
+	}
+
+	UKR3_deep_rear_idea = {
+		picture = generic_intel_bonus
+		modifier = {
+			picture = generic_production_bonus
+			army_attack_factor = 0.05
+			army_org_factor = 0.05
+			war_support_factor = 0.05
+		}
+	}
+
+	UKR3_dnipro_rebuilt_idea = {
+		picture = generic_improved_industries
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.08
+			research_speed_factor = 0.03
+		}
+	}
+
+	UKR3_donbas_coal_idea = {
+		picture = generic_industrial_concern_1
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.08
+			local_resources_factor = 0.10
+		}
+	}
+
+	UKR3_end_democratic_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.15
+			political_power_gain = 0.10
+			research_speed_factor = 0.05
+			war_support_factor = -0.05
+		}
+	}
+
+	UKR3_end_hetman_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.15
+			political_power_gain = 0.05
+			consumer_goods_factor = 0.05
+			army_morale_factor = 0.05
+		}
+	}
+
+	UKR3_end_national_idea = {
+		picture = generic_fortify_the_borders
+		modifier = {
+			picture = generic_production_bonus
+			war_support_factor = 0.15
+			army_morale_factor = 0.10
+			political_power_gain = 0.10
+			stability_factor = -0.05
+		}
+	}
+
+	UKR3_end_soviet_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.10
+			political_power_gain = 0.10
+			industrial_capacity_factory = 0.05
+			consumer_goods_factor = 0.05
+		}
+	}
+
+	UKR3_five_year_plan_idea = {
+		picture = generic_production_bonus
+		modifier = {
+			picture = generic_production_bonus
+			production_speed_buildings_factor = 0.10
+			industrial_capacity_factory = 0.05
+		}
+	}
+
+	UKR3_galicia_division_idea = {
+		picture = generic_army_europe_3
+		modifier = {
+			picture = generic_production_bonus
+			army_attack_factor = 0.05
+			army_org_factor = 0.05
+			conscription_factor = 0.05
+		}
+	}
+
+	UKR3_grain_procurement_idea = {
+		picture = generic_oppression
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.05
+			stability_factor = -0.05
+			local_resources_factor = 0.05
+		}
+	}
+
+	UKR3_grain_surplus_idea = {
+		picture = generic_economic_recovery
+		modifier = {
+			picture = generic_production_bonus
+			consumer_goods_factor = -0.04
+			stability_factor = 0.03
+			production_factory_efficiency_gain_factor = 0.03
+		}
+	}
+
+	UKR3_hetman_legitimacy = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.10
+			war_support_factor = -0.03
+		}
+	}
+
+	UKR3_holodomor_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.05
+			recruitable_population_factor = -0.03
+		}
+	}
+
+	UKR3_pol_industry = {
+		picture = generic_industrial_concern_2
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.05
+		}
+	}
+
+	UKR3_pol_consumer = {
+		picture = generic_economic_recovery
+		modifier = {
+			picture = generic_production_bonus
+			consumer_goods_factor = -0.03
+		}
+	}
+
+	UKR3_pol_conscription = {
+		picture = generic_manpower_bonus
+		modifier = {
+			picture = generic_production_bonus
+			conscription_factor = 0.03
+		}
+	}
+
+	UKR3_plan_1_idea = {
+		picture = generic_industrial_concern_2
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.03
+			consumer_goods_factor = 0.02
+		}
+	}
+
+	UKR3_plan_2_idea = {
+		picture = generic_industrial_concern_2
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.05
+			production_speed_buildings_factor = 0.05
+			consumer_goods_factor = 0.03
+		}
+	}
+
+	UKR3_plan_3_idea = {
+		picture = generic_industrial_concern_3
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.07
+			war_support_factor = 0.05
+			consumer_goods_factor = 0.04
+		}
+	}
+
+	UKR3_plan_4_idea = {
+		picture = generic_improved_industries
+		modifier = {
+			picture = generic_production_bonus
+			production_speed_buildings_factor = 0.10
+			industrial_capacity_factory = 0.05
+		}
+	}
+
+	UKR3_plan_5_idea = {
+		picture = generic_industrial_concern_2
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.10
+			research_speed_factor = 0.03
+		}
+	}
+
+	UKR3_lever_production_idea = {
+		picture = generic_industrial_concern_2
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.05
+			consumer_goods_factor = 0.03
+		}
+	}
+
+	UKR3_lever_grain_idea = {
+		picture = generic_economic_recovery
+		modifier = {
+			picture = generic_production_bonus
+			consumer_goods_factor = -0.03
+			stability_factor = -0.02
+		}
+	}
+
+	UKR3_lever_labor_idea = {
+		picture = generic_build_infrastructure
+		modifier = {
+			picture = generic_production_bonus
+			production_speed_buildings_factor = 0.10
+			stability_factor = -0.02
+		}
+	}
+
+	UKR3_postwar_recovery_idea = {
+		picture = generic_economic_recovery
+		modifier = {
+			picture = generic_production_bonus
+			production_speed_buildings_factor = 0.08
+			industrial_capacity_factor = 0.03
+		}
+	}
+
+	UKR3_un_member_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = 0.10
+			stability_factor = 0.05
+		}
+	}
+
+	UKR3_kiev_district_idea = {
+		picture = generic_army_war_college
+		modifier = {
+			picture = generic_production_bonus
+			army_org_factor = 0.03
+			planning_speed = 0.05
+		}
+	}
+
+	UKR3_literacy_idea = {
+		picture = generic_research_bonus
+		modifier = {
+			picture = generic_production_bonus
+			research_speed_factor = 0.05
+			stability_factor = 0.03
+		}
+	}
+
+	UKR3_mobilization_idea = {
+		picture = generic_manpower_bonus
+		modifier = {
+			picture = generic_production_bonus
+			conscription_factor = 0.10
+			training_time_factor = -0.15
+			war_support_factor = 0.05
+		}
+	}
+
+	UKR3_national_culture_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			stability_factor = 0.05
+			political_power_gain = 0.05
+		}
+	}
+
+	UKR3_officer_corps_idea = {
+		picture = generic_army_war_college
+		modifier = {
+			picture = generic_production_bonus
+			army_org_factor = 0.05
+			training_time_factor = -0.10
+		}
+	}
+
+	UKR3_oun_network_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			army_defence_factor = 0.05
+			conscription_factor = 0.03
+		}
+	}
+
+	UKR3_party_organizer = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = 0.10
+			stability_factor = 0.05
+		}
+	}
+
+	UKR3_polissia_basing_modifier = {
+		picture = generic_guerilla_warfare
+		modifier = {
+			picture = generic_production_bonus
+			army_defence_factor = 0.05
+			local_supplies = 0.10
+		}
+	}
+
+	UKR3_political_dependency_idea = {
+		picture = generic_communist_army
+		modifier = {
+			picture = generic_production_bonus
+			political_power_gain = -0.10
+			research_speed_factor = 0.05
+			industrial_capacity_factory = 0.05
+		}
+	}
+
+	UKR3_power_grid_idea = {
+		picture = generic_energy_concern
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.05
+			production_speed_buildings_factor = 0.05
+		}
+	}
+
+	UKR3_private_household_idea = {
+		picture = generic_economic_increase
+		modifier = {
+			picture = generic_production_bonus
+			consumer_goods_factor = -0.03
+			stability_factor = 0.03
+			recruitable_population_factor = 0.02
+		}
+	}
+
+	UKR3_propaganda_idea = {
+		picture = generic_radio_concern
+		modifier = {
+			picture = generic_production_bonus
+			war_support_factor = 0.05
+			stability_factor = 0.03
+			political_power_gain = 0.05
+		}
+	}
+
+	UKR3_reconstruction_idea = {
+		picture = generic_economic_recovery
+		modifier = {
+			picture = generic_production_bonus
+			production_speed_buildings_factor = 0.10
+			industrial_capacity_factory = 0.05
+		}
+	}
+
+	UKR3_reichskommissariat_idea = {
+		picture = generic_deal_with_the_devil
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.15
+			political_power_gain = -0.15
+			conscription_factor = -0.05
+		}
+	}
+
+	UKR3_scorched_earth_idea = {
+		picture = generic_deal_with_the_devil2
+		modifier = {
+			picture = generic_production_bonus
+			army_defence_factor = 0.10
+			industrial_capacity_factory = -0.05
+		}
+	}
+
+	UKR3_state_renewal_idea = {
+		picture = generic_political_support
+		modifier = {
+			picture = generic_production_bonus
+			war_support_factor = 0.10
+			army_org_factor = 0.05
+			political_power_gain = 0.05
+		}
+	}
+
+	UKR3_upa_idea = {
+		picture = generic_guerilla_warfare
+		modifier = {
+			picture = generic_production_bonus
+			army_org_factor = 0.08
+			army_defence_factor = 0.05
+		}
+	}
+
+	UKR3_urbanization_idea = {
+		picture = generic_build_infrastructure
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.05
+			research_speed_factor = 0.03
+			consumer_goods_factor = 0.02
+		}
+	}
+
+	UKR3_war_industry_idea = {
+		picture = generic_war_preparation
+		modifier = {
+			picture = generic_production_bonus
+			industrial_capacity_factory = 0.10
+			production_speed_buildings_factor = 0.05
+		}
+	}
+	}
+}

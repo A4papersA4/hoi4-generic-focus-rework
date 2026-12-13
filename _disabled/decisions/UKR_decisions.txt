@@ -1,0 +1,24 @@
+UKR_decisions = {
+
+	UKR_solve_famine = {
+		icon = generic_economy
+		allowed = { tag = UKR }
+		visible = {
+			has_country_flag = UKR_famine_crisis_active
+		}
+		available = {
+			has_political_power > 49
+		}
+		cost = 50
+		days_remove = 100
+		complete_effect = {
+			custom_effect_tooltip = UKR_solve_famine_tt
+		}
+		remove_effect = {
+			remove_ideas = UKR_famine_trauma
+			clr_country_flag = UKR_famine_crisis_active
+			add_stability = 0.05
+		}
+		ai_will_do = { base = 10 }
+	}
+}

@@ -1,0 +1,58 @@
+####################################################################
+# 乌克兰自定义顾问特质（原版 country_leader 位置，必须包在 leader_traits 里）
+####################################################################
+
+leader_traits = {
+
+	UKR_trait_planner = { # 计划经济派
+		sprite = 9
+		production_speed_buildings_factor = 0.1
+	}
+
+	UKR_trait_industrializer = { # 工业突击派
+		sprite = 9
+		industrial_capacity_factory = 0.06
+	}
+
+	UKR_trait_agrarian_chief = { # 农业专家
+		sprite = 9
+		consumer_goods_factor = -0.1
+	}
+
+	UKR_trait_security_chief = { # 治安强人
+		sprite = 9
+		stability_factor = 0.06
+	}
+
+	UKR_trait_hardliner = { # 强硬路线
+		sprite = 9
+		war_support_factor = 0.08
+		stability_factor = -0.02
+	}
+
+	UKR_trait_reformer_chief = { # 改革派
+		sprite = 9
+		research_speed_factor = 0.06
+	}
+
+	UKR_trait_mic_boss = { # 军工总管
+		sprite = 9
+		production_speed_arms_factory_factor = 0.12
+	}
+
+	UKR_trait_kolkhoz_boss = { # 集体农庄总管
+		sprite = 9
+		conscription_factor = 0.05
+		consumer_goods_factor = 0.05
+	}
+
+	UKR_trait_party_organizer = { # 党务机器
+		sprite = 9
+		political_power_factor = 0.08
+	}
+
+	UKR_trait_soviet_loyalist = { # 莫斯科的人
+		sprite = 9
+		drift_defence_factor = 0.15
+	}
+}

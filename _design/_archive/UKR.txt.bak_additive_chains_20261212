@@ -1,0 +1,263 @@
+####################################################################
+# 乌克兰国策重置 · 国家精神库
+# 命名规范：UKR_<国策id>_idea
+# 用途：国策的持续类 buff / debuff
+####################################################################
+ideas = {
+	country = {
+
+		################################################################
+		# 阶段1 · 政治线（用户精校 buff）
+		################################################################
+
+
+
+
+
+
+
+		################################################################
+		# 开局国家精神（1936 · 苏联加盟共和国状态）
+		# 学习原版苏联开局设计：政治创伤 + 体制约束 + 产业状态
+		################################################################
+
+
+		UKR_union_republic_status = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				communism_drift = 0.01
+				political_power_factor = -0.05
+			}
+		}
+
+		################################################################
+		# 阶段收束奖励精神（五年计划完成系列）
+		################################################################
+
+		UKR_second_five_year_idea = { # 第二个五年计划（360天）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = {
+				production_speed_industrial_complex_factor = 0.08
+				production_speed_infrastructure_factor = 0.08
+				political_power_factor = 0.02
+			}
+		}
+
+UKR_hydro_power_idea = { # 水力发电（永久）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_build_infrastructure
+			modifier = {
+				energy_gain_factor = 0.05
+			}
+		}
+
+
+
+		################################################################
+		# 压力系统 · 信任阈值精神（由 UKR_refresh_trust_state_effect 自动挂载）
+		################################################################
+
+		UKR_central_favor = { # 莫斯科的宠信（信任 ≥ 50）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				research_speed_factor = 0.03
+				political_power_factor = -0.05
+			}
+		}
+
+		UKR_under_suspicion = { # 受莫斯科怀疑（信任 ≤ -50）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_oppression
+			modifier = {
+				political_power_factor = -0.10
+				stability_factor = -0.10
+				research_speed_factor = 0.05
+			}
+		}
+
+		UKR_leader_disgraced_idea = { # 第一书记失势（限时 365 天）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_oppression
+			modifier = {
+				political_power_factor = -0.25
+				stability_factor = -0.15
+				army_org_factor = -0.10
+			}
+		}
+
+
+		UKR_famine_trauma = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				industrial_capacity_factory = -0.2
+				production_factory_max_efficiency_factor = -0.2
+				research_speed_factor = -0.1
+				stability_factor = -0.2
+			}
+		}
+
+		UKR_famine_memory = { # 饥荒记忆（治伤后替换 UKR_famine_trauma）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_agrarian_reform
+			modifier = {
+				stability_factor = 0.03
+				political_power_gain = 0.03
+			}
+		}
+
+
+
+
+
+		UKR_crackdown_idea = { # 反对派阴谋败露（镇压后 365 天）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_oppression
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = -0.25
+			}
+		}
+
+		UKR_agri_success_idea = { # 农业改革按期完成（365 天）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_agrarian_reform
+			modifier = {
+				consumer_goods_factor = -0.05
+				stability_factor = 0.03
+				political_power_gain = 0.05
+			}
+		}
+
+		UKR_agri_failure_idea = { # 农业改革失败（长期 debuff，需 150 PP + 365 天移除）
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				stability_factor = -0.15
+				consumer_goods_factor = 0.15
+				production_speed_buildings_factor = -0.10
+			}
+		}
+
+		# ===== 议会多数派（由 UKR_rada_quarter_effect 自动更换）=====
+		UKR_rada_moscow_majority = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.10
+				consumer_goods_factor = 0.05
+				research_speed_factor = -0.03
+			}
+		}
+
+		UKR_rada_local_majority = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				stability_factor = 0.03
+				production_speed_arms_factory_factor = 0.03
+			}
+		}
+
+		UKR_rada_national_majority = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_oppression
+			modifier = {
+				stability_factor = -0.05
+				research_speed_factor = 0.05
+				political_power_gain = 0.05
+			}
+		}
+
+		UKR_rada_balanced = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				stability_factor = 0.02
+				political_power_gain = 0.05
+			}
+		}
+
+
+		# ===== 政治局简报：纯展示，数值实时刷新 =====
+
+		UKR_famine_trauma_1 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				industrial_capacity_factory = -0.15
+				production_factory_max_efficiency_factor = -0.15
+				research_speed_factor = -0.08
+				stability_factor = -0.1
+			}
+		}
+
+		UKR_famine_trauma_2 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				industrial_capacity_factory = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				research_speed_factor = -0.05
+				stability_factor = -0.05
+			}
+		}
+
+		UKR_famine_trauma_3 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_economic_crisis
+			modifier = {
+				industrial_capacity_factory = -0.05
+				production_factory_max_efficiency_factor = -0.05
+				research_speed_factor = 0.03
+			}
+		}
+
+
+		UKR_union_republic_status_2 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				communism_drift = 0.01
+				political_power_factor = 0.05
+			}
+		}
+
+		UKR_union_republic_status_3 = {
+			allowed = { tag = UKR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				communism_drift = 0.01
+				political_power_factor = 0.2
+			}
+		}
+
+
+	}
+}

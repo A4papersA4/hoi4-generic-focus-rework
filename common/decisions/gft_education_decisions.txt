@@ -1,0 +1,275 @@
+# 教育分支解锁的决议
+gft_education_category = {
+	gft_study_abroad_decision = {
+		icon = generic_construction
+		cost = 25
+		days_re_enable = 150
+		visible = { has_completed_focus = gft_edu_study_abroad }
+		available = { has_completed_focus = gft_edu_study_abroad }
+		complete_effect = {
+			random_list = {
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = basic_machine_tools } }
+						set_technology = { basic_machine_tools = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = improved_machine_tools } }
+						set_technology = { improved_machine_tools = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = advanced_machine_tools } }
+						set_technology = { advanced_machine_tools = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = excavation1 } }
+						set_technology = { excavation1 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = excavation2 } }
+						set_technology = { excavation2 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = excavation3 } }
+						set_technology = { excavation3 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = rubber_processing } }
+						set_technology = { rubber_processing = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = improved_rubber_processing } }
+						set_technology = { improved_rubber_processing = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = radio } }
+						set_technology = { radio = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = basic_light_tank_chassis } }
+						set_technology = { basic_light_tank_chassis = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = basic_medium_tank_chassis } }
+						set_technology = { basic_medium_tank_chassis = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = artillery1 } }
+						set_technology = { artillery1 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = artillery2 } }
+						set_technology = { artillery2 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = infantry_weapons1 } }
+						set_technology = { infantry_weapons1 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = infantry_weapons2 } }
+						set_technology = { infantry_weapons2 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = support_weapons } }
+						set_technology = { support_weapons = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = construction1 } }
+						set_technology = { construction1 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = construction2 } }
+						set_technology = { construction2 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = fuel_silos } }
+						set_technology = { fuel_silos = 1 }
+					}
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	gft_science_exchange_decision = {
+		icon = generic_construction
+		cost = 50
+		days_re_enable = 60
+		visible = { has_completed_focus = gft_edu_science_without_borders }
+		available = { has_completed_focus = gft_edu_science_without_borders }
+		complete_effect = {
+			random_list = {
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = basic_machine_tools } }
+						set_technology = { basic_machine_tools = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = improved_machine_tools } }
+						set_technology = { improved_machine_tools = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = advanced_machine_tools } }
+						set_technology = { advanced_machine_tools = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = excavation1 } }
+						set_technology = { excavation1 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = excavation2 } }
+						set_technology = { excavation2 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = excavation3 } }
+						set_technology = { excavation3 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = rubber_processing } }
+						set_technology = { rubber_processing = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = improved_rubber_processing } }
+						set_technology = { improved_rubber_processing = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = radio } }
+						set_technology = { radio = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = basic_light_tank_chassis } }
+						set_technology = { basic_light_tank_chassis = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = basic_medium_tank_chassis } }
+						set_technology = { basic_medium_tank_chassis = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = artillery1 } }
+						set_technology = { artillery1 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = artillery2 } }
+						set_technology = { artillery2 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = infantry_weapons1 } }
+						set_technology = { infantry_weapons1 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = infantry_weapons2 } }
+						set_technology = { infantry_weapons2 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = support_weapons } }
+						set_technology = { support_weapons = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = construction1 } }
+						set_technology = { construction1 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = construction2 } }
+						set_technology = { construction2 = 1 }
+					}
+				}
+				1 = {
+					if = {
+						limit = { NOT = { has_tech = fuel_silos } }
+						set_technology = { fuel_silos = 1 }
+					}
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	gft_toggle_research_sharing = {
+		icon = generic_construction
+		cost = 0
+		days_re_enable = 1
+		visible = { has_completed_focus = gft_edu_research_friendly }
+		available = { has_completed_focus = gft_edu_research_friendly }
+		complete_effect = {
+			if = {
+				limit = { has_country_flag = gft_research_sharing_on }
+				clr_country_flag = gft_research_sharing_on
+			}
+			else = {
+				set_country_flag = gft_research_sharing_on
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+}

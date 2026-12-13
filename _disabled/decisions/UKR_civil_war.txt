@@ -1,0 +1,25 @@
+####################################################################
+# 内战抉择（玩家主动决定打不打）
+####################################################################
+
+UKR_civil_war = {
+
+	UKR_civil_war_choice = {
+		icon = generic_arrest
+		allowed = { tag = UKR }
+		visible = {
+			check_variable = { var = UKR_moscow_trust value = -80 compare = less_than_or_equals }
+			check_variable = { var = UKR_national_awakening value = 60 compare = greater_than_or_equals }
+			NOT = { has_country_flag = UKR_civil_war_decided }
+		}
+		available = {
+			has_political_power > 49
+		}
+		cost = 50
+		effect = {
+			country_event = { id = UKR_civilwar.1 days = 1 }
+		}
+		custom_effect_tooltip = UKR_civil_war_choice_tt
+		ai_will_do = { base = 0 }
+	}
+}

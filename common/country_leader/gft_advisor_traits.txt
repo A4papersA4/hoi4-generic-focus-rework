@@ -1,0 +1,31 @@
+# 军事高层顾问特质（定义位置同原版 common/country_leader/00_traits.txt）
+leader_traits = {
+
+	gft_advisor_armor = {
+		sprite = 9
+		army_armor_attack_factor = 0.2
+		army_armor_defence_factor = 0.2
+		mechanized_attack_factor = 0.2
+		mechanized_defence_factor = 0.2
+	}
+
+	gft_advisor_strategy = {
+		sprite = 9
+		army_attack_factor = 0.1
+		army_org_factor = 0.1
+	}
+
+	gft_advisor_artillery = {
+		sprite = 9
+		army_artillery_attack_factor = 0.2
+		army_artillery_defence_factor = 0.2
+		breakthrough_factor = 0.1
+	}
+
+	gft_advisor_militia = {
+		sprite = 9
+		modifier_army_sub_unit_militia_attack_factor = 0.2
+		modifier_army_sub_unit_militia_defence_factor = 0.2
+		modifier_army_sub_unit_militia_max_org_factor = 0.2
+	}
+}

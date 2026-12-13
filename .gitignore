@@ -1,0 +1,22 @@
+# ── 编辑器工程（ParadoxArt / ContentMaker 本地状态）
+# 体积大（约 4.5 MB）、每次保存全量重写一个 2.2 MB 的 JSON，会把提交历史搅乱。
+# 文件仍留在磁盘上，只是不进版本库。
+# 若要把它也纳入备份，删掉下面这一行即可。
+common_country_change/
+
+# ── 设计目录：保留 12-12 那批源文件快照（29 个 .bak，1.2 MB）
+# 2026-12-12 已经误删过一批备份，这些快照本身就是防护，纳入版本库。
+# 只排除打包的零散脚本转储（体积小、无法 diff、内容已失效）。
+_design/_archive/*.zip
+
+# ── 系统 / 编辑器杂项
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+~$*
+*.log
+
+# ── Python
+__pycache__/
+*.pyc

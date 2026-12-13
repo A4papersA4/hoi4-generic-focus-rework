@@ -1,0 +1,325 @@
+####################################################################
+# 乌克兰国策重置 · 脚本化效果（scripted_effects）
+# 调用方：UKR 国策节点 / 事件
+####################################################################
+
+# ==================== 斯大林偏执度扣减 ====================
+# 用途：乌克兰的政治动作牵制莫斯科（原版大清洗系统进行中才生效）
+# 调用 scope：UKR（乌克兰）
+# 机制：SOV_paranoia 变量由原版 NSB 大清洗系统管理，
+#       修改后需调用 SOV_paranoia_clamp_and_update_ui_effect 刷新 UI
+
+UKR_paranoia_minus_10_effect = {
+	if = {
+		limit = {
+			SOV = { has_country_flag = SOV_paranoia_system_active_flag }
+		}
+		SOV = {
+			add_to_variable = { SOV_paranoia = -10 }
+			SOV_paranoia_clamp_and_update_ui_effect = yes
+		}
+	}
+}
+
+UKR_paranoia_minus_15_effect = {
+	if = {
+		limit = {
+			SOV = { has_country_flag = SOV_paranoia_system_active_flag }
+		}
+		SOV = {
+			add_to_variable = { SOV_paranoia = -15 }
+			SOV_paranoia_clamp_and_update_ui_effect = yes
+		}
+	}
+}
+
+UKR_paranoia_minus_25_effect = {
+	if = {
+		limit = {
+			SOV = { has_country_flag = SOV_paranoia_system_active_flag }
+		}
+		SOV = {
+			add_to_variable = { SOV_paranoia = -25 }
+			SOV_paranoia_clamp_and_update_ui_effect = yes
+		}
+	}
+}
+
+# ==================== 公开审判：随机清洗 5 人 ====================
+# 随机移除 5 个非斯大林支持者的顾问/高级军官（政治顾问、陆海空总司令、总参谋部）
+# 调用 scope：UKR（乌克兰）
+# 写法参照原版 SOV_purge_character_effect：character scope 内 PREV = 国家
+
+UKR_purge_five_characters_effect = {
+	random_character = {
+		limit = {
+			OR = {
+				is_character_slot = political_advisor
+				is_character_slot = army_chief
+				is_character_slot = navy_chief
+				is_character_slot = air_chief
+				is_character_slot = high_command
+			}
+			NOT = { has_trait = staunch_stalinist }
+		}
+		PREV = { retire_character = PREV }
+	}
+	random_character = {
+		limit = {
+			OR = {
+				is_character_slot = political_advisor
+				is_character_slot = army_chief
+				is_character_slot = navy_chief
+				is_character_slot = air_chief
+				is_character_slot = high_command
+			}
+			NOT = { has_trait = staunch_stalinist }
+		}
+		PREV = { retire_character = PREV }
+	}
+	random_character = {
+		limit = {
+			OR = {
+				is_character_slot = political_advisor
+				is_character_slot = army_chief
+				is_character_slot = navy_chief
+				is_character_slot = air_chief
+				is_character_slot = high_command
+			}
+			NOT = { has_trait = staunch_stalinist }
+		}
+		PREV = { retire_character = PREV }
+	}
+	random_character = {
+		limit = {
+			OR = {
+				is_character_slot = political_advisor
+				is_character_slot = army_chief
+				is_character_slot = navy_chief
+				is_character_slot = air_chief
+				is_character_slot = high_command
+			}
+			NOT = { has_trait = staunch_stalinist }
+		}
+		PREV = { retire_character = PREV }
+	}
+	random_character = {
+		limit = {
+			OR = {
+				is_character_slot = political_advisor
+				is_character_slot = army_chief
+				is_character_slot = navy_chief
+				is_character_slot = air_chief
+				is_character_slot = high_command
+			}
+			NOT = { has_trait = staunch_stalinist }
+		}
+		PREV = { retire_character = PREV }
+	}
+}
+# ==================== v2.1 州效果（62 条修改配套） ====================
+
+# 农业恢复：随机 5 个州 +1 民用工厂、+2 建筑槽（序3）
+UKR_random_factories_effect = {
+	random_owned_controlled_state = {
+		limit = { is_core_of = UKR }
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_extra_state_shared_building_slots = 2
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = UKR }
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_extra_state_shared_building_slots = 2
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = UKR }
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_extra_state_shared_building_slots = 2
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = UKR }
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_extra_state_shared_building_slots = 2
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = UKR }
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_extra_state_shared_building_slots = 2
+	}
+}
+
+# 水利工程：第聂伯水电站（扎波罗热 200）+ 卡霍夫卡水电站（赫尔松 196），修满基建（序6）
+UKR_irrigation_dams_effect = {
+	200 = {
+		add_building_construction = { type = dam level = 1 instant_build = yes province = { id = 11405 } }
+		add_building_construction = { type = infrastructure level = 10 instant_build = yes }
+		add_extra_state_shared_building_slots = 3
+	}
+	196 = {
+		add_building_construction = { type = dam level = 1 instant_build = yes province = { id = 721 } }
+		add_building_construction = { type = infrastructure level = 10 instant_build = yes }
+		add_extra_state_shared_building_slots = 2
+	}
+}
+
+# 第聂伯河开发：沿岸各州资源（序23）
+UKR_dnieper_development_effect = {
+	200 = { add_resource = { type = steel amount = 6 } }
+	196 = { add_resource = { type = steel amount = 4 } }
+	202 = { add_resource = { type = aluminium amount = 4 } }
+	203 = { add_resource = { type = coal amount = 6 } }
+	226 = { add_resource = { type = steel amount = 5 } }
+	193 = { add_resource = { type = coal amount = 4 } }
+}
+
+# 煤矿扩建：随机 2 州 +煤炭；顿巴斯煤田 +20%（序25）
+UKR_coal_expansion_effect = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = UKR
+			NOT = { state = 227 }
+		}
+		add_resource = { type = coal amount = 25 }
+	}
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = UKR
+			NOT = { state = 227 }
+		}
+		add_resource = { type = coal amount = 25 }
+	}
+	227 = { add_resource = { type = coal amount = 16 } }
+}
+
+# 扎波罗热钢铁厂：钢铁州强化（序28）
+UKR_steel_states_effect = {
+	221 = { add_resource = { type = steel amount = 8 } }
+}
+
+# 冶金联合体：历史钢铁区（序36）
+UKR_metallurgy_effect = {
+	200 = { add_resource = { type = steel amount = 5 } }
+	226 = { add_resource = { type = steel amount = 4 } }
+}
+
+# 全国电网：随机 2 州 +3 建筑槽（序50）
+UKR_power_grid_effect = {
+	random_owned_controlled_state = {
+		limit = { is_core_of = UKR }
+		add_extra_state_shared_building_slots = 3
+	}
+	random_owned_controlled_state = {
+		limit = { is_core_of = UKR }
+		add_extra_state_shared_building_slots = 3
+	}
+}
+
+# 马凯耶夫卡冶金：铬州强化（序51）
+UKR_khrom_effect = {
+	196 = { add_resource = { type = chromium amount = 20 } }
+}
+
+# 西部边境要塞 +3（序57）
+UKR_west_forts_effect = {
+	200 = { add_building_construction = { type = bunker level = 3 instant_build = yes province = { all_provinces = yes } } }
+	198 = { add_building_construction = { type = bunker level = 3 instant_build = yes province = { all_provinces = yes } } }
+	199 = { add_building_construction = { type = bunker level = 3 instant_build = yes province = { all_provinces = yes } } }
+	201 = { add_building_construction = { type = bunker level = 3 instant_build = yes province = { all_provinces = yes } } }
+}
+
+# 边境要塞 +1（序58）
+UKR_border_forts_effect = {
+	200 = { add_building_construction = { type = bunker level = 1 instant_build = yes province = { all_provinces = yes } } }
+	199 = { add_building_construction = { type = bunker level = 1 instant_build = yes province = { all_provinces = yes } } }
+}
+
+# 基辅纪念碑：州级动态修正（序11）
+UKR_kiev_memorial_effect = {
+	202 = {
+		add_dynamic_modifier = { modifier = UKR_kiev_monument_modifier }
+		add_extra_state_shared_building_slots = 2
+	}
+}
+
+# 基辅特别军区：州级动态修正（序56）
+UKR_kiev_district_effect = {
+	202 = { add_dynamic_modifier = { modifier = UKR_kiev_district_modifier } }
+}
+
+# 第聂伯河铁路桥：沿岸州动态修正（序37）
+UKR_bridge_effect = {
+	200 = { add_dynamic_modifier = { modifier = UKR_dnieper_rail_modifier } }
+	202 = { add_dynamic_modifier = { modifier = UKR_dnieper_rail_modifier } }
+	226 = { add_dynamic_modifier = { modifier = UKR_dnieper_rail_modifier } }
+}
+
+# 顿巴斯铁路：顿巴斯州动态修正（序38）
+UKR_donbas_rail_effect = {
+	227 = { add_dynamic_modifier = { modifier = UKR_dnieper_rail_modifier } }
+}
+
+# 清洗 2 人（序15）
+UKR_purge_two_characters_effect = {
+	random_character = {
+		limit = {
+			OR = {
+				is_character_slot = political_advisor
+				is_character_slot = army_chief
+				is_character_slot = navy_chief
+				is_character_slot = air_chief
+				is_character_slot = high_command
+			}
+			NOT = { has_trait = staunch_stalinist }
+		}
+		PREV = { retire_character = PREV }
+	}
+	random_character = {
+		limit = {
+			OR = {
+				is_character_slot = political_advisor
+				is_character_slot = army_chief
+				is_character_slot = navy_chief
+				is_character_slot = air_chief
+				is_character_slot = high_command
+			}
+			NOT = { has_trait = staunch_stalinist }
+		}
+		PREV = { retire_character = PREV }
+	}
+}
+
+# 清洗 3 人（序20）
+UKR_purge_three_characters_effect = {
+	UKR_purge_two_characters_effect = yes
+	random_character = {
+		limit = {
+			OR = {
+				is_character_slot = political_advisor
+				is_character_slot = army_chief
+				is_character_slot = navy_chief
+				is_character_slot = air_chief
+				is_character_slot = high_command
+			}
+			NOT = { has_trait = staunch_stalinist }
+		}
+		PREV = { retire_character = PREV }
+	}
+}
+
+# 清洗政治顾问（序18 · 占位：史实人物建档后细化）
+UKR_purge_advisors_effect = {
+	custom_effect_tooltip = UKR_purge_advisors_tt
+}
+
+# 偏执度 -20（序18/20）
+UKR_paranoia_minus_20_effect = {
+	if = {
+		limit = {
+			SOV = { has_country_flag = SOV_paranoia_system_active_flag }
+		}
+		SOV = {
+			add_to_variable = { SOV_paranoia = -20 }
+			SOV_paranoia_clamp_and_update_ui_effect = yes
+		}
+	}
+}

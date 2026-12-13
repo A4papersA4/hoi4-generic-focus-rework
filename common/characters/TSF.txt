@@ -1,0 +1,43 @@
+characters = {
+
+	# 谢尔盖·卡夫塔拉泽 —— 1936 年开局元首（联邦中央执行委员会主席团主席）
+	# 格鲁吉亚人，老布尔什维克，听莫斯科、缺乏个人魅力 → 加盟共和国路线
+	TSF_sergey_kavtaradze = {
+		name = TSF_sergey_kavtaradze
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	# 加赞法尔·穆萨别科夫 —— 阿塞拜疆人，联邦早期领导人 → 联邦调和路线
+	TSF_gazanfar_musabekov = {
+		name = TSF_gazanfar_musabekov
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	# 马米亚·奥拉赫拉什维利 —— 格鲁吉亚老布尔什维克 → 党内元老路线
+	TSF_mamia_orakhelashvili = {
+		name = TSF_mamia_orakhelashvili
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	# 波利卡尔普·姆迪瓦尼 —— 格鲁吉亚老布尔什维克，1937 年遭清洗 → 悲剧改革派
+	TSF_polikarp_mdivani = {
+		name = TSF_polikarp_mdivani
+		country_leader = {
+			ideology = leninism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}

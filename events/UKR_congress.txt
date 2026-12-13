@@ -1,0 +1,54 @@
+add_namespace = UKR_congress
+
+# 苏共二十大（由国策 UKR_20th_congress 触发）
+country_event = {
+	id = UKR_congress.1
+	title = UKR_congress.1.t
+	desc = UKR_congress.1.d
+	picture = GFX_news_event_generic_soviet_flag
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_congress.1.a
+		add_stability = -0.03
+		add_popularity = { ideology = democratic popularity = 0.05 }
+	}
+
+	option = {
+		name = UKR_congress.1.b
+		add_stability = 0.05
+		add_political_power = -25
+	}
+}
+
+# 苏共二十一大
+country_event = {
+	id = UKR_congress.2
+	title = UKR_congress.2.t
+	desc = UKR_congress.2.d
+	picture = GFX_news_event_generic_soviet_flag
+	is_triggered_only = yes
+
+	option = {
+		name = UKR_congress.2.a
+		add_political_power = 50
+		add_stability = 0.05
+	}
+}
+# 赫鲁晓夫上台（由国策 UKR_khrushchev_rise 触发；recruit/promote 只能在这里做）
+country_event = {
+	id = UKR_congress.3
+	title = UKR_congress.3.t
+	desc = UKR_congress.3.d
+	picture = GFX_news_event_generic_soviet_flag
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		recruit_character = UKR_nikita_krushchyov
+		promote_character = { character = UKR_nikita_krushchyov }
+		log = "UKRDBG|khrushchev recruit+promote executed"
+	}
+
+	option = { name = UKR_congress.3.a }
+}

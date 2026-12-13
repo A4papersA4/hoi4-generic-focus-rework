@@ -1,0 +1,75 @@
+﻿add_namespace = UKR_west
+
+# ================= 西乌克兰移交（苏联视角自动触发） =================
+# 设计：苏联通过苏德条约吞并东波兰后，弹事件决定是否把西乌克兰州交给乌克兰
+# 不侵入原版：靠每日 trigger 检测州归属自动触发（全球 flag 防重复）
+# 州 200-里夫内(Rivne)  91-塔尔诺波尔(Tarnopol)  93-沃里尼亚(Volhynian)  834-巴尔塔(Balta)
+# 均为原版 add_core_of = UKR 且 1939 后归苏联的州
+country_event = {
+	id = UKR_west.1
+	title = UKR_west.1.t
+	desc = UKR_west.1.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = SOV
+		NOT = { has_global_flag = UKR_west_poland_done }
+		UKR = {
+			exists = yes
+			has_capitulated = no
+		}
+		# 1939 苏德条约后苏联吞并东加利西亚/沃里尼亚（91 塔尔诺波尔 / 93 沃里尼亚）
+		# 注：200-扎波罗热、834-巴尔塔 已在开局归乌克兰，不作为触发条件
+		91 = { is_owned_by = SOV }
+		93 = { is_owned_by = SOV }
+	}
+
+	option = {
+		name = UKR_west.1.a
+		# 并入乌克兰苏维埃共和国（史实走向：西乌克兰成为乌克兰SSR一部分）
+		trigger = {
+			UKR = { is_puppet_of = SOV }
+		}
+		set_global_flag = UKR_west_poland_done
+		UKR = { transfer_state = 200 }
+		UKR = { transfer_state = 91 }
+		UKR = { transfer_state = 93 }
+		UKR = { transfer_state = 834 }
+		custom_effect_tooltip = UKR_west_tooltip_west
+	}
+	option = {
+		name = UKR_west.1.b
+		# 留在苏联直辖
+		trigger = {
+			UKR = { is_puppet_of = SOV }
+		}
+		set_global_flag = UKR_west_poland_done
+	}
+	option = {
+		name = UKR_west.1.c
+		# 乌克兰非苏联傀儡时不弹此事件，此为兜底
+		trigger = {
+			NOT = { UKR = { is_puppet_of = SOV } }
+		}
+		set_global_flag = UKR_west_poland_done
+	}
+}
+
+# ================= 北布科维纳与南比萨拉比亚移交（骨架，1940 苏联吞罗后触发） =================
+# 州 80-布科维纳(Bocovina)  766-南比萨拉比亚(Southern Bessarabia)
+# 原版 1940 比萨拉比亚决议/事件后归苏联；此处挂检测，后续细化触发窗口
+# country_event = {
+# 	id = UKR_west.2
+# 	...
+# 	trigger = {
+# 		tag = SOV
+# 		NOT = { has_global_flag = UKR_west_romania_done }
+# 		UKR = { exists = yes }
+# 		80 = { is_owned_by = SOV }
+# 		766 = { is_owned_by = SOV }
+# 	}
+# 	option = { UKR = { transfer_state = 80 } UKR = { transfer_state = 766 } ... }
+# }
+
+# ================= 外喀尔巴阡（骨架，战后捷克斯洛伐克割让） =================
+# 州 73-Carpathian Ruthenia —— TODO：1945 战后并入，走战后回归事件链

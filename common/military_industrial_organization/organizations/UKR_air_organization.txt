@@ -1,0 +1,411 @@
+# 哈尔科夫航空厂（战斗机 / CAS）：5 研究分支 + 5 生产分支 + 4 终局
+
+UKR_kharkiv_aviation_plant = {
+	name = UKR_kharkiv_aviation_plant
+	icon = GFX_idea_generic_air_manufacturer_3
+	allowed = {
+		original_tag = UKR
+		has_dlc = "Arms Against Tyranny"
+	}
+	equipment_type = { mio_cat_eq_only_light_fighter small_plane_cas_airframe }
+	research_categories = { mio_cat_all_light_fighter_and_modules mio_cat_all_cas_and_modules }
+	tree_header_text = {
+		text = mio_header_mechanical_design
+		x = 2
+	}
+	tree_header_text = {
+		text = mio_header_equipment_and_specialization
+		x = 8
+	}
+	trait = {
+		token = UKR_air_frontline_air
+		name = UKR_air_frontline_air
+		icon = GFX_generic_mio_trait_icon_unique
+		special_trait_background = yes
+		position = { x = 5 y = 0 }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.08
+		}
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+		equipment_bonus = {
+			air_agility = -0.03
+		}
+	}
+	trait = {
+		token = UKR_air_fighter_1
+		name = UKR_air_fighter_1
+		icon = GFX_generic_mio_trait_icon_unique
+		position = { x = 0 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_air_fighter_2
+		name = UKR_air_fighter_2
+		icon = GFX_generic_mio_trait_icon_air_agility
+		position = { x = 0 y = 2 }
+		any_parent = { UKR_air_fighter_1 }
+		equipment_bonus = {
+			air_agility = 0.05
+		}
+	}
+	trait = {
+		token = UKR_air_fighter_3
+		name = UKR_air_fighter_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_combat
+		position = { x = 0 y = 3 }
+		any_parent = { UKR_air_fighter_2 }
+		equipment_bonus = {
+			air_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_air_cas_1
+		name = UKR_air_cas_1
+		icon = GFX_generic_mio_trait_icon_air_agility
+		position = { x = 1 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_air_cas_2
+		name = UKR_air_cas_2
+		icon = GFX_generic_mio_trait_icon_air_ground_attack
+		position = { x = 1 y = 2 }
+		any_parent = { UKR_air_cas_1 }
+		equipment_bonus = {
+			air_ground_attack = 0.05
+		}
+	}
+	trait = {
+		token = UKR_air_cas_3
+		name = UKR_air_cas_3
+		icon = GFX_generic_mio_trait_icon_air_ground_attack
+		position = { x = 1 y = 3 }
+		any_parent = { UKR_air_cas_2 }
+		equipment_bonus = {
+			air_ground_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_air_engine_1
+		name = UKR_air_engine_1
+		icon = GFX_generic_mio_department_icon_plane_fighter_combat
+		position = { x = 2 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_air_engine_2
+		name = UKR_air_engine_2
+		icon = GFX_generic_mio_department_icon_plane_fighter_conversion
+		position = { x = 2 y = 2 }
+		any_parent = { UKR_air_engine_1 }
+		equipment_bonus = {
+			maximum_speed = 0.05
+		}
+	}
+	trait = {
+		token = UKR_air_engine_3
+		name = UKR_air_engine_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_conversion
+		position = { x = 2 y = 3 }
+		any_parent = { UKR_air_engine_2 }
+		equipment_bonus = {
+			reliability = 0.08
+		}
+	}
+	trait = {
+		token = UKR_air_heavy_1
+		name = UKR_air_heavy_1
+		icon = GFX_generic_mio_department_icon_plane_fighter_technology
+		position = { x = 3 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.03
+		}
+	}
+	trait = {
+		token = UKR_air_heavy_2
+		name = UKR_air_heavy_2
+		icon = GFX_generic_mio_department_icon_plane_fighter_technology
+		position = { x = 3 y = 2 }
+		any_parent = { UKR_air_heavy_1 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_night_fighter
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_air_heavy_3
+		name = UKR_air_heavy_3
+		icon = GFX_generic_mio_trait_icon_air_superiority
+		position = { x = 3 y = 3 }
+		any_parent = { UKR_air_heavy_2 }
+		equipment_bonus = {
+			air_attack = 0.08
+		}
+	}
+	trait = {
+		token = UKR_air_upkeep_1
+		name = UKR_air_upkeep_1
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 4 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		production_bonus = {
+			production_cost_factor = -0.03
+		}
+	}
+	trait = {
+		token = UKR_air_upkeep_2
+		name = UKR_air_upkeep_2
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x = 4 y = 2 }
+		any_parent = { UKR_air_upkeep_1 }
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+	trait = {
+		token = UKR_air_upkeep_3
+		name = UKR_air_upkeep_3
+		icon = GFX_generic_mio_trait_icon_air_superiority
+		position = { x = 4 y = 3 }
+		any_parent = { UKR_air_upkeep_2 }
+		equipment_bonus = {
+			reliability = 0.08
+		}
+	}
+	trait = {
+		token = UKR_air_simple_1
+		name = UKR_air_simple_1
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		position = { x = 6 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		production_bonus = {
+			production_capacity_factor = 0.03
+		}
+	}
+	trait = {
+		token = UKR_air_simple_2
+		name = UKR_air_simple_2
+		icon = GFX_generic_mio_trait_icon_night_penalty
+		position = { x = 6 y = 2 }
+		any_parent = { UKR_air_simple_1 }
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+	trait = {
+		token = UKR_air_simple_3
+		name = UKR_air_simple_3
+		icon = GFX_generic_mio_trait_icon_night_penalty
+		position = { x = 6 y = 3 }
+		any_parent = { UKR_air_simple_2 }
+		equipment_bonus = {
+			reliability = -0.03
+		}
+		production_bonus = {
+			production_capacity_factor = 0.08
+		}
+	}
+	trait = {
+		token = UKR_air_cost_1
+		name = UKR_air_cost_1
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 7 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		production_bonus = {
+			production_cost_factor = -0.03
+		}
+	}
+	trait = {
+		token = UKR_air_cost_2
+		name = UKR_air_cost_2
+		icon = GFX_generic_mio_trait_icon_weight
+		position = { x = 7 y = 2 }
+		any_parent = { UKR_air_cost_1 }
+		production_bonus = {
+			production_cost_factor = -0.05
+		}
+	}
+	trait = {
+		token = UKR_air_cost_3
+		name = UKR_air_cost_3
+		icon = GFX_generic_mio_trait_icon_weight
+		position = { x = 7 y = 3 }
+		any_parent = { UKR_air_cost_2 }
+		production_bonus = {
+			production_cost_factor = -0.08
+		}
+	}
+	trait = {
+		token = UKR_air_field_repair_1
+		name = UKR_air_field_repair_1
+		icon = GFX_generic_mio_trait_icon_strategic_attack
+		position = { x = 8 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_3
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_air_field_repair_2
+		name = UKR_air_field_repair_2
+		icon = GFX_generic_mio_trait_icon_strategic_attack
+		position = { x = 8 y = 2 }
+		any_parent = { UKR_air_field_repair_1 }
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_5
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_air_field_repair_3
+		name = UKR_air_field_repair_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_combat
+		position = { x = 8 y = 3 }
+		any_parent = { UKR_air_field_repair_2 }
+		equipment_bonus = {
+			reliability = 0.05
+		}
+		on_complete = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = UKR_mio_dyn_repair_8
+				}
+			}
+		}
+	}
+	trait = {
+		token = UKR_air_spares_1
+		name = UKR_air_spares_1
+		icon = GFX_generic_mio_department_icon_plane_fighter_combat
+		position = { x = 9 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		equipment_bonus = {
+			reliability = 0.03
+		}
+	}
+	trait = {
+		token = UKR_air_spares_2
+		name = UKR_air_spares_2
+		icon = GFX_generic_mio_department_icon_plane_fighter_engine
+		position = { x = 9 y = 2 }
+		any_parent = { UKR_air_spares_1 }
+		equipment_bonus = {
+			reliability = 0.05
+		}
+	}
+	trait = {
+		token = UKR_air_spares_3
+		name = UKR_air_spares_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_engine
+		position = { x = 9 y = 3 }
+		any_parent = { UKR_air_spares_2 }
+		equipment_bonus = {
+			reliability = 0.08
+		}
+	}
+	trait = {
+		token = UKR_air_war_expand_1
+		name = UKR_air_war_expand_1
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 10 y = 1 }
+		any_parent = { UKR_air_frontline_air }
+		production_bonus = {
+			production_efficiency_cap_factor = 0.03
+		}
+	}
+	trait = {
+		token = UKR_air_war_expand_2
+		name = UKR_air_war_expand_2
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 10 y = 2 }
+		any_parent = { UKR_air_war_expand_1 }
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+	trait = {
+		token = UKR_air_war_expand_3
+		name = UKR_air_war_expand_3
+		icon = GFX_generic_mio_department_icon_plane_fighter_production
+		position = { x = 10 y = 3 }
+		any_parent = { UKR_air_war_expand_2 }
+		production_bonus = {
+			production_capacity_factor = 0.08
+			production_efficiency_cap_factor = 0.05
+		}
+	}
+	trait = {
+		token = UKR_air_frontline_system
+		name = UKR_air_frontline_system
+		icon = GFX_generic_mio_department_icon_plane_fighter_production
+		special_trait_background = yes
+		position = { x = 1 y = 4 }
+		all_parents = { UKR_air_fighter_3  UKR_air_cas_3 }
+		mutually_exclusive = { UKR_air_interceptor_system }
+		equipment_bonus = {
+			air_attack = 0.15
+			air_agility = 0.08
+		}
+	}
+	trait = {
+		token = UKR_air_interceptor_system
+		name = UKR_air_interceptor_system
+		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		special_trait_background = yes
+		position = { x = 3 y = 4 }
+		all_parents = { UKR_air_fighter_3  UKR_air_engine_3 }
+		mutually_exclusive = { UKR_air_frontline_system }
+		equipment_bonus = {
+			air_attack = 0.15
+			maximum_speed = 0.1
+		}
+	}
+	trait = {
+		token = UKR_air_combine
+		name = UKR_air_combine
+		icon = GFX_generic_mio_department_icon_plane_fighter_quality
+		special_trait_background = yes
+		position = { x = 6 y = 4 }
+		all_parents = { UKR_air_simple_3  UKR_air_cost_3 }
+		mutually_exclusive = { UKR_air_mobilization }
+		production_bonus = {
+			production_capacity_factor = 0.15
+			production_cost_factor = -0.08
+		}
+	}
+	trait = {
+		token = UKR_air_mobilization
+		name = UKR_air_mobilization
+		icon = GFX_generic_mio_department_icon_plane_fighter_line_efficiency
+		special_trait_background = yes
+		position = { x = 9 y = 4 }
+		all_parents = { UKR_air_simple_3  UKR_air_war_expand_3 }
+		mutually_exclusive = { UKR_air_combine }
+		production_bonus = {
+			production_capacity_factor = 0.12
+			production_efficiency_cap_factor = 0.1
+		}
+	}
+}

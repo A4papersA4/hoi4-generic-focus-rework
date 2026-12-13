@@ -1,0 +1,371 @@
+# 由「全国资源挖掘计划」解锁的资源决议（分类本身不写元数据，条件挂在每条决议上）
+gft_resource_category = {
+	gft_expand_existing_resources = {
+		icon = generic_construction
+		cost = 25
+		days_re_enable = 90
+		visible = { has_completed_focus = gft_resource_extraction_plan }
+		available = { has_completed_focus = gft_resource_extraction_plan }
+		complete_effect = {
+			random_list = {
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = steel amount > 0 }
+						}
+						add_resource = {
+							type = steel
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = steel amount > 0 }
+						}
+						add_resource = {
+							type = steel
+							amount = 10
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = steel amount > 0 }
+						}
+						add_resource = {
+							type = steel
+							amount = 15
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = aluminium amount > 0 }
+						}
+						add_resource = {
+							type = aluminium
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = aluminium amount > 0 }
+						}
+						add_resource = {
+							type = aluminium
+							amount = 10
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = aluminium amount > 0 }
+						}
+						add_resource = {
+							type = aluminium
+							amount = 15
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = rubber amount > 0 }
+						}
+						add_resource = {
+							type = rubber
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = rubber amount > 0 }
+						}
+						add_resource = {
+							type = rubber
+							amount = 10
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = rubber amount > 0 }
+						}
+						add_resource = {
+							type = rubber
+							amount = 15
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = tungsten amount > 0 }
+						}
+						add_resource = {
+							type = tungsten
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = tungsten amount > 0 }
+						}
+						add_resource = {
+							type = tungsten
+							amount = 10
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = tungsten amount > 0 }
+						}
+						add_resource = {
+							type = tungsten
+							amount = 15
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = chromium amount > 0 }
+						}
+						add_resource = {
+							type = chromium
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = chromium amount > 0 }
+						}
+						add_resource = {
+							type = chromium
+							amount = 10
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = chromium amount > 0 }
+						}
+						add_resource = {
+							type = chromium
+							amount = 15
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = oil amount > 0 }
+						}
+						add_resource = {
+							type = oil
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = oil amount > 0 }
+						}
+						add_resource = {
+							type = oil
+							amount = 10
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						limit = {
+							has_resources_amount = { resource = oil amount > 0 }
+						}
+						add_resource = {
+							type = oil
+							amount = 15
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	gft_prospect_new_resources = {
+		icon = generic_construction
+		cost = 25
+		days_re_enable = 90
+		visible = { has_completed_focus = gft_resource_extraction_plan }
+		available = { has_completed_focus = gft_resource_extraction_plan }
+		complete_effect = {
+			random_list = {
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = steel
+							amount = 3
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = steel
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = steel
+							amount = 8
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = aluminium
+							amount = 3
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = aluminium
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = aluminium
+							amount = 8
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = rubber
+							amount = 3
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = rubber
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = rubber
+							amount = 8
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = tungsten
+							amount = 3
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = tungsten
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = tungsten
+							amount = 8
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = chromium
+							amount = 3
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = chromium
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = chromium
+							amount = 8
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = oil
+							amount = 3
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = oil
+							amount = 5
+						}
+					}
+				}
+				1 = {
+					random_owned_controlled_state = {
+						add_resource = {
+							type = oil
+							amount = 8
+						}
+					}
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+}

@@ -1,0 +1,655 @@
+characters = {
+
+	# ================= 原版角色（保留）=================
+
+	UKR_kost_levytsky = {
+		name = UKR_kost_levytsky
+		country_leader = {
+			ideology = conservatism
+			expire = "1953.3.1"
+			id = -1
+			traits = { }
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = kost_levytsky
+			allowed = {
+				original_tag = UKR
+			}
+			visible = {
+				NOT = { has_government = communism }
+			}
+			traits = { democratic_reformer }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_nikita_krushchyov = {
+		name = UKR_nikita_krushchyov
+		portraits = {
+			civilian = {
+				# 使用自备头像（用户提供 dds，已注册为 GFX_portrait_UKR_nikita_khrushchev）
+				large = GFX_portrait_UKR_nikita_khrushchev
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1953.3.1"
+			id = -1
+			traits = { Party_organizer The_rebuilders_of_Ukraine }
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = nikita_khrushchev
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { popular_figurehead }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_stepan_bandera = {
+		name = UKR_stepan_bandera
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1953.3.1"
+			id = -1
+			traits = { }
+		}
+			advisor = {
+			slot = political_advisor
+			idea_token = stepan_bandera
+			allowed = {
+				original_tag = UKR
+			}
+			visible = {
+				NOT = { has_government = communism }
+			}
+			traits = { anti_communist_crusader }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_mykhailo_omelianovych_pavlenko = {
+
+		name = UKR_mykhailo_omelianovych_pavlenko
+
+		portraits = {
+			army = {
+				large = GFX_portrait_UKR_mykhailo_omelianovych_pavlenko
+				small = GFX_portrait_UKR_mykhailo_omelianovych_pavlenko_small
+			}
+		}
+
+		field_marshal = {
+			traits = { winter_specialist cavalry_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+			visible = {
+				NOT = {
+					has_government = communism
+				}
+			}
+		}
+		
+	}
+
+	UKR_pavlo_shandruk = {
+
+		name = UKR_pavlo_shandruk
+
+		portraits = {
+			army = {
+				large = GFX_portrait_UKR_pavlo_shandruk
+				small = GFX_portrait_UKR_pavlo_shandruk_small
+			}
+		}
+
+		corps_commander = {
+			traits = { ranger infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+			legacy_id = -1
+			visible = {
+			}
+		}
+		
+	}
+
+	# ================= MOD 新增：乌克兰籍将领（史实线 · 共产线）=================
+	# 肖像复用原版苏联同名人物的 sprite（资源已确认注册）
+	# 四维：攻/防/计/勤（1-7 标度）
+
+	# --- A03 铁木辛哥 ---
+	UKR_semyon_timoshenko = {
+		name = UKR_semyon_timoshenko
+		portraits = {
+			army = {
+				small = GFX_idea_semyon_timoshenko
+				large = GFX_portrait_SOV_semyon_timoshenko
+			}
+		}
+		corps_commander = {
+			traits = { career_officer organizer inflexible_strategist }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+			legacy_id = -1
+		}
+			advisor = {
+			slot = army_chief
+			idea_token = semyon_timoshenko
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { army_chief_reform_2 }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- A07 库利克 ---
+	UKR_grigory_kulik = {
+		name = UKR_grigory_kulik
+		portraits = {
+			army = {
+				large = GFX_idea_SOV_grigory_kulik
+			}
+		}
+		corps_commander = {
+			traits = { old_guard politically_connected fortress_buster }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			legacy_id = -1
+		}
+			advisor = {
+			slot = high_command
+			idea_token = grigory_kulik
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { army_chief_entrenchment_1 }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- A08 马利诺夫斯基 ---
+	UKR_rodion_malinovsky = {
+		name = UKR_rodion_malinovsky
+		portraits = {
+			army = {
+				large = GFX_idea_SOV_rodion_malinovsky
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist career_officer }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 4
+			legacy_id = -1
+		}
+			advisor = {
+			slot = high_command
+			idea_token = rodion_malinovsky
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { army_chief_entrenchment_2 }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- A09 莫斯卡连科 ---
+	UKR_kirill_moskalenko = {
+		name = UKR_kirill_moskalenko
+		portraits = {
+			army = {
+				large = GFX_idea_SOV_kirill_moskalenko
+			}
+		}
+		corps_commander = {
+			traits = { infantry_leader trait_engineer politically_connected }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 3
+			legacy_id = -1
+		}
+			advisor = {
+			slot = high_command
+			idea_token = kirill_moskalenko
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { army_chief_reform_3 }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- A10 雷巴尔科 ---
+	UKR_pavel_rybalko = {
+		name = UKR_pavel_rybalko
+		portraits = {
+			army = {
+				small = GFX_portrait_SOV_pavel_rybalko_small
+				large = GFX_portrait_SOV_pavel_rybalko
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader trickster trait_reckless }
+			skill = 4
+			attack_skill = 6
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+			advisor = {
+			slot = high_command
+			idea_token = pavel_rybalko
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { mobile_warfare_expert }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- A11 叶廖缅科 ---
+	UKR_andrey_yeryomenko = {
+		name = UKR_andrey_yeryomenko
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_andrey_yeryomenko
+			}
+		}
+		corps_commander = {
+			traits = { trait_engineer winter_specialist }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+			advisor = {
+			slot = high_command
+			idea_token = andrey_yeryomenko
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { army_chief_entrenchment_3 }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- A12 切尔尼亚霍夫斯基 ---
+	UKR_ivan_chernyakhovsky = {
+		name = UKR_ivan_chernyakhovsky
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_ivan_chernyakhovsky
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist }
+			skill = 5
+			attack_skill = 6
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 3
+			legacy_id = -1
+		}
+			advisor = {
+			slot = theorist
+			idea_token = ivan_chernyakhovsky
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { well_renowned_military_theorist }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- A13 瓦图京 ---
+	UKR_nikolay_vatutin = {
+		name = UKR_nikolay_vatutin
+		portraits = {
+			army = {
+				small = GFX_idea_SOV_nikolai_fyodorovich_vatutin
+				large = GFX_idea_SOV_nikolai_fyodorovich_vatutin
+			}
+		}
+		corps_commander = {
+			traits = { brilliant_strategist }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 5
+			logistics_skill = 3
+			legacy_id = -1
+		}
+			advisor = {
+			slot = theorist
+			idea_token = nikolay_vatutin
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { military_theorist }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- C01 戈尔什科夫（海将）---
+	UKR_sergey_gorshkov = {
+		name = UKR_sergey_gorshkov
+		portraits = {
+			navy = {
+				small = GFX_idea_sergey_gorshkov
+			}
+			army = {
+				large = GFX_idea_SOV_sergey_gorshkov
+			}
+		}
+		navy_leader = {
+			traits = { brilliant_strategist organizer spotter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 5
+			coordination_skill = 4
+			legacy_id = -1
+		}
+			advisor = {
+			slot = navy_chief
+			idea_token = sergey_gorshkov
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { navy_chief_reform_2 }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- C02 奥克佳布里斯基（海将）---
+	UKR_filipp_oktyabrsky = {
+		name = UKR_filipp_oktyabrsky
+		portraits = {
+			army = {
+				large = GFX_idea_SOV_filipp_oktyabrsky
+			}
+		}
+		navy_leader = {
+			traits = { career_officer trait_cautious blockade_runner }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			maneuvering_skill = 4
+			coordination_skill = 4
+			legacy_id = -1
+		}
+			advisor = {
+			slot = navy_chief
+			idea_token = filipp_oktyabrsky
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { navy_chief_decisive_battle_2 }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- C04 卡萨托诺夫（海将）---
+	UKR_vladimir_kasatonov = {
+		name = UKR_vladimir_kasatonov
+		portraits = {
+			army = {
+				small = GFX_idea_vladimir_kasatonov
+				large = GFX_idea_SOV_vladimir_kasatonov
+			}
+		}
+		navy_leader = {
+			traits = { organizer skilled_staffer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 4
+			legacy_id = -1
+		}
+			advisor = {
+			slot = theorist
+			idea_token = vladimir_kasatonov
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { naval_theorist }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	# --- F03 科夫帕克（游击名将，可挂将）---
+	UKR_sidor_kovpak = {
+		name = UKR_sidor_kovpak
+		portraits = {
+			army = {
+				large = GFX_portrait_SOV_sidor_kovpak
+				small = GFX_portrait_SOV_sidor_kovpak_small
+			}
+		}
+		corps_commander = {
+			traits = { war_hero commando ranger }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+			legacy_id = -1
+		}
+			advisor = {
+			slot = high_command
+			idea_token = sidor_kovpak
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { army_guerilla_organizer_3 }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+
+	UKR_oleksandr_shumsky = {
+		name = UKR_oleksandr_shumsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = oleksandr_shumsky
+			allowed = {
+				original_tag = UKR
+			}
+
+			traits = { popular_figurehead }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_vsevolod_balytsky = {
+		name = UKR_vsevolod_balytsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_03
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = vsevolod_balytsky
+			allowed = {
+				original_tag = UKR
+			}
+			available = {
+				NOT = { has_country_flag = UKR_purged_balytsky }
+			}
+			traits = { prince_of_terror }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_hryhorii_petrovsky = {
+		name = UKR_hryhorii_petrovsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = hryhorii_petrovsky
+			allowed = {
+				original_tag = UKR
+			}
+			traits = { silent_workhorse }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+
+	# ===== 真实历史人物补充 =====
+
+	UKR_stanislav_kosior = {
+		name = UKR_stanislav_kosior
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_01
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = stanislav_kosior
+			allowed = { original_tag = UKR }
+			available = { NOT = { has_country_flag = UKR_purged_kosior } }
+			traits = { communist_theorist }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_panas_liubchenko = {
+		name = UKR_panas_liubchenko
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_02
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = panas_liubchenko
+			allowed = { original_tag = UKR }
+			traits = { popular_figurehead }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_vlas_chubar = {
+		name = UKR_vlas_chubar
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_03
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = vlas_chubar
+			allowed = { original_tag = UKR }
+			traits = { captain_of_industry }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_yurii_kotsiubynsky = {
+		name = UKR_yurii_kotsiubynsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_04
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = yurii_kotsiubynsky
+			allowed = { original_tag = UKR }
+			traits = { silent_workhorse }
+			ai_will_do = { base = 4 }
+		}
+	}
+
+	UKR_mikhail_kirponos = {
+		name = UKR_mikhail_kirponos
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_05
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = mikhail_kirponos
+			allowed = { original_tag = UKR }
+			traits = { army_chief_offensive_2 }
+			ai_will_do = { base = 5 }
+		}
+	}
+
+	UKR_andrei_getman = {
+		name = UKR_andrei_getman
+		portraits = {
+			civilian = {
+				large = GFX_portrait_generic_europe_male_06
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = andrei_getman
+			allowed = { original_tag = UKR }
+			traits = { army_chief_defensive_2 }
+			ai_will_do = { base = 5 }
+		}
+	}
+
+	UKR_Stanislav_Kosior_ukr = {
+		name = UKR_Stanislav_Kosior_ukr
+		portraits = {
+			civilian = {
+				large = GFX_portrait_UKR_Stanislav_Kosior
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			traits = { Steel_First_Secretary Collectivization_executor }
+			desc = UKR_Stanislav_Kosior_ukr_desc
+			expire = "1965.1.1.1"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = UKR_Stanislav_Kosior_ukr
+			ledger = civilian
+			cost = 150
+			traits = { Collectivization_executor }
+		}
+	}
+}

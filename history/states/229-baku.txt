@@ -1,0 +1,38 @@
+state={
+	id=229
+	name="STATE_229"
+	resources = {
+		oil = 70
+	}
+
+	history={
+		owner = TSF
+		victory_points = {
+			7661 10 
+		}
+		victory_points = {
+			11674 1 
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 1
+			fuel_silo = 1	# 原为 2。large_town 只有 5 个共享槽位，3+1+2=6 会触发 "has too many buildings"
+			air_base = 2
+			anti_air_building = 1
+		}
+		add_core_of = SOV
+		add_core_of = AZR
+
+		add_core_of = TSF
+	}
+
+	provinces={
+		1467 1536 1539 1610 4458 4473 4477 4545 4614 6763 7495 7661 9715 11645 11674 11704 12434 
+	}
+	manpower=2881049
+	buildings_max_level_factor=1.000
+	state_category=large_town
+
+	local_supplies=7.0 
+}

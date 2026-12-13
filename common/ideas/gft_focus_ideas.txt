@@ -1,0 +1,436 @@
+# 国策奖励用国家精神（百分比修正只能走 idea）
+ideas = {
+	country = {
+		gft_idea_construction_speed = {
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		gft_idea_chemical_plant = {
+			removal_cost = -1
+			picture = generic_refining_concern_1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				monthly_population = 0.15
+			}
+		}
+		gft_idea_fertilizer = {
+			removal_cost = -1
+			picture = generic_agrarian_society
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = -0.05
+				monthly_population = 0.15
+			}
+		}
+		gft_idea_handicraft = {
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		gft_idea_light_machinery = {
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		gft_idea_heavy_machinery = {
+			removal_cost = -1
+			picture = generic_armor
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.1
+				}
+			}
+		}
+		gft_idea_aircraft_cost = {
+			removal_cost = -1
+			picture = generic_aircraft_support
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.05
+				}
+				medium_plane_airframe = {
+					build_cost_ic = -0.05
+				}
+				large_plane_airframe = {
+					build_cost_ic = -0.05
+				}
+			}
+		}
+		gft_idea_rifle_cost = {
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+				}
+			}
+		}
+		gft_idea_five_year_plan = {
+			removal_cost = -1
+			picture = generic_central_management
+			modifier = {
+				production_speed_buildings_factor = 0.25
+				consumer_goods_factor = 0.05
+			}
+		}
+		gft_idea_uniform_supply = {
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				army_org_factor = 0.05
+			}
+		}
+		gft_idea_fuel_industry = {
+			removal_cost = -1
+			picture = generic_fuel_reserves
+			modifier = {
+				production_oil_factor = 0.2
+			}
+		}
+		gft_idea_production_from_life = {
+			removal_cost = -1
+			picture = generic_economic_increase
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		gft_idea_self_sufficiency = {
+			removal_cost = -1
+			picture = generic_nationalization
+			modifier = {
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		gft_idea_decentralization = {
+			removal_cost = -1
+			picture = generic_local_self_management
+			modifier = {
+				planning_speed = 0.1
+				max_planning_factor = -0.1
+				army_speed_factor = 0.05
+				army_org_regain = 0.05
+				command_power_gain_mult = 0.1
+				supply_consumption_factor = -0.05
+			}
+		}
+		gft_idea_centralization = {
+			removal_cost = -1
+			picture = generic_commission
+			modifier = {
+				max_planning_factor = 0.1
+				planning_speed = -0.1
+				land_reinforce_rate = 0.05
+				dig_in_speed_factor = 0.15
+				command_power_gain_mult = -0.05
+				army_speed_factor = -0.05
+				max_dig_in_factor = 0.1
+			}
+		}
+		gft_idea_mass_movement = {
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				enemy_operative_detection_chance_factor = 0.1
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				war_support_reduction_on_damage = -0.25
+			}
+		}
+		gft_idea_tank_breakthrough = {
+			removal_cost = -1
+			picture = generic_acquire_tanks
+			modifier = {
+				breakthrough_factor = 0.1
+			}
+		}
+		gft_idea_mechanized_org = {
+			removal_cost = -1
+			picture = generic_logistics
+			modifier = {
+				mechanized_defence_factor = 0.1
+				mechanized_attack_factor = 0.1
+			}
+		}
+		gft_idea_careful_planning = {
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				max_planning_factor = 0.1
+				planning_speed = 0.1
+				training_time_factor = -0.1
+			}
+		}
+		gft_idea_surprise_attack = {
+			removal_cost = -1
+			picture = generic_mountain_warfare
+			modifier = {
+				breakthrough_factor = 0.1
+			}
+		}
+		gft_idea_artillery_barrage = {
+			removal_cost = -1
+			picture = generic_artillery_regiments
+			modifier = {
+				army_artillery_attack_factor = 0.1
+				army_artillery_defence_factor = 0.1
+				breakthrough_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+		gft_idea_rocket_artillery = {
+			removal_cost = -1
+			picture = generic_rocket_bonus
+			modifier = {
+				rocket_attack_factor = 0.1
+				modifier_army_sub_unit_category_rocket_artillery_attack_factor = 0.1
+			}
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.1
+				}
+			}
+		}
+		gft_idea_army_modernization = {
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+				army_speed_factor = 0.05
+				experience_gain_army_factor = 0.1
+				land_doctrine_cost_factor = -0.1
+			}
+		}
+		gft_idea_air_superiority = {
+			removal_cost = -1
+			picture = generic_fighter_production_diverted
+			modifier = {
+				air_attack_factor = 0.1
+				air_agility_factor = 0.1
+				air_superiority_efficiency = 0.1
+			}
+		}
+		gft_idea_strategic_bombing = {
+			removal_cost = -1
+			picture = generic_bomber_production_diverted
+			modifier = {
+				air_strategic_bomber_bombing_factor = 0.15
+				air_defence_factor = 0.05
+				air_range_factor = 0.1
+			}
+		}
+		gft_idea_close_air_support = {
+			removal_cost = -1
+			picture = generic_aircraft_support
+			modifier = {
+				air_cas_efficiency = 0.15
+				air_defence_factor = 0.05
+				air_cas_present_factor = 0.1
+			}
+		}
+		gft_idea_aviation_club = {
+			removal_cost = -1
+			picture = generic_air_bonus
+			modifier = {
+				experience_gain_air_factor = 0.1
+				air_ace_generation_chance_factor = 0.35
+				air_agility_factor = 0.05
+			}
+		}
+		gft_idea_paratroopers = {
+			removal_cost = -1
+			picture = generic_reserve_divisions
+			modifier = {
+				modifier_army_sub_unit_paratrooper_max_org_factor = 0.1
+			}
+		}
+		gft_idea_unified_air_force = {
+			removal_cost = -1
+			picture = generic_conference
+			modifier = {
+				air_doctrine_cost_factor = -0.1
+				air_mission_efficiency = 0.1
+				experience_gain_air_factor = 0.1
+			}
+		}
+		gft_idea_air_logistics = {
+			removal_cost = -1
+			picture = generic_supply_line
+			modifier = {
+				air_range_factor = 0.1
+				air_mission_efficiency = 0.05
+				air_fuel_consumption_factor = -0.1
+				air_accidents_factor = -0.1
+			}
+		}
+		gft_idea_radar_network = {
+			removal_cost = -1
+			picture = generic_radar
+			modifier = {
+				air_mission_efficiency = 0.05
+				air_detection = 0.10
+			}
+		}
+		gft_idea_sky_warriors = {
+			removal_cost = -1
+			picture = generic_air_interception
+			modifier = {
+				air_ace_generation_chance_factor = 0.25
+				air_attack_factor = 0.1
+				air_agility_factor = 0.1
+			}
+		}
+		gft_idea_rulers_of_the_sky = {
+			removal_cost = -1
+			picture = generic_air_europe_1
+			modifier = {
+				air_attack_factor = 0.1
+				air_agility_factor = 0.1
+				air_mission_efficiency = 0.1
+				air_superiority_efficiency = 0.1
+			}
+		}
+		gft_idea_women_pilots = {
+			removal_cost = -1
+			picture = generic_women_in_the_army
+			modifier = {
+				experience_gain_air_factor = 0.05
+			}
+		}
+		gft_idea_resource_nationalization = {
+			removal_cost = -1
+			picture = generic_exploit_mines
+			modifier = {
+				local_resources_factor = 0.35
+				local_resources_coal_factor = 0.05
+			}
+		}
+		gft_idea_edu_talent = {
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				scientist_breakthrough_bonus_factor = 0.5
+			}
+		}
+		gft_idea_edu_literacy = {
+			removal_cost = -1
+			picture = generic_electronics_concern_2
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		gft_idea_edu_vocational = {
+			removal_cost = -1
+			picture = generic_industrial_concern_1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+		gft_idea_edu_university = {
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				research_speed_factor = 0.1
+			}
+		}
+		gft_idea_edu_night_school = {
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				research_speed_factor = 0.05
+				conscription_factor = 0.05
+			}
+		}
+		gft_idea_edu_literacy_rate = {
+			removal_cost = -1
+			picture = generic_intel_bonus
+			modifier = {
+				research_speed_factor = 0.05
+				mobilization_speed = 0.1
+			}
+		}
+		gft_idea_edu_apprenticeship = {
+			removal_cost = -1
+			picture = generic_industrial_concern_2
+			modifier = {
+				production_factory_start_efficiency_factor = 0.1
+			}
+		}
+		gft_idea_edu_academy = {
+			removal_cost = -1
+			picture = generic_electronics_concern_1
+			modifier = {
+				research_speed_factor = 0.1
+				scientist_xp_gain_factor = 0.1
+			}
+		}
+		gft_idea_edu_compulsory = {
+			removal_cost = -1
+			picture = generic_pp_unity_bonus
+			modifier = {
+				research_speed_factor = 0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+		gft_idea_edu_teachers = {
+			removal_cost = -1
+			picture = generic_conference
+			modifier = {
+				research_speed_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+		gft_idea_edu_science_nation = {
+			removal_cost = -1
+			picture = generic_industrial_concern_3
+			modifier = {
+				research_speed_factor = 0.15
+				production_speed_buildings_factor = 0.1
+			}
+		}
+
+		gft_idea_resource_efficiency = {
+			removal_cost = -1
+			picture = generic_exploit_mines
+			modifier = {
+				production_lack_of_resource_penalty_factor = -0.05
+			}
+		}
+
+		gft_idea_guerrilla = {
+			removal_cost = -1
+			picture = generic_guerilla_warfare
+			modifier = {
+				army_core_defence_factor = 0.10
+				army_core_attack_factor = 0.05
+				resistance_growth = 0.20
+			}
+		}
+
+		gft_idea_building_slots = {
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = {
+				global_building_slots_factor = 0.15
+			}
+		}
+
+
+	}
+}

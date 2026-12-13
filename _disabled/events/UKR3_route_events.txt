@@ -1,0 +1,53 @@
+﻿add_namespace = UKR3_b1
+add_namespace = UKR3_b2
+
+# ============================================================
+# B1 史实线 · 西乌克兰并入
+# 由国策 UKR3_b1_west_ukraine 触发
+# ============================================================
+country_event = {
+	id = UKR3_b1.1
+	title = UKR3_b1.1.t
+	desc = UKR3_b1.1.d
+	picture = GFX_news_event_generic_handshake
+	is_triggered_only = yes
+
+	option = {
+		name = UKR3_b1.1.a
+		add_stability = 0.03
+		add_political_power = -25
+		set_country_flag = UKR3_west_ukraine_annexed
+	}
+	option = {
+		name = UKR3_b1.1.b
+		add_war_support = 0.05
+		add_stability = -0.02
+		set_country_flag = UKR3_west_ukraine_annexed
+	}
+}
+
+# ============================================================
+# B2 民族线 · 武装起义
+# 由国策 UKR3_b2_uprising 触发
+# ============================================================
+country_event = {
+	id = UKR3_b2.1
+	title = UKR3_b2.1.t
+	desc = UKR3_b2.1.d
+	picture = GFX_news_event_generic_riot
+	is_triggered_only = yes
+
+	option = {
+		name = UKR3_b2.1.a
+		add_war_support = 0.08
+		army_experience = 25
+		add_manpower = 10000
+		set_country_flag = UKR3_uprising_launched
+	}
+	option = {
+		name = UKR3_b2.1.b
+		add_stability = 0.05
+		add_political_power = 30
+		set_country_flag = UKR3_uprising_deferred
+	}
+}
