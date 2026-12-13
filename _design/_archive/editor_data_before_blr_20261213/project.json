@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "project": {
+    "basemod_pinned_version": null,
+    "basemod_template_id": null,
+    "country_name": "TSF",
+    "country_tag": "TSF",
+    "country_tags": [
+      "TSF",
+      "UKR"
+    ],
+    "created_at": "2026-12-13T04:06:40.7711159Z",
+    "dependencies": [],
+    "end_date": null,
+    "export_languages": [
+      "en",
+      "zh"
+    ],
+    "id": 1,
+    "ideology_icon_paths": {},
+    "ideology_registry": {
+      "groups": [],
+      "root_definitions": [],
+      "sub_ideologies": []
+    },
+    "ideology_source_manifest": {},
+    "imported_descriptor_replace_paths": [],
+    "is_loaded_existing_mod": true,
+    "mod_path": "",
+    "name": "common_country_change",
+    "owned_dlcs": null,
+    "picture": "",
+    "scenario_history_policy": "inherit_base_history",
+    "stage_state_ids": null,
+    "start_date": null,
+    "supported_version": "1.20.*",
+    "tags": [
+      "Alternative History"
+    ],
+    "tech_surface_manifest": {},
+    "tech_year_columns": [
+      [
+        "@1918",
+        0
+      ],
+      [
+        "@1936",
+        2
+      ],
+      [
+        "@1938",
+        4
+      ],
+      [
+        "@1939",
+        6
+      ],
+      [
+        "@1940",
+        8
+      ],
+      [
+        "@1941",
+        10
+      ],
+      [
+        "@1942",
+        12
+      ],
+      [
+        "@1943",
+        14
+      ],
+      [
+        "@1944",
+        16
+      ],
+      [
+        "@1945",
+        18
+      ],
+      [
+        "@1946",
+        20
+      ]
+    ],
+    "updated_at": "2026-12-13T04:20:46.90808",
+    "uuid": "44e2c1d4-8d8f-47f3-be86-cd4e695c7b17",
+    "version": "0.1.0"
+  },
+  "next_ids": {
+    "autonomy_states": 4,
+    "characters": 68,
+    "countries": 3,
+    "custom_traits": 21,
+    "decision_categories": 5,
+    "decisions": 14,
+    "dynamic_modifiers": 24,
+    "entity_obs_paths": 4,
+    "event_namespaces": 3,
+    "events": 7,
+    "focus_file_policies": 6,
+    "focus_nodes": 607,
+    "focus_trees": 6,
+    "history_files": 3,
+    "ideas": 154,
+    "opinion_modifiers": 6,
+    "project_loc_entries": 15085,
+    "project_obs_assets": 7,
+    "project_raw_files": 11,
+    "scripted_snippets": 49,
+    "states": 26
+  },
+  "counts": {
+    "autonomy_states": 3,
+    "characters": 67,
+    "countries": 2,
+    "custom_traits": 20,
+    "decision_categories": 4,
+    "decisions": 13,
+    "dynamic_modifiers": 23,
+    "entity_obs_paths": 3,
+    "event_namespaces": 2,
+    "events": 6,
+    "focus_file_policies": 3,
+    "focus_nodes": 339,
+    "focus_trees": 3,
+    "history_files": 2,
+    "ideas": 153,
+    "opinion_modifiers": 5,
+    "project_loc_entries": 5028,
+    "project_obs_assets": 6,
+    "project_raw_files": 10,
+    "scripted_snippets": 48,
+    "states": 25
+  }
+}
