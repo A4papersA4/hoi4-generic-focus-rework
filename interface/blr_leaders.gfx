@@ -1,0 +1,10 @@
+﻿spriteTypes = {
+
+	# 白俄罗斯 · 尼古拉·吉卡洛（作者供图）
+	# 156x210 未压缩 32 位 DDS；与 UKR 那两张同尺寸，避免 BC7/奇数高度导致的贴图不显示
+	spriteType = {
+		name = "GFX_portrait_BLR_Nikolai_Gikalo"
+		texturefile = "gfx/leaders/BLR/BLR_Nikolai_Gikalo.dds"
+	}
+
+}
