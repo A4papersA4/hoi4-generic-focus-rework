@@ -15,6 +15,13 @@ on_actions = {
 					autonomous_state = autonomy_union_republic
 					freedom_level = 0.35
 				}
+				# 白俄罗斯（2026-12-13 接入）：5 个东部州已在 history/states 改为 owner = BLR，
+				# 这里只负责挂上宗主关系；国策树暂用本 mod 重做的 generic_focus，专属树待作者编写。
+				set_autonomy = {
+					target = BLR
+					autonomous_state = autonomy_union_republic
+					freedom_level = 0.35
+				}
 			}
 		}
 	}

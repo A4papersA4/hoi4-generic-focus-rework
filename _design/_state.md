@@ -15,6 +15,13 @@
 - **已裁决**：不动作者国策 x/y/prerequisite/mutually_exclusive；大饥荒链保持逐级治愈；饥荒 tooltip 标题固定为
   「大饥荒的余波追加效果：」。
 - **外高加索**：125 个国策奖励按用户决定**暂空置**（设计表未写）。这是已知未完成，不要当 bug 补。
+- **白俄罗斯（BLR）**：2026-12-13 接入为**苏联自治共和国**（`autonomy_union_republic`，`freedom_level 0.35`）。
+  5 个东部州 owner 由 SOV 改为 BLR（194 平斯克 / 204 布列斯特 / 206 明斯克 / 207 维捷布斯克 / 241 波切普，
+  均为原版文件的整份复制、只改 owner 一行）；补写了原版缺失的 `history/units/BLR_1936.txt`（原版
+  `history/countries/BLR - Belarus.txt` 引用了 `BLR_1936` 却没有任何文件定义它）；
+  `TSF_on_actions.txt` 的 `on_startup` 里由 SOV `set_autonomy` 挂宗主。
+  **专属国策树尚未编写**，暂用本 mod 重做的 `generic_focus`；史料见
+  [`史料_白俄罗斯_1936-1965.md`](史料_白俄罗斯_1936-1965.md)。
 - **本轮（2026-12-13）整理 + 清掉 error.log 里属于本 mod 的错误，没动国策布局/数值**：
   - 把 `common/national_focus/ukr_focus.txt.bak_pre20261212`（70 919 B）移出加载目录到 `_design/_archive/`
     —— `.bak` 放在 `common/` 下会被引擎当脚本读，是重复定义的隐患。

@@ -1,0 +1,39 @@
+# 白俄罗斯苏维埃社会主义共和国 1936 开局部队
+# 史实上 BSSR 没有独立军队（属红军西部特别军区）；这里给两支象征性的本土师，
+# 是为了让自治共和国可玩、不出现零部队国家。数值对齐 TSF_1936.txt。
+division_template = {
+	name = "Byelorussian Rifle Division"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+
+	priority = 2
+}
+
+units = {
+	division = {
+		name = "1st Byelorussian Rifle Division"
+		location = 216
+		division_template = "Byelorussian Rifle Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+	}
+	division = {
+		name = "2nd Byelorussian Rifle Division"
+		location = 216
+		division_template = "Byelorussian Rifle Division"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.5
+	}
+}
