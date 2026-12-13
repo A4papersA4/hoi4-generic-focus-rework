@@ -1,12 +1,12 @@
 focus_tree = {
-	id = bkr_focus
+	id = BLR_focus
 	country = {
 		factor = 0
 		modifier = { add = 10 tag = BLR }
 	}
 	default = no
 	focus = {
-		id = bkr_focus_start
+		id = BLR_focus_start
 		icon = GFX_goal_unknown
 		x = 6
 		y = 0
