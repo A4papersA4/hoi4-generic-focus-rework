@@ -7,6 +7,8 @@
 > English: Reworks the generic focus tree that ~231 minor nations, Soviet republics and puppets all share —
 > one overhaul for every country without a dedicated tree. Plus full Ukrainian and Transcaucasian trees.
 
+> 🤖 **本项目含 AI 协作内容**，具体范围见下方「AI 协作说明」。
+
 ## 内容规模
 
 | 模块 | 规模 |
@@ -85,6 +87,29 @@
 python _design/tools/check_script_syntax.py    # 花括号、注释、BOM、本地化键格式
 python _design/tools/check_ideas_superset.py   # 48 组 swap_ideas 超集校验
 ```
+
+## AI 协作说明
+
+本项目的**部分代码与文档由 AI 编程助手（DeepSeek Harness）协助完成**，特此声明。
+
+| 范围 | 主体 |
+|---|---|
+| 国策树结构、坐标、前置/互斥关系、平衡数值、历史设定 | 作者 |
+| 全部国策 / 事件 / 精神 / 本地化的文本内容 | 作者 |
+| 设计表、最终审核、游戏内验证 | 作者 |
+| 脚本调试（州建筑超槽位、无效比较符、本地化 BOM、缺键、新增 TAG 名字池） | AI 协助 |
+| 语法 / 引用 / 重复 ID 校验，错误日志归因，文档整理，仓库初始化 | AI 协助 |
+
+几点说明：
+
+- AI 协助的改动走的是「语法校验 → 引用核对 → 游戏内验证」流程，但**不保证逐行人工复核**。
+  发现可疑处请直接开 issue，不要假定 AI 改过的地方一定对。
+- 仓库提交可能带 `Assisted-by: DeepSeek Harness` trailer，标明该次提交有 AI 参与。
+- 若你在衍生作品里复用本项目的脚本，**无需保留本声明**，但请保留 [`LICENSE`](LICENSE)
+  与其中的第三方版权说明。
+
+> English: Parts of this project were produced with AI assistance (DeepSeek Harness). Game design,
+> all written text, and final review remain the author's own work; see the table above for the exact split.
 
 ## 第三方素材与版权
 
