@@ -1,8 +1,11 @@
 # 通用国策树修改 · common_country_change
 
-《钢铁雄心 IV》1.20.* 的国策树重制 mod：**通用国策树整树替换** + 乌克兰 / 外高加索两条专属国策树。
+《钢铁雄心 IV》1.20.* 的国策树重制 mod。原版 **364 个国家 tag 里有 133 个自带专属国策树，其余约 231 个**
+（绝大多数小国、苏联加盟共和国与傀儡）开局共用同一棵 `generic_focus`——替换这棵树，等于**一次性重做这 231 个国家的国策体验**。
+乌克兰与外高加索另有独立国策树。
 
-> English: A HOI4 1.20.* mod that replaces the generic focus tree and adds dedicated Ukrainian and Transcaucasian trees.
+> English: Reworks the generic focus tree that ~231 minor nations, Soviet republics and puppets all share —
+> one overhaul for every country without a dedicated tree. Plus full Ukrainian and Transcaucasian trees.
 
 ## 内容规模
 
@@ -10,18 +13,28 @@
 |---|---|
 | 通用国策树 `generic.txt` | 73 个 focus（整树替换原版） |
 | 乌克兰 `ukr_focus.txt` | 141 个 focus |
-| 外高加索 `tsf_focus.txt` | 125 个 focus |
+| 外高加索 `tsf_focus.txt` | 125 个 focus（**奖励暂空**，见"已知问题"） |
 | 动态修正链 | 3 条（计划生育 / 集体化 / 黑海渔业），变量驱动 |
 | 蓝水海军 | 16 态 |
 | 事件 / 决议 | 6 / 8 |
 | 角色 | 67（含乌克兰开局领导人） |
 
+**覆盖面**：上面的 133 / 231 是按「专属树文件里出现的 `tag = XXX`」统计的近似值，**不含 DLC 校验条件**。
+未开启相应 DLC 时那些专属树不生效，回落到通用树的国家还会更多。所以"231"是保守估计。
+
 ## 安装
 
 ### 手动安装
 
-1. 把本仓库克隆或解压到：
-   `文档\Paradox Interactive\Hearts of Iron IV\mod\common_country_change\`
+1. 克隆到 **名为 `common_country_change` 的目录**。仓库名和 mod 目录名不一样，
+   **必须显式指定目标目录**，否则启动器对不上 `path`：
+
+   ```
+   cd "文档\Paradox Interactive\Hearts of Iron IV\mod"
+   git clone https://github.com/A4papersA4/hoi4-generic-focus-rework.git common_country_change
+   ```
+
+   或下载 ZIP 解压后，把文件夹**重命名**为 `common_country_change`。
 2. 在 **上一层目录** `mod\` 下放一份 `common_country_change.mod`：
 
    ```
