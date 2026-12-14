@@ -1,0 +1,39 @@
+# 这是一个目标决议，会出现在附庸国的外交界面上
+soviet_annex_targeted_decision = {
+	# 目标必须满足的条件：它是苏联的附庸
+	target_trigger = {
+		is_subject_of = ROOT
+	}
+	
+	# 只能由玩家控制的苏联使用，AI绝对不点
+	allowed = {
+		original_tag = SOV
+		is_ai = no
+	}
+	
+	# 基础可见性：一直可见
+	visible = {
+		always = yes
+	}
+	
+	# 允许重复点击，吞并下一个
+	fire_only_once = no
+	
+	# 移除了 available 中的政治点数判断，意味着随时可点
+	available = {
+		always = yes
+	}
+	
+	# 执行效果
+	complete_effect = {
+		# 直接吞并目标国家，不扣除任何点数
+		annex_country = {
+			target = FROM
+			transfer_troops = yes
+		}
+	}
+	
+	ai_will_do = {
+		base = 0
+	}
+}

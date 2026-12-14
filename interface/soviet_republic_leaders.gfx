@@ -1,0 +1,27 @@
+spriteTypes = {
+
+	# Akmal Ikramov — https://commons.wikimedia.org/wiki/File:Akmal_Ikramov_(cropped).jpg
+	spriteType = {
+		name = "GFX_portrait_UZB_akmal_ikramov"
+		texturefile = "gfx/leaders/UZB/UZB_akmal_ikramov.dds"
+	}
+
+	# Suren Shadunts — https://commons.wikimedia.org/wiki/File:Suren_Shadunts.jpg
+	spriteType = {
+		name = "GFX_portrait_TAJ_suren_shadunts"
+		texturefile = "gfx/leaders/TAJ/TAJ_suren_shadunts.dds"
+	}
+
+	# Moris Belotsky — https://ru.wikipedia.org/wiki/Файл:Белоцкий_М._Л.jpg
+	spriteType = {
+		name = "GFX_portrait_KYR_moris_belotsky"
+		texturefile = "gfx/leaders/KYR/KYR_moris_belotsky.dds"
+	}
+
+	# Yakov Popok — https://ru.wikipedia.org/wiki/Попок,_Яков_Абрамович
+	spriteType = {
+		name = "GFX_portrait_TMS_Yakov_Popok"
+		texturefile = "gfx/leaders/TMS/TMS_Yakov_Popok.dds"
+	}
+
+}

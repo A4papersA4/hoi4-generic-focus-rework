@@ -1,27 +1,18 @@
-# 苏联开局收编加盟共和国
+# 苏联开局收编加盟共和国（框架：8 个 1936 年加盟共和国）
 # 原版写法：在【宗主国】作用域里 set_autonomy，target = 附庸，参数名是 autonomous_state
 on_actions = {
 
 	on_startup = {
 		effect = {
 			SOV = {
-				set_autonomy = {
-					target = UKR
-					autonomous_state = autonomy_union_republic
-					freedom_level = 0.35
-				}
-				set_autonomy = {
-					target = TSF
-					autonomous_state = autonomy_union_republic
-					freedom_level = 0.35
-				}
-				# 白俄罗斯（2026-12-13 接入）：5 个东部州已在 history/states 改为 owner = BLR，
-				# 这里只负责挂上宗主关系；国策树暂用本 mod 重做的 generic_focus，专属树待作者编写。
-				set_autonomy = {
-					target = BLR
-					autonomous_state = autonomy_union_republic
-					freedom_level = 0.35
-				}
+				set_autonomy = { target = UKR autonomous_state = autonomy_union_republic freedom_level = 0.35 }
+				set_autonomy = { target = BLR autonomous_state = autonomy_union_republic freedom_level = 0.35 }
+				set_autonomy = { target = TSF autonomous_state = autonomy_union_republic freedom_level = 0.35 }
+				set_autonomy = { target = KAZ autonomous_state = autonomy_union_republic freedom_level = 0.35 }
+				set_autonomy = { target = TMS autonomous_state = autonomy_union_republic freedom_level = 0.35 }
+				set_autonomy = { target = UZB autonomous_state = autonomy_union_republic freedom_level = 0.35 }
+				set_autonomy = { target = TAJ autonomous_state = autonomy_union_republic freedom_level = 0.35 }
+				set_autonomy = { target = KYR autonomous_state = autonomy_union_republic freedom_level = 0.35 }
 			}
 		}
 	}

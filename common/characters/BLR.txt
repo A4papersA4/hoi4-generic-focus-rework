@@ -37,12 +37,7 @@ characters = {
 				large = GFX_portrait_Panteleimon_Ponomarenko
 			}
 		}
-		country_leader = {
-			ideology = stalinism
-			expire = "1965.3.1"
-			id = -1
-			traits = { }
-		}
+		
 	}
 
 	BLR_radislau_astrouski = {
@@ -85,6 +80,8 @@ characters = {
 			expire = "1938.4.25"
 		}
 		gender = male
+		
+		
 	}
 }
 	

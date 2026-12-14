@@ -106,3 +106,12 @@ recruit_character = BLR_radislau_astrouski
 
 
 recruit_character = BLR_nikolai_gikalo
+
+set_stability = 0.6
+set_war_support = 0.25
+set_politics = {
+	ruling_party = communism
+	elections_allowed = no
+	last_election = "1936.1.1"
+	election_frequency = 48
+}

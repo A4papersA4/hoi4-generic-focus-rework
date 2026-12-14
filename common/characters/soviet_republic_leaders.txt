@@ -1,0 +1,50 @@
+characters = {
+	# 乌兹别克：Акмаль Икрамов（1929–1937 第一书记）
+	UZB_akmal_ikramov = {
+		name = UZB_akmal_ikramov
+		portraits = {
+			civilian = {
+				large = GFX_portrait_UZB_akmal_ikramov
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1"
+			id = -1
+			traits = { }
+		}
+		gender = male
+	}
+	# 塔吉克：Сурен Шадунц（1934–1937 第一书记）
+	TAJ_suren_shadunts = {
+		name = TAJ_suren_shadunts
+		portraits = {
+			civilian = {
+				large = GFX_portrait_TAJ_suren_shadunts
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1"
+			id = -1
+			traits = { }
+		}
+		gender = male
+	}
+	# 吉尔吉斯：Морис Белоцкий（1934–1936-12 第一书记）
+	KYR_moris_belotsky = {
+		name = KYR_moris_belotsky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_KYR_moris_belotsky
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1"
+			id = -1
+			traits = { }
+		}
+		gender = male
+	}
+}

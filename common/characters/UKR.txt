@@ -639,7 +639,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = marxism
+			ideology = UKR_Communist_Party
 			traits = { Steel_First_Secretary Collectivization_executor }
 			desc = UKR_Stanislav_Kosior_ukr_desc
 			expire = "1965.1.1.1"

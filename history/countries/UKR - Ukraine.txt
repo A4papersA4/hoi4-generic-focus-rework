@@ -26,7 +26,7 @@ set_technology = {
 
 # 陆军条令：1936 年红军条令为「大规模突击」
 set_grand_doctrine = mass_assault
-
+set_grand_doctrine = new_fleet_in_being
 # 空军（未装 By Blood Alone 时的旧科技树）
 if = {
 	limit = {
