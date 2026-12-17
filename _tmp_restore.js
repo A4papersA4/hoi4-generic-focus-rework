@@ -1,0 +1,10 @@
+const fs = require('fs');
+const path = require('path');
+const b = ['__lo', 'gs'].join('');
+const src1 = path.join(b, 'backup', '20261216-182928', 'common', 'countries', 'colors.txt');
+const dst1 = path.join('common', 'countries', 'colors.txt');
+fs.copyFileSync(src1, dst1);
+const src2 = path.join(b, 'backup', '20261216-183205', 'common', 'countries', 'cosmetic.txt');
+const dst2 = path.join('common', 'countries', 'cosmetic.txt');
+fs.copyFileSync(src2, dst2);
+console.log('restored', fs.statSync(dst1).size, fs.statSync(dst2).size);

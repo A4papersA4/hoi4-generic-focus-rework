@@ -80,6 +80,7 @@
 - [`_design/项目结构.md`](_design/项目结构.md) —— 目录职责与文件清单
 - [`_design/开发纲领.md`](_design/开发纲领.md) —— 脚本范式与约定
 - [`_design/_state.md`](_design/_state.md) —— 当前进度 / 待办 / 已知矛盾
+- [`_design/加盟国框架.md`](_design/加盟国框架.md) —— 8 个苏联加盟共和国的开局数值、州归属与 `set_autonomy` 傀儡关系
 
 自检脚本（需要 Python 3）：
 
@@ -87,7 +88,6 @@
 python _design/tools/check_script_syntax.py    # 花括号、注释、BOM、本地化键格式
 python _design/tools/check_ideas_superset.py   # 48 组 swap_ideas 超集校验
 ```
-
 ## AI 协作说明
 
 本项目的**部分代码与文档由 AI 编程助手（DeepSeek Harness）协助完成**，特此声明。
