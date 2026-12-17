@@ -11,6 +11,6 @@ characters = {
 			traits = {  }
 			expire = "1965.1.1.1"
 		}
-		gender = "male"
+		gender = male
 	}
 }

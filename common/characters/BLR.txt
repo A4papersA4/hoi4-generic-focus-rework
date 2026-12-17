@@ -1,19 +1,35 @@
 characters = {
 
-	#BLR_vasil_zacharka = {
-	#	name = BLR_vasil_zacharka
-	#	portraits = {
-	#		civilian = {
-	#			large = GFX_portrait_Vasil_Zacharka
-	#		}
-	#	}
-	#	country_leader = {
-	#		ideology = centrism
-	#		expire = "1965.3.1"
-	#		id = -1
-	#		traits = { }
-	#	}
-	#}
+	BLR_nikolai_gikalo = {
+		name = BLR_nikolai_gikalo
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BLR_Nikolai_Gikalo
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			id = -1
+			traits = { }
+			expire = "1938.4.25" # 史实：1937-10-11 被捕，1938-04-25 枪决
+		}
+		gender = male
+	}
+
+	BLR_panteleimon_ponomarenko = {
+		name = BLR_panteleimon_ponomarenko
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Panteleimon_Ponomarenko
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			id = -1
+			traits = { }
+			expire = "1984.1.18" # 潘捷列伊蒙·波诺马连科，1984-01-18 去世
+		}
+	}
 
 	BLR_adam_stankievic = {
 		name = BLR_adam_stankievic
@@ -28,16 +44,6 @@ characters = {
 			id = -1
 			traits = { }
 		}
-	}
-
-	BLR_panteleimon_ponomarenko = {
-		name = BLR_panteleimon_ponomarenko
-		portraits = {
-			civilian = {
-				large = GFX_portrait_Panteleimon_Ponomarenko
-			}
-		}
-		
 	}
 
 	BLR_radislau_astrouski = {
@@ -60,28 +66,4 @@ characters = {
 			traits = { anti_communist conservative_nationalist }
 		}
 	}
-	
-
-
-
-
-	BLR_nikolai_gikalo = {
-		name = BLR_nikolai_gikalo
-		portraits = {
-			civilian = {
-				large = GFX_portrait_BLR_Nikolai_Gikalo
-			}
-		}
-		country_leader = {
-			ideology = stalinism
-			id = -1
-			traits = { }
-			# 史实：1937-10-11 被捕，1938-04-25 枪决
-			expire = "1938.4.25"
-		}
-		gender = male
-		
-		
-	}
 }
-	

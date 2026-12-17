@@ -44,7 +44,6 @@ autonomy_state = {
 	}
 
 	allowed = {
-		has_dlc = "Arms Against Tyranny"
 		is_subject = yes
 		OVERLORD = { original_tag = SOV }
 	}
@@ -96,7 +95,6 @@ autonomy_state = {
 	}
 
 	allowed = {
-		has_dlc = "Arms Against Tyranny"
 		is_subject = yes
 		OVERLORD = { original_tag = SOV }
 	}
@@ -148,7 +146,6 @@ autonomy_state = {
 	}
 
 	allowed = {
-		has_dlc = "Arms Against Tyranny"
 		is_subject = yes
 		OVERLORD = { original_tag = SOV }
 	}

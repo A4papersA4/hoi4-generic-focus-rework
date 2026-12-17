@@ -1,0 +1,125 @@
+[
+  {
+    "ai_weights": {
+      "ai_overlord_wants_garrison": "always = yes\n",
+      "ai_overlord_wants_lower": "factor = 1.0\n",
+      "ai_subject_wants_higher": "factor = 0.2\n"
+    },
+    "autonomy_id": "autonomy_union_direct",
+    "country_tag": "UKR",
+    "created_at": "2026-12-13T04:08:16.539078",
+    "display_name_locs": {},
+    "id": 1,
+    "is_default": false,
+    "is_puppet": true,
+    "manpower_influence": 1,
+    "min_freedom_level": 0,
+    "modifier": {
+      "autonomy_gain_global_factor": -0.2,
+      "autonomy_manpower_share": 1,
+      "can_master_build_for_us": 1,
+      "cic_to_overlord_factor": 0.5,
+      "extra_trade_to_overlord_factor": 1,
+      "faction_influence_contribution_factor": -0.25,
+      "lend_lease_tension_with_overlord": -0.4,
+      "mic_to_overlord_factor": 0.5,
+      "overlord_trade_cost_factor": -0.9,
+      "peace_score_ratio_transferred_to_overlord": 0.1,
+      "research_sharing_per_country_bonus_factor": -0.5
+    },
+    "name_en": "",
+    "name_zh": "",
+    "project_id": 1,
+    "raw_extras": {
+      "allowed": "has_dlc = \"Arms Against Tyranny\"\nis_subject = yes\nOVERLORD = {\n\toriginal_tag = SOV\n}",
+      "can_lose_level": "\n",
+      "can_take_level": "\n"
+    },
+    "rule": "desc = \"RULE_DESC_IS_A_SUBJECT\"\ncan_not_declare_war = yes\ncan_decline_call_to_war = no\ncan_be_spymaster = no\ncontributes_operatives = no\ncan_create_collaboration_government = no",
+    "source": "imported",
+    "source_file": "common/autonomous_states/union_republic.txt",
+    "updated_at": "2026-12-13T04:20:46.548621"
+  },
+  {
+    "ai_weights": {
+      "ai_overlord_wants_garrison": "always = no\n",
+      "ai_overlord_wants_lower": "factor = 1.0\n",
+      "ai_subject_wants_higher": "factor = 0.2\n"
+    },
+    "autonomy_id": "autonomy_union_republic",
+    "country_tag": "UKR",
+    "created_at": "2026-12-13T04:08:16.539078",
+    "display_name_locs": {},
+    "id": 2,
+    "is_default": false,
+    "is_puppet": true,
+    "manpower_influence": 0.5,
+    "min_freedom_level": 350,
+    "modifier": {
+      "autonomy_gain_global_factor": -0.2,
+      "autonomy_manpower_share": 0.5,
+      "can_master_build_for_us": 1,
+      "cic_to_overlord_factor": 0.25,
+      "extra_trade_to_overlord_factor": 1,
+      "faction_influence_contribution_factor": -0.25,
+      "lend_lease_tension_with_overlord": -0.4,
+      "mic_to_overlord_factor": 0.25,
+      "overlord_trade_cost_factor": -0.9,
+      "peace_score_ratio_transferred_to_overlord": 0.1,
+      "research_sharing_per_country_bonus_factor": -0.5
+    },
+    "name_en": "",
+    "name_zh": "",
+    "project_id": 1,
+    "raw_extras": {
+      "allowed": "has_dlc = \"Arms Against Tyranny\"\nis_subject = yes\nOVERLORD = {\n\toriginal_tag = SOV\n}",
+      "can_lose_level": "\n",
+      "can_take_level": "\n"
+    },
+    "rule": "desc = \"RULE_DESC_IS_A_SUBJECT\"\ncan_not_declare_war = yes\ncan_decline_call_to_war = no\ncan_be_spymaster = no\ncontributes_operatives = no\ncan_create_collaboration_government = no",
+    "source": "imported",
+    "source_file": "common/autonomous_states/union_republic.txt",
+    "updated_at": "2026-12-13T04:20:46.548621"
+  },
+  {
+    "ai_weights": {
+      "ai_overlord_wants_garrison": "always = no\n",
+      "ai_overlord_wants_lower": "factor = 0.0\n",
+      "ai_subject_wants_higher": "factor = 1.0\n"
+    },
+    "autonomy_id": "autonomy_union_league",
+    "country_tag": "UKR",
+    "created_at": "2026-12-13T04:08:16.539078",
+    "display_name_locs": {},
+    "id": 3,
+    "is_default": false,
+    "is_puppet": true,
+    "manpower_influence": 0.3,
+    "min_freedom_level": 650,
+    "modifier": {
+      "autonomy_gain_global_factor": -0.2,
+      "autonomy_manpower_share": 0.3,
+      "can_master_build_for_us": 1,
+      "cic_to_overlord_factor": 0.15,
+      "extra_trade_to_overlord_factor": 1,
+      "faction_influence_contribution_factor": -0.25,
+      "lend_lease_tension_with_overlord": -0.4,
+      "mic_to_overlord_factor": 0.15,
+      "overlord_trade_cost_factor": -0.9,
+      "peace_score_ratio_transferred_to_overlord": 0.1,
+      "research_sharing_per_country_bonus_factor": -0.5
+    },
+    "name_en": "",
+    "name_zh": "",
+    "project_id": 1,
+    "raw_extras": {
+      "allowed": "has_dlc = \"Arms Against Tyranny\"\nis_subject = yes\nOVERLORD = {\n\toriginal_tag = SOV\n}",
+      "can_lose_level": "\n",
+      "can_take_level": "\n"
+    },
+    "rule": "desc = \"RULE_DESC_IS_A_SUBJECT\"\ncan_not_declare_war = yes\ncan_decline_call_to_war = no\ncan_be_spymaster = no\ncontributes_operatives = no\ncan_create_collaboration_government = no",
+    "source": "imported",
+    "source_file": "common/autonomous_states/union_republic.txt",
+    "updated_at": "2026-12-13T04:20:46.548621"
+  }
+]

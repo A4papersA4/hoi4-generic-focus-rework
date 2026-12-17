@@ -1,0 +1,75 @@
+# 白俄罗斯：切换国家代表色
+BLR_color_decisions = {
+
+	BLR_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_soviet
+			set_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_maroon
+			clr_country_flag = BLR_pick_blue
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	BLR_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_deepred
+			set_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_maroon
+			clr_country_flag = BLR_pick_blue
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	BLR_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_maroon
+			set_country_flag = BLR_pick_maroon
+			clr_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_blue
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	BLR_pick_blue = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_blue }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_blue
+			set_country_flag = BLR_pick_blue
+			clr_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
