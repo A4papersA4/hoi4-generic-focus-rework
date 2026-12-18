@@ -1,0 +1,115 @@
+ideas = {
+	 country = {
+		gft_idea_aircraft_cost = {
+			removal_cost = -1
+			picture = generic_aircraft_support
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.05
+				}
+				medium_plane_airframe = {
+					build_cost_ic = -0.05
+				}
+				large_plane_airframe = {
+					build_cost_ic = -0.05
+				}
+			}
+		}
+		gft_idea_air_superiority = {
+			removal_cost = -1
+			picture = generic_fighter_production_diverted
+			modifier = {
+				air_attack_factor = 0.1
+				air_agility_factor = 0.1
+				air_superiority_efficiency = 0.1
+			}
+		}
+		gft_idea_strategic_bombing = {
+			removal_cost = -1
+			picture = generic_bomber_production_diverted
+			modifier = {
+				air_strategic_bomber_bombing_factor = 0.15
+				air_defence_factor = 0.05
+				air_range_factor = 0.1
+			}
+		}
+		gft_idea_close_air_support = {
+			removal_cost = -1
+			picture = generic_aircraft_support
+			modifier = {
+				air_cas_efficiency = 0.15
+				air_defence_factor = 0.05
+				air_cas_present_factor = 0.1
+			}
+		}
+		gft_idea_aviation_club = {
+			removal_cost = -1
+			picture = generic_air_bonus
+			modifier = {
+				experience_gain_air_factor = 0.1
+				air_ace_generation_chance_factor = 0.35
+				air_agility_factor = 0.05
+			}
+		}
+		gft_idea_paratroopers = {
+			removal_cost = -1
+			picture = generic_reserve_divisions
+			modifier = {
+				modifier_army_sub_unit_paratrooper_max_org_factor = 0.1
+			}
+		}
+		gft_idea_unified_air_force = {
+			removal_cost = -1
+			picture = generic_conference
+			modifier = {
+				air_doctrine_cost_factor = -0.1
+				air_mission_efficiency = 0.1
+				experience_gain_air_factor = 0.1
+			}
+		}
+		gft_idea_air_logistics = {
+			removal_cost = -1
+			picture = generic_supply_line
+			modifier = {
+				air_range_factor = 0.1
+				air_mission_efficiency = 0.05
+				air_fuel_consumption_factor = -0.1
+				air_accidents_factor = -0.1
+			}
+		}
+		gft_idea_radar_network = {
+			removal_cost = -1
+			picture = generic_radar
+			modifier = {
+				air_mission_efficiency = 0.05
+				air_detection = 0.10
+			}
+		}
+		gft_idea_sky_warriors = {
+			removal_cost = -1
+			picture = generic_air_interception
+			modifier = {
+				air_ace_generation_chance_factor = 0.25
+				air_attack_factor = 0.1
+				air_agility_factor = 0.1
+			}
+		}
+		gft_idea_rulers_of_the_sky = {
+			removal_cost = -1
+			picture = generic_air_europe_1
+			modifier = {
+				air_attack_factor = 0.1
+				air_agility_factor = 0.1
+				air_mission_efficiency = 0.1
+				air_superiority_efficiency = 0.1
+			}
+		}
+		gft_idea_women_pilots = {
+			removal_cost = -1
+			picture = generic_women_in_the_army
+			modifier = {
+				experience_gain_air_factor = 0.05
+			}
+		}
+	}
+}

@@ -1,0 +1,88 @@
+ideas = {
+	 country = {
+		gft_idea_edu_talent = {
+			removal_cost = -1
+			picture = generic_research_bonus
+			modifier = {
+				scientist_breakthrough_bonus_factor = 0.5
+			}
+		}
+		gft_idea_edu_literacy = {
+			removal_cost = -1
+			picture = generic_electronics_concern_2
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		gft_idea_edu_vocational = {
+			removal_cost = -1
+			picture = generic_industrial_concern_1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+		gft_idea_edu_university = {
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				research_speed_factor = 0.1
+			}
+		}
+		gft_idea_edu_night_school = {
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				research_speed_factor = 0.05
+				conscription_factor = 0.05
+			}
+		}
+		gft_idea_edu_literacy_rate = {
+			removal_cost = -1
+			picture = generic_intel_bonus
+			modifier = {
+				research_speed_factor = 0.05
+				mobilization_speed = 0.1
+			}
+		}
+		gft_idea_edu_apprenticeship = {
+			removal_cost = -1
+			picture = generic_industrial_concern_2
+			modifier = {
+				production_factory_start_efficiency_factor = 0.1
+			}
+		}
+		gft_idea_edu_academy = {
+			removal_cost = -1
+			picture = generic_electronics_concern_1
+			modifier = {
+				research_speed_factor = 0.1
+				scientist_xp_gain_factor = 0.1
+			}
+		}
+		gft_idea_edu_compulsory = {
+			removal_cost = -1
+			picture = generic_pp_unity_bonus
+			modifier = {
+				research_speed_factor = 0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+		gft_idea_edu_teachers = {
+			removal_cost = -1
+			picture = generic_conference
+			modifier = {
+				research_speed_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+		gft_idea_edu_science_nation = {
+			removal_cost = -1
+			picture = generic_industrial_concern_3
+			modifier = {
+				research_speed_factor = 0.15
+				production_speed_buildings_factor = 0.1
+			}
+		}
+	}
+}

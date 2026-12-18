@@ -1,0 +1,120 @@
+ideas = {
+	 country = {
+		gft_idea_uniform_supply = {
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				army_org_factor = 0.05
+			}
+		}
+		gft_idea_decentralization = {
+			removal_cost = -1
+			picture = generic_local_self_management
+			modifier = {
+				planning_speed = 0.1
+				max_planning_factor = -0.1
+				army_speed_factor = 0.05
+				army_org_regain = 0.05
+				command_power_gain_mult = 0.1
+				supply_consumption_factor = -0.05
+			}
+		}
+		gft_idea_centralization = {
+			removal_cost = -1
+			picture = generic_commission
+			modifier = {
+				max_planning_factor = 0.1
+				planning_speed = -0.1
+				land_reinforce_rate = 0.05
+				dig_in_speed_factor = 0.15
+				command_power_gain_mult = -0.05
+				army_speed_factor = -0.05
+				max_dig_in_factor = 0.1
+			}
+		}
+		gft_idea_mass_movement = {
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				enemy_operative_detection_chance_factor = 0.1
+				army_core_attack_factor = 0.10
+				army_core_defence_factor = 0.10
+				war_support_reduction_on_damage = -0.25
+			}
+		}
+		gft_idea_tank_breakthrough = {
+			removal_cost = -1
+			picture = generic_acquire_tanks
+			modifier = {
+				breakthrough_factor = 0.1
+			}
+		}
+		gft_idea_mechanized_org = {
+			removal_cost = -1
+			picture = generic_logistics
+			modifier = {
+				mechanized_defence_factor = 0.1
+				mechanized_attack_factor = 0.1
+			}
+		}
+		gft_idea_careful_planning = {
+			removal_cost = -1
+			picture = generic_war_preparation
+			modifier = {
+				max_planning_factor = 0.1
+				planning_speed = 0.1
+				training_time_factor = -0.1
+			}
+		}
+		gft_idea_surprise_attack = {
+			removal_cost = -1
+			picture = generic_mountain_warfare
+			modifier = {
+				breakthrough_factor = 0.1
+			}
+		}
+		gft_idea_artillery_barrage = {
+			removal_cost = -1
+			picture = generic_artillery_regiments
+			modifier = {
+				army_artillery_attack_factor = 0.1
+				army_artillery_defence_factor = 0.1
+				breakthrough_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+		gft_idea_rocket_artillery = {
+			removal_cost = -1
+			picture = generic_rocket_bonus
+			modifier = {
+				rocket_attack_factor = 0.1
+				modifier_army_sub_unit_category_rocket_artillery_attack_factor = 0.1
+			}
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.1
+				}
+			}
+		}
+		gft_idea_army_modernization = {
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+				army_speed_factor = 0.05
+				experience_gain_army_factor = 0.1
+				land_doctrine_cost_factor = -0.1
+			}
+		}
+		gft_idea_guerrilla = {
+			removal_cost = -1
+			picture = generic_guerilla_warfare
+			modifier = {
+				army_core_defence_factor = 0.10
+				army_core_attack_factor = 0.05
+				resistance_growth = 0.20
+			}
+		}
+	}
+}

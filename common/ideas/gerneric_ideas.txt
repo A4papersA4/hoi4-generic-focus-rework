@@ -1,7 +1,0 @@
-idea = {
-    country = {
-        generic_jihua_jingji = {
-            industrial_capacity_factory = 0.1
-        }
-    }
-}

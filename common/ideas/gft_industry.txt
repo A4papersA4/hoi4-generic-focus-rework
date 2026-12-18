@@ -1,0 +1,111 @@
+ideas = {
+	 country = {
+		gft_idea_construction_speed = {
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		gft_idea_chemical_plant = {
+			removal_cost = -1
+			picture = generic_refining_concern_1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				monthly_population = 0.15
+			}
+		}
+		gft_idea_fertilizer = {
+			removal_cost = -1
+			picture = generic_agrarian_society
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = -0.05
+				monthly_population = 0.15
+			}
+		}
+		gft_idea_handicraft = {
+			removal_cost = -1
+			picture = generic_goods_red_bonus
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		gft_idea_light_machinery = {
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		gft_idea_heavy_machinery = {
+			removal_cost = -1
+			picture = generic_armor
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.1
+				}
+			}
+		}
+		gft_idea_rifle_cost = {
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+				}
+			}
+		}
+		gft_idea_fuel_industry = {
+			removal_cost = -1
+			picture = generic_fuel_reserves
+			modifier = {
+				production_oil_factor = 0.2
+			}
+		}
+		gft_idea_production_from_life = {
+			removal_cost = -1
+			picture = generic_economic_increase
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		gft_idea_self_sufficiency = {
+			removal_cost = -1
+			picture = generic_nationalization
+			modifier = {
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		gft_idea_resource_nationalization = {
+			removal_cost = -1
+			picture = generic_exploit_mines
+			modifier = {
+				local_resources_factor = 0.35
+				local_resources_coal_factor = 0.05
+			}
+		}
+		gft_idea_resource_efficiency = {
+			removal_cost = -1
+			picture = generic_exploit_mines
+			modifier = {
+				production_lack_of_resource_penalty_factor = -0.05
+			}
+		}
+		gft_idea_building_slots = {
+			removal_cost = -1
+			picture = generic_improved_industries
+			modifier = {
+				global_building_slots_factor = 0.15
+			}
+		}
+	}
+}

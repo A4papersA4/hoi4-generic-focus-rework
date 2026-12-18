@@ -657,7 +657,7 @@ ideas = {
 			removal_cost = -1
 			picture = generic_production_bonus
 			modifier = {
-				consumer_goods_factor = -0.15
+				consumer_goods_factor = -0.2
 			}
 		}
 
