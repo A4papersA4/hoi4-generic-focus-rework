@@ -1,0 +1,38 @@
+UKR_collectivization_repair_refresh = {
+    set_variable = { UKR_col_factory = 0 }
+    set_variable = { UKR_col_efficiency_gain = 0 }
+    set_variable = { UKR_col_retention = 0 }
+    set_variable = { UKR_col_consumer_goods = 0 }
+    set_variable = { UKR_col_civil_build = 0 }
+    if = {
+        limit = { OR = { has_completed_focus = UKR_collectivization has_country_flag = UKR_col_repair_UKR_collectivization } }
+        add_to_variable = { UKR_col_factory = .10 }
+        add_to_variable = { UKR_col_efficiency_gain = -.05 }
+        add_to_variable = { UKR_col_retention = .05 }
+        add_to_variable = { UKR_col_consumer_goods = .05 }
+    }
+    if = {
+        limit = { OR = { has_completed_focus = UKR_state_farms has_country_flag = UKR_col_repair_UKR_state_farms } }
+        add_to_variable = { UKR_col_factory = .05 }
+        add_to_variable = { UKR_col_civil_build = .10 }
+    }
+    if = {
+        limit = { OR = { has_completed_focus = UKR_agricultural_mechanization has_country_flag = UKR_col_repair_UKR_agricultural_mechanization } }
+        add_to_variable = { UKR_col_factory = .05 }
+        add_to_variable = { UKR_col_efficiency_gain = .05 }
+    }
+    if = {
+        limit = { OR = { has_completed_focus = UKR_irrigation has_country_flag = UKR_col_repair_UKR_irrigation } }
+        add_to_variable = { UKR_col_civil_build = .05 }
+        add_to_variable = { UKR_col_consumer_goods = -.05 }
+    }
+    if = {
+        limit = { OR = { has_completed_focus = UKR_cash_crops has_country_flag = UKR_col_repair_UKR_cash_crops } }
+        add_to_variable = { UKR_col_consumer_goods = -.10 }
+    }
+    if = {
+        limit = { OR = { has_completed_focus = UKR_collectivization has_country_flag = UKR_col_repair_UKR_collectivization } }
+        if = { limit = { NOT = { has_dynamic_modifier = { modifier = UKR_dm_collectivization } } } add_dynamic_modifier = { modifier = UKR_dm_collectivization } }
+        force_update_dynamic_modifier = yes
+    }
+}

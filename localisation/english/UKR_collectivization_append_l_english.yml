@@ -1,0 +1,5 @@
+﻿l_english:
+ UKR_col_append_UKR_state_farms:0 "§Y$UKR_dm_collectivization$§! additional effects:\nFactory Output: §G+5.00%§!\nCivilian Factory construction speed: §G+10.00%§!"
+ UKR_col_append_UKR_agricultural_mechanization:0 "§Y$UKR_dm_collectivization$§! additional effects:\nFactory Output: §G+5.00%§!\nProduction Efficiency Growth: §G+5.00%§!"
+ UKR_col_append_UKR_irrigation:0 "§Y$UKR_dm_collectivization$§! additional effects:\nCivilian Factory construction speed: §G+5.00%§!\nConsumer Goods Factories factor: §Y-5.00%§!"
+ UKR_col_append_UKR_cash_crops:0 "§Y$UKR_dm_collectivization$§! additional effects:\nConsumer Goods Factories factor: §Y-10.00%§!"

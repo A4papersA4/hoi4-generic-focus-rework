@@ -1,4 +1,4 @@
-focus_tree = {
+﻿focus_tree = {
 	id = UKR_focus
 	country = {
 		factor = 0
@@ -191,7 +191,13 @@ focus_tree = {
 			base = 4
 		}
 
-		completion_reward = { add_ideas = "UKR_jitihua_idea" }
+		completion_reward = {
+			effect_tooltip = { add_dynamic_modifier = { modifier = UKR_col_preview_UKR_collectivization } }
+			hidden_effect = {
+				set_country_flag = UKR_col_repair_UKR_collectivization
+				UKR_collectivization_repair_refresh = yes
+			}
+		}
 	}
 	focus = {
 		id = UKR_state_farms
@@ -206,7 +212,13 @@ focus_tree = {
 			base = 4
 		}
 
-		completion_reward = { swap_ideas = { remove_idea = "UKR_jitihua_idea" add_idea = "UKR_jitihua_idea" } }
+		completion_reward = {
+			custom_effect_tooltip = UKR_col_append_UKR_state_farms
+			hidden_effect = {
+				set_country_flag = UKR_col_repair_UKR_state_farms
+				UKR_collectivization_repair_refresh = yes
+			}
+		}
 	}
 	focus = {
 		id = UKR_agricultural_mechanization
@@ -221,7 +233,13 @@ focus_tree = {
 			base = 4
 		}
 
-		completion_reward = { swap_ideas = { remove_idea = "" add_idea = "" } }
+		completion_reward = {
+			custom_effect_tooltip = UKR_col_append_UKR_agricultural_mechanization
+			hidden_effect = {
+				set_country_flag = UKR_col_repair_UKR_agricultural_mechanization
+				UKR_collectivization_repair_refresh = yes
+			}
+		}
 	}
 	focus = {
 		id = UKR_irrigation
@@ -236,7 +254,13 @@ focus_tree = {
 			base = 4
 		}
 
-		completion_reward = { swap_ideas = { remove_idea = "" add_idea = "" } }
+		completion_reward = {
+			custom_effect_tooltip = UKR_col_append_UKR_irrigation
+			hidden_effect = {
+				set_country_flag = UKR_col_repair_UKR_irrigation
+				UKR_collectivization_repair_refresh = yes
+			}
+		}
 	}
 	focus = {
 		id = UKR_cash_crops
@@ -251,7 +275,13 @@ focus_tree = {
 			base = 4
 		}
 
-		completion_reward = { swap_ideas = { remove_idea = "" add_idea = "" } }
+		completion_reward = {
+			custom_effect_tooltip = UKR_col_append_UKR_cash_crops
+			hidden_effect = {
+				set_country_flag = UKR_col_repair_UKR_cash_crops
+				UKR_collectivization_repair_refresh = yes
+			}
+		}
 	}
 	focus = {
 		id = UKR_kharkiv_tractor_plant
@@ -588,7 +618,7 @@ focus_tree = {
 		available = { }
 		bypass = { }
 		completion_reward = {
-			add_ideas = UKR_heroic_propaganda_idea_1
+			swap_ideas = { remove_idea = UKR_heroic_propaganda_idea add_idea = UKR_heroic_propaganda_idea_1 }
 		}
 		ai_will_do = {
 			base = 2
@@ -2303,7 +2333,6 @@ random_owned_controlled_state = {
 		available = { }
 		bypass = { }
 		completion_reward = {
-			custom_effect_tooltip = UKR_ap_ukr_fertilizer_production
 		add_ideas = UKR_chemical_industry_idea_2
 		}
 		ai_will_do = {
@@ -2584,7 +2613,7 @@ random_owned_controlled_state = {
 		y = 2
 		prerequisite = { focus = UKR_childless_tax }
 		cost = 3
-		available = { }
+		available = { custom_trigger_tooltip = { tooltip = UKR_requires_sov_khrushchev_tt SOV = { has_country_leader = { character = UKR_nikita_krushchyov ruling_only = yes } } } }
 		bypass = { }
 		completion_reward = {
 		hidden_effect = {
@@ -2792,7 +2821,7 @@ random_owned_controlled_state = {
 		prerequisite = { focus = UKR_kolkhoz_merger }
 		prerequisite = { focus = UKR_never_forget }
 		cost = 5
-		available = { }
+		available = { custom_trigger_tooltip = { tooltip = UKR_requires_sov_not_stalin_tt SOV = { NOT = { has_country_leader = { character = SOV_iosif_stalin ruling_only = yes } } } } }
 		bypass = { }
 		completion_reward = {
 		add_timed_idea = { idea = UKR_mourn_stalin_idea days = 180 }

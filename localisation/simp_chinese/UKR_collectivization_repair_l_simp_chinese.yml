@@ -1,0 +1,6 @@
+﻿l_simp_chinese:
+ UKR_collectivization_repair_UKR_collectivization:0 "集体化：工厂产出 +10%；生产效率增长 -5%；生产效率保持 +5%；生活消费品工厂系数 +5%"
+ UKR_collectivization_repair_UKR_state_farms:0 "集体化：工厂产出 +5%；民用工厂建造速度 +10%"
+ UKR_collectivization_repair_UKR_agricultural_mechanization:0 "集体化：工厂产出 +5%；生产效率增长 +5%"
+ UKR_collectivization_repair_UKR_irrigation:0 "集体化：民用工厂建造速度 +5%；生活消费品工厂系数 -5%"
+ UKR_collectivization_repair_UKR_cash_crops:0 "集体化：生活消费品工厂系数 -10%"

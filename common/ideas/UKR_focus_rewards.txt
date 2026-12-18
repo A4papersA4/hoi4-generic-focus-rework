@@ -912,8 +912,10 @@ ideas = {
 			removal_cost = -1
 			picture = generic_economic_crisis
 			modifier = {
-				army_attack_factor = 0.05
-				land_reinforce_rate = 0.03
+				army_attack_factor = 0.10
+				army_org_factor = 0.05
+				army_org_regain = 0.05
+				land_reinforce_rate = 0.08
 				war_support_factor = 0.05
 			}
 		}

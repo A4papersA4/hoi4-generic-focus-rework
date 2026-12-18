@@ -1,0 +1,7 @@
+on_actions = {
+    on_monthly = {
+        effect = {
+            if = { limit = { tag = UKR has_completed_focus = UKR_collectivization } UKR_collectivization_repair_refresh = yes }
+        }
+    }
+}

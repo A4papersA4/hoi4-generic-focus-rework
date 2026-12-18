@@ -1,0 +1,5 @@
+UKR_col_preview_UKR_collectivization = { icon = GFX_idea_generic_agrarian_reform enable = { always = yes } industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = -0.05 line_change_production_efficiency_factor = 0.05 consumer_goods_factor = 0.05 }
+UKR_col_preview_UKR_state_farms = { icon = GFX_idea_generic_agrarian_reform enable = { always = yes } industrial_capacity_factory = 0.05 production_speed_industrial_complex_factor = 0.10 }
+UKR_col_preview_UKR_agricultural_mechanization = { icon = GFX_idea_generic_agrarian_reform enable = { always = yes } industrial_capacity_factory = 0.05 production_factory_efficiency_gain_factor = 0.05 }
+UKR_col_preview_UKR_irrigation = { icon = GFX_idea_generic_agrarian_reform enable = { always = yes } production_speed_industrial_complex_factor = 0.05 consumer_goods_factor = -0.05 }
+UKR_col_preview_UKR_cash_crops = { icon = GFX_idea_generic_agrarian_reform enable = { always = yes } consumer_goods_factor = -0.10 }

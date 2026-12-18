@@ -1,0 +1,6 @@
+﻿l_english:
+ UKR_collectivization_repair_UKR_collectivization:0 "Collectivization: Factory Output +10%; Production Efficiency Growth -5%; Production Efficiency Retention +5%; Consumer Goods Factories factor +5%"
+ UKR_collectivization_repair_UKR_state_farms:0 "Collectivization: Factory Output +5%; Civilian Factory Construction Speed +10%"
+ UKR_collectivization_repair_UKR_agricultural_mechanization:0 "Collectivization: Factory Output +5%; Production Efficiency Growth +5%"
+ UKR_collectivization_repair_UKR_irrigation:0 "Collectivization: Civilian Factory Construction Speed +5%; Consumer Goods Factories factor -5%"
+ UKR_collectivization_repair_UKR_cash_crops:0 "Collectivization: Consumer Goods Factories factor -10%"

@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ UKR_col_append_UKR_state_farms:0 "§Y$UKR_dm_collectivization$§!追加效果：\n工厂产出：§G+5.00%§!\n民用工厂建造速度：§G+10.00%§!"
+ UKR_col_append_UKR_agricultural_mechanization:0 "§Y$UKR_dm_collectivization$§!追加效果：\n工厂产出：§G+5.00%§!\n生产效率增长：§G+5.00%§!"
+ UKR_col_append_UKR_irrigation:0 "§Y$UKR_dm_collectivization$§!追加效果：\n民用工厂建造速度：§G+5.00%§!\n生活消费品工厂系数：§Y-5.00%§!"
+ UKR_col_append_UKR_cash_crops:0 "§Y$UKR_dm_collectivization$§!追加效果：\n生活消费品工厂系数：§Y-10.00%§!"
