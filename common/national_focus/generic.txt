@@ -1574,11 +1574,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_free_market
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_trade
 		x = 77
 		y = 1
 		mutually_exclusive = { focus = gft_planned_economy }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1586,11 +1586,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_planned_economy
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_central_planning
 		x = 86
 		y = 1
 		mutually_exclusive = { focus = gft_free_market }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { add_ideas = "generic_jihuajingji" }
@@ -1598,11 +1598,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_five_year_plan
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_industry_3
 		x = 86
 		y = 2
 		prerequisite = { focus = gft_planned_economy }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { add_ideas = "" }
@@ -1610,12 +1610,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_low_interest_loans
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_industry_investment
 		x = 82
 		y = 2
 		prerequisite = { }
 		prerequisite = { focus = gft_planned_economy }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1623,11 +1623,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_expand_welfare
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_welfare
 		x = 84
 		y = 2
 		prerequisite = { focus = gft_planned_economy }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1635,11 +1635,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_central_regulation
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_price_controls
 		x = 90
 		y = 2
 		prerequisite = { focus = gft_planned_economy }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1647,11 +1647,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_industrialization
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_modernize_industry
 		x = 85
 		y = 3
 		prerequisite = { focus = gft_five_year_plan }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1659,11 +1659,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_agricultural_mechanization
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_modernizing_agriculture
 		x = 87
 		y = 3
 		prerequisite = { focus = gft_five_year_plan }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1671,12 +1671,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_rationing
-		icon = GFX_goal_unknown
+		icon = GFX_focus_SWE_rations
 		x = 89
 		y = 3
 		prerequisite = { focus = gft_central_regulation }
 		mutually_exclusive = { focus = gft_supply_on_demand }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1684,12 +1684,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_supply_on_demand
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_consumer_goods
 		x = 91
 		y = 3
 		prerequisite = { focus = gft_central_regulation }
 		mutually_exclusive = { focus = gft_rationing }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1697,11 +1697,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_currency_reform
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_currency_reforms
 		x = 83
 		y = 3
 		prerequisite = { focus = gft_low_interest_loans }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1709,11 +1709,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_work_relief
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_public_works
 		x = 81
 		y = 3
 		prerequisite = { focus = gft_low_interest_loans }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1725,7 +1725,7 @@ focus_tree = {
 		x = 77
 		y = 2
 		prerequisite = { focus = gft_free_market }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1733,11 +1733,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_secure_food_supply
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_farmland
 		x = 88
 		y = 2
 		prerequisite = { focus = gft_planned_economy }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1745,12 +1745,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_expand_special_forces
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_special_forces
 		x = 36
 		y = 6
 		prerequisite = { focus = gft_army_modernization }
 		mutually_exclusive = { focus = gft_elite_forces }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1758,12 +1758,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_elite_forces
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_advanced_military_studies
 		x = 38
 		y = 6
 		prerequisite = { focus = gft_army_modernization }
 		mutually_exclusive = { focus = gft_expand_special_forces }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1771,11 +1771,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_complex_terrain_training
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_mountain_training
 		x = 37
 		y = 7
 		prerequisite = { focus = gft_expand_special_forces focus = gft_elite_forces }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1783,11 +1783,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_modern_supply_system
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_reinforcing_the_supply_network
 		x = 35
 		y = 7
 		prerequisite = { focus = gft_expand_special_forces focus = gft_elite_forces }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1795,11 +1795,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_modern_communications
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_radio_communication
 		x = 39
 		y = 7
 		prerequisite = { focus = gft_elite_forces focus = gft_expand_special_forces }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1807,7 +1807,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_joint_operations
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_combined_arms
 		x = 37
 		y = 8
 		prerequisite = { focus = gft_modern_supply_system }
@@ -1815,7 +1815,7 @@ focus_tree = {
 		prerequisite = { focus = gft_modern_communications }
 		prerequisite = { focus = gft_air_force_coordination }
 		prerequisite = { focus = gft_naval_coordination }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1823,12 +1823,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_air_force_coordination
-		icon = GFX_focus_generic_jet_planes
+		icon = GFX_goal_generic_air_doctrine
 		x = 30
 		y = 7
 		prerequisite = { }
 		prerequisite = { focus = gft_rulers_of_the_sky }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { add_ideas = "generic_Air_Force_Coordination" }
@@ -1836,11 +1836,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_naval_coordination
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_navy_doctrines_tactics
 		x = 43
 		y = 7
 		prerequisite = { focus = gft_combined_fleet }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1848,11 +1848,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_modern_deck_ships
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_navy_carrier
 		x = 47
 		y = 3
 		prerequisite = { focus = gft_expand_naval_allocations }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1860,10 +1860,10 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_naval_reform
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_build_navy
 		x = 47
 		y = 0
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1871,11 +1871,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_expand_dockyards
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_construct_naval_dockyard
 		x = 46
 		y = 1
 		prerequisite = { focus = gft_naval_reform }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1883,11 +1883,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_expand_ports
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_merchant_fleet
 		x = 48
 		y = 1
 		prerequisite = { focus = gft_naval_reform }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1895,12 +1895,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_expand_naval_allocations
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_refit_civilian_ships
 		x = 47
 		y = 2
 		prerequisite = { focus = gft_expand_dockyards }
 		prerequisite = { focus = gft_expand_ports }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1908,11 +1908,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_grand_fleet_strategy
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_large_navy
 		x = 43
 		y = 3
 		prerequisite = { focus = gft_expand_naval_allocations }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1920,11 +1920,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_wolfpacks
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_wolf_pack
 		x = 51
 		y = 3
 		prerequisite = { focus = gft_expand_naval_allocations }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1932,11 +1932,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_sonar_research
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_navy_anti_submarine
 		x = 52
 		y = 4
 		prerequisite = { focus = gft_wolfpacks }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1944,11 +1944,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_torpedoes_and_mines
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_mine_warfare
 		x = 50
 		y = 4
 		prerequisite = { focus = gft_wolfpacks }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1956,11 +1956,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_improved_naval_armor
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_navy_battleship2
 		x = 42
 		y = 4
 		prerequisite = { focus = gft_grand_fleet_strategy }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1968,11 +1968,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_high_explosives
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_battleship_guns
 		x = 44
 		y = 4
 		prerequisite = { focus = gft_grand_fleet_strategy }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1980,11 +1980,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_carrier_fighters
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_air_carrier
 		x = 46
 		y = 4
 		prerequisite = { focus = gft_modern_deck_ships }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -1992,11 +1992,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_floating_fortress
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_coastal_fort
 		x = 48
 		y = 4
 		prerequisite = { focus = gft_modern_deck_ships }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2004,7 +2004,7 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_combined_fleet
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_navy_battleship
 		x = 47
 		y = 5
 		prerequisite = { focus = gft_improved_naval_armor }
@@ -2013,7 +2013,7 @@ focus_tree = {
 		prerequisite = { focus = gft_floating_fortress }
 		prerequisite = { focus = gft_torpedoes_and_mines }
 		prerequisite = { focus = gft_sonar_research }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2021,11 +2021,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_missile_warfare
-		icon = GFX_goal_unknown
+		icon = GFX_focus_rocketry
 		x = 21
 		y = 7
 		prerequisite = { focus = gft_rocket_research }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2033,10 +2033,10 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_nuclear_weapons_research
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_nuclear_development
 		x = 37
 		y = 9
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2044,11 +2044,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_miracle_project
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_secret_weapon
 		x = 37
 		y = 10
 		prerequisite = { focus = gft_nuclear_weapons_research }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2056,12 +2056,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_unrestricted_nuclear_warfare
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_total_war
 		x = 36
 		y = 11
 		prerequisite = { focus = gft_miracle_project }
 		mutually_exclusive = { focus = gft_nuclear_deterrence }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2069,12 +2069,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_nuclear_deterrence
-		icon = GFX_goal_unknown
+		icon = GFX_goal_generic_defence
 		x = 38
 		y = 11
 		prerequisite = { focus = gft_miracle_project }
 		mutually_exclusive = { focus = gft_unrestricted_nuclear_warfare }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2082,12 +2082,12 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_hydrogen_bomb
-		icon = GFX_goal_unknown
+		icon = GFX_focus_JAP_ni_go_nuclear_project
 		x = 37
 		y = 12
 		prerequisite = { focus = gft_unrestricted_nuclear_warfare }
 		prerequisite = { focus = gft_nuclear_deterrence }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2095,11 +2095,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_expand_nuclear_arsenal
-		icon = GFX_goal_unknown
+		icon = GFX_focus_JAP_f_go_nuclear_project
 		x = 37
 		y = 13
 		prerequisite = { focus = gft_hydrogen_bomb }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2107,11 +2107,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_expand_uranium_enrichment
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_uranium_extraction
 		x = 40
 		y = 11
 		prerequisite = { focus = gft_miracle_project }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2119,11 +2119,11 @@ focus_tree = {
 	}
 	focus = {
 		id = gft_civilian_nuclear_power
-		icon = GFX_goal_unknown
+		icon = GFX_focus_generic_energy
 		x = 40
 		y = 12
 		prerequisite = { focus = gft_expand_uranium_enrichment }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2135,7 +2135,7 @@ focus_tree = {
 		x = 77
 		y = 3
 		prerequisite = { focus = generic_focus_new_13 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
@@ -2146,7 +2146,7 @@ focus_tree = {
 		icon = GFX_goal_unknown
 		x = 110
 		y = -6
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
 		completion_reward = { }
