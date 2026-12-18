@@ -1,0 +1,7 @@
+# 苏联：吞并附庸目标决议分类
+soviet_annex_targeted_category = {
+	icon = GFX_decision_category_generic_political_actions
+	visible = {
+		original_tag = SOV
+	}
+}

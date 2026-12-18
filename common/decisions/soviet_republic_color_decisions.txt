@@ -1,0 +1,771 @@
+soviet_republic_color_decisions = {
+
+	# ===== UKR 乌克兰 =====
+	UKR_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UKR }
+		available = {
+			NOT = { has_country_flag = UKR_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UKR_color_soviet
+			set_country_flag = UKR_pick_soviet
+			clr_country_flag = UKR_pick_original
+			clr_country_flag = UKR_pick_deepred
+			clr_country_flag = UKR_pick_maroon
+			clr_country_flag = UKR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	UKR_pick_original = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UKR }
+		available = {
+			NOT = { has_country_flag = UKR_pick_original }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UKR_color_original
+			set_country_flag = UKR_pick_original
+			clr_country_flag = UKR_pick_soviet
+			clr_country_flag = UKR_pick_deepred
+			clr_country_flag = UKR_pick_maroon
+			clr_country_flag = UKR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	UKR_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UKR }
+		available = {
+			NOT = { has_country_flag = UKR_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UKR_color_deepred
+			set_country_flag = UKR_pick_deepred
+			clr_country_flag = UKR_pick_soviet
+			clr_country_flag = UKR_pick_original
+			clr_country_flag = UKR_pick_maroon
+			clr_country_flag = UKR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	UKR_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UKR }
+		available = {
+			NOT = { has_country_flag = UKR_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UKR_color_maroon
+			set_country_flag = UKR_pick_maroon
+			clr_country_flag = UKR_pick_soviet
+			clr_country_flag = UKR_pick_original
+			clr_country_flag = UKR_pick_deepred
+			clr_country_flag = UKR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	UKR_pick_crimson = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UKR }
+		available = {
+			NOT = { has_country_flag = UKR_pick_crimson }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UKR_color_crimson
+			set_country_flag = UKR_pick_crimson
+			clr_country_flag = UKR_pick_soviet
+			clr_country_flag = UKR_pick_original
+			clr_country_flag = UKR_pick_deepred
+			clr_country_flag = UKR_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== BLR 白俄罗斯 =====
+	BLR_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_soviet
+			set_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_original
+			clr_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_maroon
+			clr_country_flag = BLR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	BLR_pick_original = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_original }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_original
+			set_country_flag = BLR_pick_original
+			clr_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_maroon
+			clr_country_flag = BLR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	BLR_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_deepred
+			set_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_original
+			clr_country_flag = BLR_pick_maroon
+			clr_country_flag = BLR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	BLR_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_maroon
+			set_country_flag = BLR_pick_maroon
+			clr_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_original
+			clr_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	BLR_pick_crimson = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = BLR }
+		available = {
+			NOT = { has_country_flag = BLR_pick_crimson }
+		}
+		complete_effect = {
+			set_cosmetic_tag = BLR_color_crimson
+			set_country_flag = BLR_pick_crimson
+			clr_country_flag = BLR_pick_soviet
+			clr_country_flag = BLR_pick_original
+			clr_country_flag = BLR_pick_deepred
+			clr_country_flag = BLR_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== TSF 外高加索 =====
+	TSF_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TSF }
+		available = {
+			NOT = { has_country_flag = TSF_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TSF_color_soviet
+			set_country_flag = TSF_pick_soviet
+			clr_country_flag = TSF_pick_original
+			clr_country_flag = TSF_pick_deepred
+			clr_country_flag = TSF_pick_maroon
+			clr_country_flag = TSF_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TSF_pick_original = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TSF }
+		available = {
+			NOT = { has_country_flag = TSF_pick_original }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TSF_color_original
+			set_country_flag = TSF_pick_original
+			clr_country_flag = TSF_pick_soviet
+			clr_country_flag = TSF_pick_deepred
+			clr_country_flag = TSF_pick_maroon
+			clr_country_flag = TSF_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TSF_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TSF }
+		available = {
+			NOT = { has_country_flag = TSF_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TSF_color_deepred
+			set_country_flag = TSF_pick_deepred
+			clr_country_flag = TSF_pick_soviet
+			clr_country_flag = TSF_pick_original
+			clr_country_flag = TSF_pick_maroon
+			clr_country_flag = TSF_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TSF_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TSF }
+		available = {
+			NOT = { has_country_flag = TSF_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TSF_color_maroon
+			set_country_flag = TSF_pick_maroon
+			clr_country_flag = TSF_pick_soviet
+			clr_country_flag = TSF_pick_original
+			clr_country_flag = TSF_pick_deepred
+			clr_country_flag = TSF_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TSF_pick_crimson = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TSF }
+		available = {
+			NOT = { has_country_flag = TSF_pick_crimson }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TSF_color_crimson
+			set_country_flag = TSF_pick_crimson
+			clr_country_flag = TSF_pick_soviet
+			clr_country_flag = TSF_pick_original
+			clr_country_flag = TSF_pick_deepred
+			clr_country_flag = TSF_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== KAZ 哈萨克 =====
+	KAZ_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KAZ }
+		available = {
+			NOT = { has_country_flag = KAZ_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KAZ_color_soviet
+			set_country_flag = KAZ_pick_soviet
+			clr_country_flag = KAZ_pick_original
+			clr_country_flag = KAZ_pick_deepred
+			clr_country_flag = KAZ_pick_maroon
+			clr_country_flag = KAZ_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	KAZ_pick_original = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KAZ }
+		available = {
+			NOT = { has_country_flag = KAZ_pick_original }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KAZ_color_original
+			set_country_flag = KAZ_pick_original
+			clr_country_flag = KAZ_pick_soviet
+			clr_country_flag = KAZ_pick_deepred
+			clr_country_flag = KAZ_pick_maroon
+			clr_country_flag = KAZ_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	KAZ_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KAZ }
+		available = {
+			NOT = { has_country_flag = KAZ_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KAZ_color_deepred
+			set_country_flag = KAZ_pick_deepred
+			clr_country_flag = KAZ_pick_soviet
+			clr_country_flag = KAZ_pick_original
+			clr_country_flag = KAZ_pick_maroon
+			clr_country_flag = KAZ_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	KAZ_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KAZ }
+		available = {
+			NOT = { has_country_flag = KAZ_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KAZ_color_maroon
+			set_country_flag = KAZ_pick_maroon
+			clr_country_flag = KAZ_pick_soviet
+			clr_country_flag = KAZ_pick_original
+			clr_country_flag = KAZ_pick_deepred
+			clr_country_flag = KAZ_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	KAZ_pick_crimson = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KAZ }
+		available = {
+			NOT = { has_country_flag = KAZ_pick_crimson }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KAZ_color_crimson
+			set_country_flag = KAZ_pick_crimson
+			clr_country_flag = KAZ_pick_soviet
+			clr_country_flag = KAZ_pick_original
+			clr_country_flag = KAZ_pick_deepred
+			clr_country_flag = KAZ_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== UZB 乌兹别克 =====
+	UZB_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UZB }
+		available = {
+			NOT = { has_country_flag = UZB_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UZB_color_soviet
+			set_country_flag = UZB_pick_soviet
+			clr_country_flag = UZB_pick_original
+			clr_country_flag = UZB_pick_deepred
+			clr_country_flag = UZB_pick_maroon
+			clr_country_flag = UZB_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	UZB_pick_original = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UZB }
+		available = {
+			NOT = { has_country_flag = UZB_pick_original }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UZB_color_original
+			set_country_flag = UZB_pick_original
+			clr_country_flag = UZB_pick_soviet
+			clr_country_flag = UZB_pick_deepred
+			clr_country_flag = UZB_pick_maroon
+			clr_country_flag = UZB_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	UZB_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UZB }
+		available = {
+			NOT = { has_country_flag = UZB_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UZB_color_deepred
+			set_country_flag = UZB_pick_deepred
+			clr_country_flag = UZB_pick_soviet
+			clr_country_flag = UZB_pick_original
+			clr_country_flag = UZB_pick_maroon
+			clr_country_flag = UZB_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	UZB_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UZB }
+		available = {
+			NOT = { has_country_flag = UZB_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UZB_color_maroon
+			set_country_flag = UZB_pick_maroon
+			clr_country_flag = UZB_pick_soviet
+			clr_country_flag = UZB_pick_original
+			clr_country_flag = UZB_pick_deepred
+			clr_country_flag = UZB_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	UZB_pick_crimson = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = UZB }
+		available = {
+			NOT = { has_country_flag = UZB_pick_crimson }
+		}
+		complete_effect = {
+			set_cosmetic_tag = UZB_color_crimson
+			set_country_flag = UZB_pick_crimson
+			clr_country_flag = UZB_pick_soviet
+			clr_country_flag = UZB_pick_original
+			clr_country_flag = UZB_pick_deepred
+			clr_country_flag = UZB_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== TMS 土库曼 =====
+	TMS_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TMS }
+		available = {
+			NOT = { has_country_flag = TMS_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TMS_color_soviet
+			set_country_flag = TMS_pick_soviet
+			clr_country_flag = TMS_pick_original
+			clr_country_flag = TMS_pick_deepred
+			clr_country_flag = TMS_pick_maroon
+			clr_country_flag = TMS_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TMS_pick_original = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TMS }
+		available = {
+			NOT = { has_country_flag = TMS_pick_original }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TMS_color_original
+			set_country_flag = TMS_pick_original
+			clr_country_flag = TMS_pick_soviet
+			clr_country_flag = TMS_pick_deepred
+			clr_country_flag = TMS_pick_maroon
+			clr_country_flag = TMS_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TMS_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TMS }
+		available = {
+			NOT = { has_country_flag = TMS_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TMS_color_deepred
+			set_country_flag = TMS_pick_deepred
+			clr_country_flag = TMS_pick_soviet
+			clr_country_flag = TMS_pick_original
+			clr_country_flag = TMS_pick_maroon
+			clr_country_flag = TMS_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TMS_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TMS }
+		available = {
+			NOT = { has_country_flag = TMS_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TMS_color_maroon
+			set_country_flag = TMS_pick_maroon
+			clr_country_flag = TMS_pick_soviet
+			clr_country_flag = TMS_pick_original
+			clr_country_flag = TMS_pick_deepred
+			clr_country_flag = TMS_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TMS_pick_crimson = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TMS }
+		available = {
+			NOT = { has_country_flag = TMS_pick_crimson }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TMS_color_crimson
+			set_country_flag = TMS_pick_crimson
+			clr_country_flag = TMS_pick_soviet
+			clr_country_flag = TMS_pick_original
+			clr_country_flag = TMS_pick_deepred
+			clr_country_flag = TMS_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== TAJ 塔吉克 =====
+	TAJ_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TAJ }
+		available = {
+			NOT = { has_country_flag = TAJ_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TAJ_color_soviet
+			set_country_flag = TAJ_pick_soviet
+			clr_country_flag = TAJ_pick_original
+			clr_country_flag = TAJ_pick_deepred
+			clr_country_flag = TAJ_pick_maroon
+			clr_country_flag = TAJ_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TAJ_pick_original = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TAJ }
+		available = {
+			NOT = { has_country_flag = TAJ_pick_original }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TAJ_color_original
+			set_country_flag = TAJ_pick_original
+			clr_country_flag = TAJ_pick_soviet
+			clr_country_flag = TAJ_pick_deepred
+			clr_country_flag = TAJ_pick_maroon
+			clr_country_flag = TAJ_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TAJ_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TAJ }
+		available = {
+			NOT = { has_country_flag = TAJ_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TAJ_color_deepred
+			set_country_flag = TAJ_pick_deepred
+			clr_country_flag = TAJ_pick_soviet
+			clr_country_flag = TAJ_pick_original
+			clr_country_flag = TAJ_pick_maroon
+			clr_country_flag = TAJ_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TAJ_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TAJ }
+		available = {
+			NOT = { has_country_flag = TAJ_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TAJ_color_maroon
+			set_country_flag = TAJ_pick_maroon
+			clr_country_flag = TAJ_pick_soviet
+			clr_country_flag = TAJ_pick_original
+			clr_country_flag = TAJ_pick_deepred
+			clr_country_flag = TAJ_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	TAJ_pick_crimson = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = TAJ }
+		available = {
+			NOT = { has_country_flag = TAJ_pick_crimson }
+		}
+		complete_effect = {
+			set_cosmetic_tag = TAJ_color_crimson
+			set_country_flag = TAJ_pick_crimson
+			clr_country_flag = TAJ_pick_soviet
+			clr_country_flag = TAJ_pick_original
+			clr_country_flag = TAJ_pick_deepred
+			clr_country_flag = TAJ_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== KYR 吉尔吉斯 =====
+	KYR_pick_soviet = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KYR }
+		available = {
+			NOT = { has_country_flag = KYR_pick_soviet }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KYR_color_soviet
+			set_country_flag = KYR_pick_soviet
+			clr_country_flag = KYR_pick_original
+			clr_country_flag = KYR_pick_deepred
+			clr_country_flag = KYR_pick_maroon
+			clr_country_flag = KYR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	KYR_pick_original = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KYR }
+		available = {
+			NOT = { has_country_flag = KYR_pick_original }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KYR_color_original
+			set_country_flag = KYR_pick_original
+			clr_country_flag = KYR_pick_soviet
+			clr_country_flag = KYR_pick_deepred
+			clr_country_flag = KYR_pick_maroon
+			clr_country_flag = KYR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	KYR_pick_deepred = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KYR }
+		available = {
+			NOT = { has_country_flag = KYR_pick_deepred }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KYR_color_deepred
+			set_country_flag = KYR_pick_deepred
+			clr_country_flag = KYR_pick_soviet
+			clr_country_flag = KYR_pick_original
+			clr_country_flag = KYR_pick_maroon
+			clr_country_flag = KYR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	KYR_pick_maroon = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KYR }
+		available = {
+			NOT = { has_country_flag = KYR_pick_maroon }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KYR_color_maroon
+			set_country_flag = KYR_pick_maroon
+			clr_country_flag = KYR_pick_soviet
+			clr_country_flag = KYR_pick_original
+			clr_country_flag = KYR_pick_deepred
+			clr_country_flag = KYR_pick_crimson
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	KYR_pick_crimson = {
+		icon = GFX_decision_generic_political_address
+		cost = 0
+		fire_only_once = no
+		allowed = { original_tag = KYR }
+		available = {
+			NOT = { has_country_flag = KYR_pick_crimson }
+		}
+		complete_effect = {
+			set_cosmetic_tag = KYR_color_crimson
+			set_country_flag = KYR_pick_crimson
+			clr_country_flag = KYR_pick_soviet
+			clr_country_flag = KYR_pick_original
+			clr_country_flag = KYR_pick_deepred
+			clr_country_flag = KYR_pick_maroon
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+}

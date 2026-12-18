@@ -1,0 +1,10 @@
+ideas = {
+	country = {
+		SOV_central_planning_idea = {
+			allowed = { original_tag = SOV }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = { }
+		}
+	}
+}

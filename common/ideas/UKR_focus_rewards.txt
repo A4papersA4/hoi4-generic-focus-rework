@@ -695,7 +695,10 @@ ideas = {
 			removal_cost = -1
 			picture = generic_production_bonus
 			modifier = {
-				stability_factor = -0.05
+				stability_factor = -0.03
+				resistance_decay = 0.05
+				root_out_resistance_effectiveness_factor = 0.15
+				required_garrison_factor = 0.01
 			}
 		}
 

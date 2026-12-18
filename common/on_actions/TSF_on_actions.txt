@@ -14,6 +14,15 @@ on_actions = {
 				set_autonomy = { target = TAJ autonomous_state = autonomy_union_republic freedom_level = 0.35 }
 				set_autonomy = { target = KYR autonomous_state = autonomy_union_republic freedom_level = 0.35 }
 			}
+
+			UKR = { set_country_flag = UKR_pick_soviet }
+			BLR = { set_country_flag = BLR_pick_soviet }
+			TSF = { set_country_flag = TSF_pick_soviet }
+			KAZ = { set_country_flag = KAZ_pick_soviet }
+			UZB = { set_country_flag = UZB_pick_soviet }
+			TMS = { set_country_flag = TMS_pick_soviet }
+			TAJ = { set_country_flag = TAJ_pick_soviet }
+			KYR = { set_country_flag = KYR_pick_soviet }
 		}
 	}
 }

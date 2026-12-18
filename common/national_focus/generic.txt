@@ -52,7 +52,7 @@ focus_tree = {
 	focus = {
 		id = gft_emphasis_construction
 		icon = GFX_goal_generic_construction2
-		x = 4
+		x = 63
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -80,7 +80,7 @@ focus_tree = {
 		prerequisite = {
 			focus = gft_emphasis_construction
 		}
-		x = 0
+		x = 59
 		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -112,7 +112,7 @@ focus_tree = {
 		prerequisite = {
 			focus = gft_emphasis_construction
 		}
-		x = 9
+		x = 68
 		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -139,7 +139,7 @@ focus_tree = {
 		prerequisite = {
 			focus = gft_emphasis_construction
 		}
-		x = 4
+		x = 63
 		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -270,7 +270,7 @@ focus_tree = {
 		prerequisite = {
 			focus = gft_resource_extraction
 		}
-		x = 4
+		x = 63
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -290,7 +290,7 @@ focus_tree = {
 		prerequisite = {
 			focus = gft_light_industry
 		}
-		x = 8
+		x = 67
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -316,7 +316,7 @@ focus_tree = {
 		prerequisite = {
 			focus = gft_light_industry
 		}
-		x = 6
+		x = 65
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -341,7 +341,7 @@ focus_tree = {
 		id = gft_coal_steel_complex
 		icon = GFX_focus_generic_steel_mill
 		prerequisite = { focus = gft_heavy_industry }
-		x = 2
+		x = 61
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -375,7 +375,7 @@ focus_tree = {
 		id = gft_machinery_center
 		icon = GFX_focus_generic_industrial_experts
 		prerequisite = { focus = gft_heavy_industry }
-		x = 0
+		x = 59
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -404,7 +404,7 @@ focus_tree = {
 		id = gft_national_grid
 		icon = GFX_focus_generic_electrification
 		prerequisite = { focus = gft_heavy_industry }
-		x = -2
+		x = 57
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -426,7 +426,7 @@ focus_tree = {
 		id = gft_grid_expansion
 		icon = GFX_focus_generic_energy
 		prerequisite = { focus = gft_national_grid }
-		x = -2
+		x = 57
 		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -448,7 +448,7 @@ focus_tree = {
 		id = gft_rubber_industry
 		icon = GFX_focus_generic_rubber
 		prerequisite = { focus = gft_light_industry }
-		x = 10
+		x = 69
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -472,7 +472,7 @@ focus_tree = {
 		id = gft_machine_tools
 		icon = GFX_focus_generic_modernize_industry
 		prerequisite = { focus = gft_machinery_center }
-		x = 0
+		x = 59
 		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -496,7 +496,7 @@ focus_tree = {
 		id = gft_domestic_fertilizer
 		icon = GFX_focus_CHI_found_fertiliser_plant
 		prerequisite = { focus = gft_chemical_plant }
-		x = 6
+		x = 65
 		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -512,7 +512,7 @@ focus_tree = {
 		id = gft_handicraft_coop
 		icon = GFX_focus_generic_workers
 		prerequisite = { focus = gft_light_industry }
-		x = 12
+		x = 71
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -528,7 +528,7 @@ focus_tree = {
 		id = gft_light_industry_machinery
 		icon = GFX_focus_generic_mass_production
 		prerequisite = { focus = gft_handicraft_coop }
-		x = 12
+		x = 71
 		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -544,7 +544,7 @@ focus_tree = {
 		id = gft_heavy_machinery_plant
 		icon = GFX_focus_generic_industry_2
 		prerequisite = { focus = gft_machine_tools }
-		x = 0
+		x = 59
 		y = 5
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -557,29 +557,10 @@ focus_tree = {
 
 	}
 	focus = {
-		id = gft_five_year_plan
-		icon = GFX_focus_ROM_our_own_five_year_plans
-		prerequisite = { focus = gft_heavy_industry }
-		x = -4
-		y = 3
-		cost = 5
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-		available_if_capitulated = yes
-		completion_reward = {
-			add_timed_idea = {
-				idea = gft_idea_five_year_plan
-				days = 730
-			}
-		}
-		ai_will_do = { factor = 25 }
-
-
-	}
-	focus = {
 		id = gft_uniform_supply
 		icon = GFX_focus_generic_military_industry
 		prerequisite = { focus = gft_textile_machinery }
-		x = 8
+		x = 67
 		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -595,7 +576,7 @@ focus_tree = {
 		id = gft_resource_extraction_plan
 		icon = GFX_focus_generic_mining_industry
 		prerequisite = { focus = gft_national_resource_bureau }
-		x = 4
+		x = 63
 		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -611,7 +592,7 @@ focus_tree = {
 		id = gft_blast_furnaces
 		icon = GFX_focus_generic_steel
 		prerequisite = { focus = gft_coal_steel_complex }
-		x = 2
+		x = 61
 		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -639,7 +620,7 @@ focus_tree = {
 		id = gft_aircraft_manufacturing
 		icon = GFX_focus_generic_aircraft_production
 		prerequisite = { focus = gft_rubber_industry }
-		x = 10
+		x = 69
 		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -655,7 +636,7 @@ focus_tree = {
 		id = gft_synthetic_oil
 		icon = GFX_goal_generic_oil_refinery
 		prerequisite = { focus = gft_emphasis_construction }
-		x = -6
+		x = 55
 		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -677,7 +658,7 @@ focus_tree = {
 		id = gft_fuel_industry
 		icon = GFX_focus_generic_stockpile_fuel
 		prerequisite = { focus = gft_synthetic_oil }
-		x = -6
+		x = 55
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -693,7 +674,7 @@ focus_tree = {
 		id = gft_nonferrous_smelting
 		icon = GFX_focus_generic_aluminum
 		prerequisite = { focus = gft_blast_furnaces }
-		x = 2
+		x = 61
 		y = 5
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -722,8 +703,8 @@ focus_tree = {
 	focus = {
 		id = gft_army_effort
 		icon = GFX_focus_generic_army_attack
-		x = -12
-		y = 1
+		x = 37
+		y = 0
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -745,8 +726,8 @@ focus_tree = {
 		icon = GFX_focus_generic_self_management
 		prerequisite = { focus = gft_army_effort }
 		mutually_exclusive = { focus = gft_centralization }
-		x = -14
-		y = 2
+		x = 35
+		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -762,8 +743,8 @@ focus_tree = {
 		icon = GFX_focus_generic_improve_the_administration_2
 		prerequisite = { focus = gft_army_effort }
 		mutually_exclusive = { focus = gft_decentralization }
-		x = -10
-		y = 2
+		x = 39
+		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -779,8 +760,8 @@ focus_tree = {
 		icon = GFX_focus_generic_army_tanks2
 		prerequisite = { focus = gft_decentralization focus = gft_centralization }
 		mutually_exclusive = { focus = gft_grand_battle_plan focus = gft_militia_forces focus = gft_superior_firepower }
-		x = -15
-		y = 3
+		x = 34
+		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -797,8 +778,8 @@ focus_tree = {
 		icon = GFX_goal_generic_army_doctrines
 		prerequisite = { focus = gft_decentralization focus = gft_centralization }
 		mutually_exclusive = { focus = gft_armored_warfare focus = gft_superior_firepower focus = gft_militia_forces }
-		x = -13
-		y = 3
+		x = 36
+		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -815,8 +796,8 @@ focus_tree = {
 		icon = GFX_goal_generic_army_artillery
 		prerequisite = { focus = gft_centralization focus = gft_decentralization }
 		mutually_exclusive = { focus = gft_grand_battle_plan focus = gft_militia_forces focus = gft_armored_warfare }
-		x = -11
-		y = 3
+		x = 38
+		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -833,8 +814,8 @@ focus_tree = {
 		icon = GFX_focus_generic_limited_social_mobilization
 		prerequisite = { focus = gft_centralization focus = gft_decentralization }
 		mutually_exclusive = { focus = gft_superior_firepower focus = gft_grand_battle_plan focus = gft_armored_warfare }
-		x = -9
-		y = 3
+		x = 40
+		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		available_if_capitulated = yes
@@ -850,8 +831,8 @@ focus_tree = {
 		id = gft_mass_movement
 		icon = GFX_focus_generic_full_social_mobilization
 		prerequisite = { focus = gft_militia_forces }
-		x = -9
-		y = 4
+		x = 40
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		available_if_capitulated = yes
@@ -866,8 +847,8 @@ focus_tree = {
 		id = gft_armored_spearhead
 		icon = GFX_focus_generic_tank_assault
 		prerequisite = { focus = gft_armored_warfare }
-		x = -15
-		y = 4
+		x = 34
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -889,8 +870,8 @@ focus_tree = {
 		id = gft_mechanization
 		icon = GFX_focus_generic_mechanized
 		prerequisite = { focus = gft_armored_spearhead }
-		x = -15
-		y = 5
+		x = 34
+		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -912,8 +893,8 @@ focus_tree = {
 		id = gft_guerrilla_warfare
 		icon = GFX_focus_CHI_guerrilla_warfare
 		prerequisite = { focus = gft_mass_movement }
-		x = -9
-		y = 5
+		x = 40
+		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		available_if_capitulated = yes
@@ -928,8 +909,8 @@ focus_tree = {
 		id = gft_careful_planning
 		icon = GFX_focus_generic_combined_arms
 		prerequisite = { focus = gft_grand_battle_plan }
-		x = -13
-		y = 4
+		x = 36
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -944,8 +925,8 @@ focus_tree = {
 		id = gft_surprise_attack
 		icon = GFX_focus_generic_infiltration
 		prerequisite = { focus = gft_careful_planning }
-		x = -13
-		y = 5
+		x = 36
+		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -960,8 +941,8 @@ focus_tree = {
 		id = gft_artillery_barrage
 		icon = GFX_goal_generic_army_artillery2
 		prerequisite = { focus = gft_superior_firepower }
-		x = -11
-		y = 4
+		x = 38
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -976,8 +957,8 @@ focus_tree = {
 		id = gft_overwhelming_firepower
 		icon = GFX_focus_generic_railway_gun
 		prerequisite = { focus = gft_artillery_barrage }
-		x = -11
-		y = 5
+		x = 38
+		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -992,8 +973,8 @@ focus_tree = {
 		id = gft_army_modernization
 		icon = GFX_focus_chi_army_reform
 		prerequisite = { focus = gft_surprise_attack focus = gft_mechanization focus = gft_overwhelming_firepower focus = gft_guerrilla_warfare }
-		x = -12
-		y = 6
+		x = 37
+		y = 5
 		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
@@ -1007,8 +988,8 @@ focus_tree = {
 	focus = {
 		id = gft_air_force_reform
 		icon = GFX_focus_generic_air_research_boost
-		x = -25
-		y = 1
+		x = 26
+		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1030,8 +1011,8 @@ focus_tree = {
 		icon = GFX_goal_generic_air_fighter
 		prerequisite = { focus = gft_air_force_reform }
 		mutually_exclusive = { focus = gft_close_air_support focus = gft_bombers }
-		x = -22
-		y = 2
+		x = 19
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1054,8 +1035,8 @@ focus_tree = {
 		icon = GFX_goal_generic_air_bomber
 		prerequisite = { focus = gft_air_force_reform }
 		mutually_exclusive = { focus = gft_fighters focus = gft_close_air_support }
-		x = -18
-		y = 2
+		x = 23
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1078,8 +1059,8 @@ focus_tree = {
 		icon = GFX_focus_generic_cas_aircraft
 		prerequisite = { focus = gft_air_force_reform }
 		mutually_exclusive = { focus = gft_fighters focus = gft_bombers }
-		x = -20
-		y = 2
+		x = 21
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1101,8 +1082,8 @@ focus_tree = {
 		id = gft_aviation_club
 		icon = GFX_focus_generic_pilot_training
 		prerequisite = { focus = gft_air_force_reform }
-		x = -28
-		y = 2
+		x = 30
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1124,8 +1105,8 @@ focus_tree = {
 		id = gft_women_pilots
 		icon = GFX_focus_generic_women_in_military
 		prerequisite = { focus = gft_air_force_reform }
-		x = -31
-		y = 2
+		x = 16
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1144,8 +1125,8 @@ focus_tree = {
 		id = gft_paratroopers
 		icon = GFX_focus_generic_paratrooper
 		prerequisite = { focus = gft_air_force_reform }
-		x = -25
-		y = 2
+		x = 26
+		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1171,8 +1152,8 @@ focus_tree = {
 		id = gft_air_force_reorganization
 		icon = GFX_focus_JAP_unify_the_air_forces
 		prerequisite = { focus = gft_aviation_club }
-		x = -28
-		y = 3
+		x = 30
+		y = 4
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1188,8 +1169,8 @@ focus_tree = {
 		id = gft_air_logistics_reform
 		icon = GFX_focus_generic_supply_line
 		prerequisite = { focus = gft_air_force_reorganization }
-		x = -30
-		y = 4
+		x = 28
+		y = 5
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1209,8 +1190,8 @@ focus_tree = {
 		id = gft_rotor_wing_aircraft
 		icon = GFX_focus_generic_early_helicopter
 		prerequisite = { focus = gft_fighters focus = gft_close_air_support focus = gft_bombers }
-		x = -20
-		y = 4
+		x = 21
+		y = 5
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1234,8 +1215,8 @@ focus_tree = {
 		id = gft_rocket_research
 		icon = GFX_focus_rocketry
 		prerequisite = { focus = gft_rotor_wing_aircraft }
-		x = -20
-		y = 5
+		x = 21
+		y = 6
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		available_if_capitulated = yes
@@ -1256,8 +1237,8 @@ focus_tree = {
 		id = gft_radar_network
 		icon = GFX_goal_generic_radar
 		prerequisite = { focus = gft_air_force_reorganization }
-		x = -26
-		y = 4
+		x = 32
+		y = 5
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		available_if_capitulated = yes
@@ -1286,8 +1267,8 @@ focus_tree = {
 		id = gft_sky_warriors
 		icon = GFX_goal_generic_air_fighter2
 		prerequisite = { focus = gft_air_force_reorganization }
-		x = -28
-		y = 4
+		x = 30
+		y = 5
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1305,8 +1286,8 @@ focus_tree = {
 		prerequisite = { focus = gft_air_logistics_reform }
 		prerequisite = { focus = gft_sky_warriors }
 		prerequisite = { focus = gft_radar_network }
-		x = -28
-		y = 5
+		x = 30
+		y = 6
 		cost = 5
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		available_if_capitulated = yes
@@ -1325,7 +1306,7 @@ focus_tree = {
 		prerequisite = { focus = gft_uniform_supply }
 		prerequisite = { focus = gft_aircraft_manufacturing }
 		prerequisite = { focus = gft_light_industry_machinery }
-		x = 9
+		x = 68
 		y = 5
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1341,7 +1322,7 @@ focus_tree = {
 		id = gft_self_sufficiency
 		icon = GFX_focus_BRA_autarky
 		prerequisite = { focus = gft_production_from_life }
-		x = 9
+		x = 68
 		y = 6
 		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1355,7 +1336,7 @@ focus_tree = {
 	focus = {
 		id = gft_education_reform
 		icon = GFX_focus_generic_education
-		x = -5
+		x = 60
 		y = 7
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1376,7 +1357,7 @@ focus_tree = {
 		id = gft_edu_literacy_campaign
 		icon = GFX_focus_ROM_improve_rural_literacy
 		prerequisite = { focus = gft_education_reform }
-		x = -4
+		x = 61
 		y = 8
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1392,7 +1373,7 @@ focus_tree = {
 		id = gft_edu_talent_return
 		icon = GFX_focus_NOR_moscows_education_centers
 		prerequisite = { focus = gft_education_reform }
-		x = -10
+		x = 55
 		y = 8
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1407,7 +1388,7 @@ focus_tree = {
 		id = gft_edu_vocational_school
 		icon = GFX_focus_BEL_antwerp_maritime_academy
 		prerequisite = { focus = gft_education_reform }
-		x = -6
+		x = 59
 		y = 8
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1422,7 +1403,7 @@ focus_tree = {
 		id = gft_edu_national_university
 		icon = GFX_focus_generic_university_1
 		prerequisite = { focus = gft_education_reform }
-		x = -2
+		x = 63
 		y = 8
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1438,7 +1419,7 @@ focus_tree = {
 		id = gft_edu_night_school
 		icon = GFX_focus_generic_university_2
 		prerequisite = { focus = gft_edu_vocational_school focus = gft_edu_literacy_campaign }
-		x = -5
+		x = 60
 		y = 9
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1454,7 +1435,7 @@ focus_tree = {
 		icon = GFX_focus_SWE_education_reform
 		prerequisite = { focus = gft_edu_night_school }
 		prerequisite = { focus = gft_edu_literacy_campaign }
-		x = -4
+		x = 61
 		y = 10
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1470,7 +1451,7 @@ focus_tree = {
 		icon = GFX_focus_IRQ_baghdad_colleges_of_engineering_and_education
 		prerequisite = { focus = gft_edu_night_school }
 		prerequisite = { focus = gft_edu_vocational_school }
-		x = -6
+		x = 59
 		y = 10
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1485,7 +1466,7 @@ focus_tree = {
 		id = gft_edu_national_academy
 		icon = GFX_focus_research
 		prerequisite = { focus = gft_edu_national_university }
-		x = -2
+		x = 63
 		y = 9
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1501,7 +1482,7 @@ focus_tree = {
 		id = gft_edu_study_abroad
 		icon = GFX_focus_generic_university_3
 		prerequisite = { focus = gft_edu_national_academy }
-		x = -2
+		x = 63
 		y = 10
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1516,7 +1497,7 @@ focus_tree = {
 		id = gft_edu_compulsory_education
 		icon = GFX_focus_POL_nationalist_education
 		prerequisite = { focus = gft_education_reform }
-		x = -8
+		x = 57
 		y = 8
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1531,7 +1512,7 @@ focus_tree = {
 		id = gft_edu_teachers_college
 		icon = GFX_focus_AUS_womens_education_initiative
 		prerequisite = { focus = gft_edu_compulsory_education }
-		x = -8
+		x = 57
 		y = 10
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1546,7 +1527,7 @@ focus_tree = {
 		id = gft_edu_research_friendly
 		icon = GFX_focus_research2
 		prerequisite = { focus = gft_education_reform }
-		x = 0
+		x = 65
 		y = 8
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1561,7 +1542,7 @@ focus_tree = {
 		id = gft_edu_science_without_borders
 		icon = GFX_focus_generic_socialist_science
 		prerequisite = { focus = gft_edu_research_friendly }
-		x = 0
+		x = 65
 		y = 10
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1579,7 +1560,7 @@ focus_tree = {
 		prerequisite = { focus = gft_edu_teachers_college }
 		prerequisite = { focus = gft_edu_literacy_rate }
 		prerequisite = { focus = gft_edu_study_abroad }
-		x = -5
+		x = 60
 		y = 11
 		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1592,15 +1573,583 @@ focus_tree = {
 		ai_will_do = { factor = 6 }
 	}
 	focus = {
-		# 兼容节点：原版 political_decisions.txt 仍引用 has_completed_focus = liberty_ethos。
-		# 本树替换了原版通用树，因此保留一个隐藏节点让该 trigger 通过校验；不可见、不可点。
-		id = liberty_ethos
+		id = generic_focus_new
 		icon = GFX_goal_unknown
-		x = 23
-		y = 0
-		cost = 5
-		allow_branch = { always = no }
-		available = { always = no }
+		x = 77
+		y = 1
+		mutually_exclusive = { focus = generic_focus_new_2 }
+		cost = 10
+		available = { }
+		bypass = { }
 		completion_reward = { }
+		ai_will_do = { factor = 0 }
+	}
+	focus = {
+		id = generic_focus_new_2
+		icon = GFX_goal_unknown
+		x = 86
+		y = 1
+		mutually_exclusive = { focus = generic_focus_new }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { add_ideas = "generic_jihuajingji" }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_3
+		icon = GFX_goal_unknown
+		x = 86
+		y = 2
+		prerequisite = { focus = generic_focus_new_2 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { add_ideas = "" }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_4
+		icon = GFX_goal_unknown
+		x = 82
+		y = 2
+		prerequisite = { }
+		prerequisite = { focus = generic_focus_new_2 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_5
+		icon = GFX_goal_unknown
+		x = 84
+		y = 2
+		prerequisite = { focus = generic_focus_new_2 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_6
+		icon = GFX_goal_unknown
+		x = 90
+		y = 2
+		prerequisite = { focus = generic_focus_new_2 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_7
+		icon = GFX_goal_unknown
+		x = 85
+		y = 3
+		prerequisite = { focus = generic_focus_new_3 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_8
+		icon = GFX_goal_unknown
+		x = 87
+		y = 3
+		prerequisite = { focus = generic_focus_new_3 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_9
+		icon = GFX_goal_unknown
+		x = 89
+		y = 3
+		prerequisite = { focus = generic_focus_new_6 }
+		mutually_exclusive = { focus = generic_focus_new_10 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_10
+		icon = GFX_goal_unknown
+		x = 91
+		y = 3
+		prerequisite = { focus = generic_focus_new_6 }
+		mutually_exclusive = { focus = generic_focus_new_9 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_11
+		icon = GFX_goal_unknown
+		x = 83
+		y = 3
+		prerequisite = { focus = generic_focus_new_4 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_12
+		icon = GFX_goal_unknown
+		x = 81
+		y = 3
+		prerequisite = { focus = generic_focus_new_4 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_13
+		icon = GFX_goal_unknown
+		x = 77
+		y = 2
+		prerequisite = { focus = generic_focus_new }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_14
+		icon = GFX_goal_unknown
+		x = 88
+		y = 2
+		prerequisite = { focus = generic_focus_new_2 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_15
+		icon = GFX_goal_unknown
+		x = 36
+		y = 6
+		prerequisite = { focus = gft_army_modernization }
+		mutually_exclusive = { focus = generic_focus_new_16 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_16
+		icon = GFX_goal_unknown
+		x = 38
+		y = 6
+		prerequisite = { focus = gft_army_modernization }
+		mutually_exclusive = { focus = generic_focus_new_15 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_17
+		icon = GFX_goal_unknown
+		x = 37
+		y = 7
+		prerequisite = { focus = generic_focus_new_15 focus = generic_focus_new_16 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_18
+		icon = GFX_goal_unknown
+		x = 35
+		y = 7
+		prerequisite = { focus = generic_focus_new_15 focus = generic_focus_new_16 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_19
+		icon = GFX_goal_unknown
+		x = 39
+		y = 7
+		prerequisite = { focus = generic_focus_new_16 focus = generic_focus_new_15 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_20
+		icon = GFX_goal_unknown
+		x = 37
+		y = 8
+		prerequisite = { focus = generic_focus_new_18 }
+		prerequisite = { focus = generic_focus_new_17 }
+		prerequisite = { focus = generic_focus_new_19 }
+		prerequisite = { focus = generic_focus_new_21 }
+		prerequisite = { focus = generic_focus_new_22 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_21
+		icon = GFX_focus_generic_jet_planes
+		x = 30
+		y = 7
+		prerequisite = { }
+		prerequisite = { focus = gft_rulers_of_the_sky }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { add_ideas = "generic_Air_Force_Coordination" }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_22
+		icon = GFX_goal_unknown
+		x = 43
+		y = 7
+		prerequisite = { focus = generic_focus_new_36 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_23
+		icon = GFX_goal_unknown
+		x = 47
+		y = 3
+		prerequisite = { focus = generic_focus_new_27 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_24
+		icon = GFX_goal_unknown
+		x = 47
+		y = 0
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_25
+		icon = GFX_goal_unknown
+		x = 46
+		y = 1
+		prerequisite = { focus = generic_focus_new_24 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_26
+		icon = GFX_goal_unknown
+		x = 48
+		y = 1
+		prerequisite = { focus = generic_focus_new_24 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_27
+		icon = GFX_goal_unknown
+		x = 47
+		y = 2
+		prerequisite = { focus = generic_focus_new_25 }
+		prerequisite = { focus = generic_focus_new_26 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_28
+		icon = GFX_goal_unknown
+		x = 43
+		y = 3
+		prerequisite = { focus = generic_focus_new_27 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_29
+		icon = GFX_goal_unknown
+		x = 51
+		y = 3
+		prerequisite = { focus = generic_focus_new_27 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_30
+		icon = GFX_goal_unknown
+		x = 52
+		y = 4
+		prerequisite = { focus = generic_focus_new_29 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_31
+		icon = GFX_goal_unknown
+		x = 50
+		y = 4
+		prerequisite = { focus = generic_focus_new_29 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_32
+		icon = GFX_goal_unknown
+		x = 42
+		y = 4
+		prerequisite = { focus = generic_focus_new_28 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_33
+		icon = GFX_goal_unknown
+		x = 44
+		y = 4
+		prerequisite = { focus = generic_focus_new_28 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_34
+		icon = GFX_goal_unknown
+		x = 46
+		y = 4
+		prerequisite = { focus = generic_focus_new_23 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_35
+		icon = GFX_goal_unknown
+		x = 48
+		y = 4
+		prerequisite = { focus = generic_focus_new_23 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_36
+		icon = GFX_goal_unknown
+		x = 47
+		y = 5
+		prerequisite = { focus = generic_focus_new_32 }
+		prerequisite = { focus = generic_focus_new_33 }
+		prerequisite = { focus = generic_focus_new_34 }
+		prerequisite = { focus = generic_focus_new_35 }
+		prerequisite = { focus = generic_focus_new_31 }
+		prerequisite = { focus = generic_focus_new_30 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_37
+		icon = GFX_goal_unknown
+		x = 21
+		y = 7
+		prerequisite = { focus = gft_rocket_research }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_38
+		icon = GFX_goal_unknown
+		x = 37
+		y = 9
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_39
+		icon = GFX_goal_unknown
+		x = 37
+		y = 10
+		prerequisite = { focus = generic_focus_new_38 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_40
+		icon = GFX_goal_unknown
+		x = 36
+		y = 11
+		prerequisite = { focus = generic_focus_new_39 }
+		mutually_exclusive = { focus = generic_focus_new_41 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_41
+		icon = GFX_goal_unknown
+		x = 38
+		y = 11
+		prerequisite = { focus = generic_focus_new_39 }
+		mutually_exclusive = { focus = generic_focus_new_40 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_42
+		icon = GFX_goal_unknown
+		x = 37
+		y = 12
+		prerequisite = { focus = generic_focus_new_40 }
+		prerequisite = { focus = generic_focus_new_41 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_43
+		icon = GFX_goal_unknown
+		x = 37
+		y = 13
+		prerequisite = { focus = generic_focus_new_42 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_44
+		icon = GFX_goal_unknown
+		x = 40
+		y = 11
+		prerequisite = { focus = generic_focus_new_39 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_45
+		icon = GFX_goal_unknown
+		x = 40
+		y = 12
+		prerequisite = { focus = generic_focus_new_44 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_46
+		icon = GFX_goal_unknown
+		x = 77
+		y = 3
+		prerequisite = { focus = generic_focus_new_13 }
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 1 }
+	}
+	focus = {
+		id = generic_focus_new_47
+		icon = GFX_goal_unknown
+		x = 110
+		y = -6
+		cost = 10
+		available = { }
+		bypass = { }
+		completion_reward = { }
+		ai_will_do = { factor = 0 }
 	}
 }

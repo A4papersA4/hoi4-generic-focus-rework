@@ -1,0 +1,13 @@
+ideas = { country = { generic_jihuajingji = {
+	modifier = { industrial_capacity_factory = 0.1 consumer_goods_factor = 0.1 production_speed_buildings_factor = 0.1 production_factory_max_efficiency_factor = 0.1 line_change_production_efficiency_factor = 0.05 }
+	picture = "GFX_industry_texticon"
+}
+	UKR_jitihua_idea = {
+		modifier = { industrial_capacity_factory = 0.1 consumer_goods_factor = 0.05 line_change_production_efficiency_factor = 0.05 production_factory_efficiency_gain_factor = 0.05 }
+		picture = "GFX_industrial_capacity_icon"
+	}
+	generic_Air_Force_Coordination = {
+		modifier = { air_cas_efficiency = 0.05 air_home_defence_factor = 0.05 air_fuel_consumption_factor = 0.05 }
+		picture = "GFX_plane_niche_8"
+	}
+} }

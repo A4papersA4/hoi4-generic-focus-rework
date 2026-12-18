@@ -1,0 +1,42 @@
+SOV_status_give = {
+	SOV_status_give = {
+		icon = generic_political_reform
+        cost = 0
+        fire_only_once = no
+
+        allowed = {
+            tag = SOV
+        }
+
+        visible = {
+            any_subject_country = {
+                any_state = {
+                    is_owned_by = SOV
+                    OR = {
+                        is_core_of = PREV
+                        is_claimed_by = PREV
+                    }
+                }
+            }
+        }
+
+        complete_effect = {
+            every_subject_country = {
+                every_state = {
+                    limit = {
+                        is_owned_by = SOV
+                        OR = {
+                            is_core_of = PREV
+                            is_claimed_by = PREV
+                        }
+                    }
+                    transfer_state_to = PREV
+                }
+            }
+        }
+
+        ai_will_do = {
+            factor = 100
+        }
+    }
+}

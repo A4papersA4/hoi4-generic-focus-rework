@@ -2,8 +2,8 @@ capital = 202 #Kiev
 
 # 1936 开局战斗序列：history/units/UKR_1936.txt
 # （5 个步兵师 / 2 个骑兵师 / 1 个坦克旅，配 UKR_1936_names 名表）
-oob = "UKR_1936"
-
+# oob = "UKR_1936"  # TEST-OOB-01：隔离 UKR 初始师模板/部队/生产线，定位 AI 崩溃
+oob = UKR_1936
 set_research_slots = 3
 
 # ================= 开局科技（1936 年红军标准 + 本地工业基础）=================
@@ -27,73 +27,32 @@ set_technology = {
 # 陆军条令：1936 年红军条令为「大规模突击」
 set_grand_doctrine = mass_assault
 set_grand_doctrine = new_fleet_in_being
-# 空军（未装 By Blood Alone 时的旧科技树）
-if = {
-	limit = {
-		NOT = { has_dlc = "By Blood Alone" }
-	}
-	set_technology = {
-		early_fighter = 1
-		fighter1 = 1
-		early_bomber = 1
-	}
+# 空军（基础游戏科技，不再按 DLC 条件分支）
+set_technology = {
+	early_fighter = 1
+	fighter1 = 1
+	early_bomber = 1
 }
 
-# 坦克（No Step Back 分支）
-if = {
-	limit = {
-		NOT = { has_dlc = "No Step Back" }
-	}
-	set_technology = {
-		gwtank = 1
-		basic_light_tank = 1
-	}
+
+# 坦克（基础游戏科技，不再按 DLC 条件分支）
+set_technology = {
+	gwtank = 1
+	basic_light_tank = 1
 }
-if = {
-	limit = {
-		has_dlc = "No Step Back"
-	}
-	set_technology = {
-		gwtank_chassis = 1
-		basic_light_tank_chassis = 1
-	}
-}
+
+
 
 # ================= 空军 =================
 # 史实：1936 年乌克兰境内没有独立空军，航空兵属红军空军基辅军区。
 # 所以不给初始联队，只给基础机架科技，飞机由玩家自己造。
-if = {
-	limit = {
-		has_dlc = "By Blood Alone"
-	}
-	set_technology = {
-		iw_small_airframe = 1
-	}
-	else = {
-		set_technology = {
-			early_fighter = 1
-		}
-	}
-}
-
 # ================= 海运 =================
 # 史实：黑海舰队直属苏联，乌克兰没有军舰；但黑海航运公司存在，给运输船科技与少量船队。
-if = {
-	limit = {
-		NOT = { has_dlc = "Man the Guns" }
-	}
-	set_technology = {
-		transport = 1
-	}
+set_technology = {
+	transport = 1
 }
-if = {
-	limit = {
-		has_dlc = "Man the Guns"
-	}
-	set_technology = {
-		mtg_transport = 1
-	}
-}
+
+
 
 set_popularities = {
 	democratic = 20
@@ -111,7 +70,7 @@ set_politics = {
 	election_frequency = 48
 }
 
-# 政党显示名（UKR_Communist_Party 是自定义子意识形态，只能用于领袖，不能用于 ruling_party）
+# 政党显示名（子意识形态沿用原版 marxism，避免自定义子意识形态触发崩溃）
 set_party_name = {
 	ideology = communism
 	long_name = UKR_communism_party_long
@@ -158,20 +117,8 @@ add_equipment_to_stockpile = {
 	amount = 40
 }
 
-# 开局地位：苏联的「一体化傀儡」（对应史实上的加盟共和国，不是普通傀儡国）
-#   史实依据：1922 年苏联成立后，乌克兰苏维埃社会主义共和国是苏联的加盟共和国——
-#   有自己的宪法、政府和名义上的外交权，但没有独立军队、独立货币和独立外交决策，
-#   联共（布）基辅分局受莫斯科直接领导，1937 年宪法后名义主权进一步收紧。
-#   游戏里最接近的模型是 autonomy_integrated_puppet：
-#     最低自由度 0.2 / 人力全部上缴 / 25% 民用工厂、75% 军用工厂输送给宗主 /
-#     不能自主宣战 / 不能被拒绝参战 / 不能派间谍
-#   比原来的 autonomy_puppet（自由度 0.4、人力 90%）更贴近「加盟共和国」。
-SOV = {
-	set_autonomy = {
-		target = UKR
-		autonomous_state = autonomy_integrated_puppet
-	}
-}
+# 开局地位：由 common/on_actions/TSF_on_actions.txt 的 on_startup 统一设为
+# autonomy_union_republic，此处不再重复设置 autonomy_integrated_puppet。
 
 # ================= 角色 =================
 # 政治：三位领袖候选人（按意识形态切换）

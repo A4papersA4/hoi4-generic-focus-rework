@@ -8,6 +8,7 @@
 division_template = {
 	name = "Strilecka Dyviziia"
 	division_names_group = UKR_INF_01
+	role = infantry
 
 	regiments = {
 		infantry = { x = 0 y = 0 }
@@ -29,6 +30,8 @@ division_template = {
 division_template = {
 	name = "Kavaleriiska Dyviziia"
 	division_names_group = UKR_CAV_01
+	# 隔离验证：先不使用 mobile 角色，避免依赖自定义 AI 目标模板
+	role = infantry
 
 	regiments = {
 		cavalry = { x = 0 y = 0 }
@@ -47,6 +50,7 @@ division_template = {
 division_template = {
 	name = "Tankova Bryhada"
 	division_names_group = UKR_ARM_01
+	role = armor
 
 	regiments = {
 		light_armor = { x = 0 y = 0 }
@@ -64,6 +68,7 @@ division_template = {
 division_template = {
 	name = "Harnizonna Bryhada"
 	division_names_group = UKR_GAR_01
+	role = garrison
 
 	regiments = {
 		infantry = { x = 0 y = 0 }

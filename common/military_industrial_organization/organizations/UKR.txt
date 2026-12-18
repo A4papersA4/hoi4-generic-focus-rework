@@ -1,0 +1,11 @@
+UKR_infantry_tank_organization = {
+	include = generic_infantry_tank_organization
+	allowed = {	
+	}
+
+	visible = {
+	}
+	name = "UKR_infantry_tank_organization"
+	equipment_type = { }
+	research_categories = { }
+}

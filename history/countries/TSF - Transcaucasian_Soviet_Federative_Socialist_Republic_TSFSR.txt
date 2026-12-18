@@ -38,4 +38,5 @@ set_grand_doctrine = mass_assault
 set_grand_doctrine = new_fleet_in_being
 
 # 国家精神
-add_ideas = { TSF_baku_oil_idea }
+add_ideas = {
+	union_republic_status TSF_baku_oil_idea }

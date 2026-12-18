@@ -1951,20 +1951,18 @@ ROM_legionary_balkan_state = {
 
 # ===== 外高加索：可切换的国家代表色（决议用 set_cosmetic_tag 调用）=====
 # 名称本地化与国名一致，切换后只改地图颜色
-
 TSF_color_crimson = {
-	color = rgb { 140 22 32 }
-	color_ui = rgb { 170 28 40 }
+	color = rgb { 145 18 30 }
+	color_ui = rgb { 170 24 38 }
 }
 
 TSF_color_darkred = {
 	color = rgb { 90 14 22 }
 	color_ui = rgb { 115 18 28 }
 }
-
 TSF_color_maroon = {
-	color = rgb { 68 22 30 }
-	color_ui = rgb { 92 30 40 }
+	color = rgb { 80 20 30 }
+	color_ui = rgb { 105 25 38 }
 }
 
 TSF_color_blue = {
@@ -1973,21 +1971,198 @@ TSF_color_blue = {
 }
 # ===== 乌克兰：可切换的国家代表色 =====
 UKR_color_soviet = {
-	color = rgb { 158 26 36 }
-	color_ui = rgb { 178 32 44 }
-}
-
-UKR_color_deepred = {
 	color = rgb { 125 13 24 }
 	color_ui = rgb { 163 17 31 }
 }
-
+UKR_color_deepred = {
+	color = rgb { 100 10 20 }
+	color_ui = rgb { 125 13 24 }
+}
 UKR_color_maroon = {
-	color = rgb { 96 20 30 }
-	color_ui = rgb { 120 26 38 }
+	color = rgb { 80 20 30 }
+	color_ui = rgb { 105 25 38 }
 }
 
 UKR_color_blue = {
 	color = rgb { 0 80 230 }
 	color_ui = rgb { 0 80 230 }
+}
+
+# ===== 白俄罗斯：可切换的国家代表色 =====
+BLR_color_soviet = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+BLR_color_deepred = {
+	color = rgb { 100 10 20 }
+	color_ui = rgb { 125 13 24 }
+}
+BLR_color_maroon = {
+	color = rgb { 80 20 30 }
+	color_ui = rgb { 105 25 38 }
+}
+
+BLR_color_blue = {
+	color = rgb { 0 80 230 }
+	color_ui = rgb { 0 80 230 }
+}
+
+UKR_color_original = {
+	color = rgb { 158 26 36 }
+	color_ui = rgb { 178 32 44 }
+}
+
+UKR_color_crimson = {
+	color = rgb { 145 18 30 }
+	color_ui = rgb { 170 24 38 }
+}
+
+BLR_color_original = {
+	color = rgb { 180 220 190 }
+	color_ui = rgb { 180 220 190 }
+}
+
+BLR_color_crimson = {
+	color = rgb { 145 18 30 }
+	color_ui = rgb { 170 24 38 }
+}
+
+TSF_color_soviet = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+TSF_color_original = {
+	color = rgb { 100 18 30 }
+	color_ui = rgb { 130 24 38 }
+}
+
+TSF_color_deepred = {
+	color = rgb { 100 10 20 }
+	color_ui = rgb { 125 13 24 }
+}
+
+KAZ_color_soviet = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+KAZ_color_original = {
+	color = rgb { 158 26 36 }
+	color_ui = rgb { 158 26 36 }
+}
+
+KAZ_color_deepred = {
+	color = rgb { 100 10 20 }
+	color_ui = rgb { 125 13 24 }
+}
+
+KAZ_color_maroon = {
+	color = rgb { 80 20 30 }
+	color_ui = rgb { 105 25 38 }
+}
+
+KAZ_color_crimson = {
+	color = rgb { 145 18 30 }
+	color_ui = rgb { 170 24 38 }
+}
+
+UZB_color_soviet = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+UZB_color_original = {
+	color = rgb { 145 18 43 }
+	color_ui = rgb { 145 18 43 }
+}
+
+UZB_color_deepred = {
+	color = rgb { 100 10 20 }
+	color_ui = rgb { 125 13 24 }
+}
+
+UZB_color_maroon = {
+	color = rgb { 80 20 30 }
+	color_ui = rgb { 105 25 38 }
+}
+
+UZB_color_crimson = {
+	color = rgb { 145 18 30 }
+	color_ui = rgb { 170 24 38 }
+}
+
+TMS_color_soviet = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+TMS_color_original = {
+	color = rgb { 204 51 51 }
+	color_ui = rgb { 204 51 51 }
+}
+
+TMS_color_deepred = {
+	color = rgb { 100 10 20 }
+	color_ui = rgb { 125 13 24 }
+}
+
+TMS_color_maroon = {
+	color = rgb { 80 20 30 }
+	color_ui = rgb { 105 25 38 }
+}
+
+TMS_color_crimson = {
+	color = rgb { 145 18 30 }
+	color_ui = rgb { 170 24 38 }
+}
+
+TAJ_color_soviet = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+TAJ_color_original = {
+	color = rgb { 213 16 46 }
+	color_ui = rgb { 213 16 46 }
+}
+
+TAJ_color_deepred = {
+	color = rgb { 100 10 20 }
+	color_ui = rgb { 125 13 24 }
+}
+
+TAJ_color_maroon = {
+	color = rgb { 80 20 30 }
+	color_ui = rgb { 105 25 38 }
+}
+
+TAJ_color_crimson = {
+	color = rgb { 145 18 30 }
+	color_ui = rgb { 170 24 38 }
+}
+
+KYR_color_soviet = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+KYR_color_original = {
+	color = rgb { 153 76 0 }
+	color_ui = rgb { 153 76 0 }
+}
+
+KYR_color_deepred = {
+	color = rgb { 100 10 20 }
+	color_ui = rgb { 125 13 24 }
+}
+
+KYR_color_maroon = {
+	color = rgb { 80 20 30 }
+	color_ui = rgb { 105 25 38 }
+}
+
+KYR_color_crimson = {
+	color = rgb { 145 18 30 }
+	color_ui = rgb { 170 24 38 }
 }

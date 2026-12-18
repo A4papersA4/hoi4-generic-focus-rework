@@ -367,10 +367,9 @@ ICE = {
 	color = rgb { 100  125  175 }
 	color_ui = rgb { 100  125  175 }
 }
-
 UKR = {
-	color = rgb { 158 26 36 }
-	color_ui = rgb { 178 32 44 }
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
 }
 
 AZR = {
@@ -447,10 +446,9 @@ MNT = {
 	color = rgb { 77  90  105 }
 	color_ui = rgb { 77  90  105 }
 }
-
 BLR = {
-	color = rgb { 180 220 190 }
-	color_ui = rgb { 180 220 190 }
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
 }
 MAN = {
 	color = rgb { 255 120 71 }
@@ -1261,8 +1259,32 @@ GAL = {
 	color = rgb { 195 72 17 }
 	color_ui = rgb { 195 72 16 }	
 }
-
 TSF = {
-	color = rgb { 100 18 30 }
-	color_ui = rgb { 130 24 38 }
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+KAZ = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+UZB = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+TMS = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+TAJ = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
+}
+
+KYR = {
+	color = rgb { 125 13 24 }
+	color_ui = rgb { 163 17 31 }
 }

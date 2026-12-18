@@ -1,0 +1,6 @@
+SOV_status_give = {
+	icon = generic
+	priority = 10
+	allowed = { always = yes }
+	visible = { always = yes }
+}
