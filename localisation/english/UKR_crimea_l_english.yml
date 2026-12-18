@@ -5,3 +5,7 @@
  UKR_crimea_diplomacy:0 "Crimea Diplomacy"
  UKR_crimea_retry:0 "Request Crimea Again"
  UKR_crimea_retry_desc:0 "Spend 25 political power to renew the request."
+ UKR_crimea.2.union_response_desc:0 "The Soviet leadership has approved our proposal. In recognition of Crimean close economic and geographic ties to Ukraine, its administration has been transferred to our republic."
+ UKR_crimea.2.independent_response_desc:0 "Moscow has accepted our diplomatic proposal. Crimea has been transferred to Ukraine, marking a new chapter in relations between our countries."
+ UKR_crimea.3.union_response_desc:0 "Moscow has decided to retain Crimea under its present administration. Our republic will continue to pursue the matter through the institutions of the Union."
+ UKR_crimea.3.independent_response_desc:0 "The Soviet government has declined our proposal. Our territorial claim remains, and we may renew diplomatic negotiations when circumstances permit."

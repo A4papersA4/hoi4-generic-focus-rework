@@ -5,3 +5,7 @@
  UKR_crimea_diplomacy:0 "克里米亚事务"
  UKR_crimea_retry:0 "再次申请移交克里米亚"
  UKR_crimea_retry_desc:0 "消耗25政治点数，再次向苏联提出移交请求。"
+ UKR_crimea.2.union_response_desc:0 "苏联领导层已批准我国的提议。考虑到克里米亚与乌克兰在地理和经济上的密切联系，克里米亚现已划归我国管辖。"
+ UKR_crimea.2.independent_response_desc:0 "莫斯科已接受我国的外交提议。克里米亚现已移交乌克兰，两国关系由此翻开新的篇章。"
+ UKR_crimea.3.union_response_desc:0 "莫斯科决定维持克里米亚现有的行政归属。我国将继续通过联盟内部的协商机制争取领土移交。"
+ UKR_crimea.3.independent_response_desc:0 "苏联政府拒绝了我国的外交提议。我国仍将保留对克里米亚的宣称，并在适当时机重新展开交涉。"

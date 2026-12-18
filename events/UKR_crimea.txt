@@ -19,7 +19,7 @@ country_event = {
                 add_state_core = 137
                 clr_country_flag = UKR_crimea_retry_unlocked
                 clr_country_flag = UKR_crimea_request_pending
-                country_event = { id = UKR_crimea.2 }
+                country_event = { id = UKR_crimea.2 days = 1 }
             }
         }
         else = { UKR = { clr_country_flag = UKR_crimea_request_pending set_country_flag = UKR_crimea_retry_unlocked } }
@@ -35,14 +35,21 @@ country_event = {
             add_state_claim = 137
             set_country_flag = UKR_crimea_retry_unlocked
             clr_country_flag = UKR_crimea_request_pending
-            country_event = { id = UKR_crimea.3 }
+            country_event = { id = UKR_crimea.3 days = 1 }
         }
     }
 }
 country_event = {
     id = UKR_crimea.2
     title = UKR_crimea.2.t
-    desc = UKR_crimea.2.d
+    desc = {
+        trigger = { is_subject_of = SOV }
+        text = UKR_crimea.2.union_response_desc
+    }
+    desc = {
+        trigger = { NOT = { is_subject_of = SOV } }
+        text = UKR_crimea.2.independent_response_desc
+    }
     picture = GFX_news_event_generic_soviet_flag
     is_triggered_only = yes
     option = { name = UKR_crimea.2.a }
@@ -50,7 +57,14 @@ country_event = {
 country_event = {
     id = UKR_crimea.3
     title = UKR_crimea.3.t
-    desc = UKR_crimea.3.d
+    desc = {
+        trigger = { is_subject_of = SOV }
+        text = UKR_crimea.3.union_response_desc
+    }
+    desc = {
+        trigger = { NOT = { is_subject_of = SOV } }
+        text = UKR_crimea.3.independent_response_desc
+    }
     picture = GFX_news_event_generic_soviet_flag
     is_triggered_only = yes
     option = { name = UKR_crimea.3.a }
