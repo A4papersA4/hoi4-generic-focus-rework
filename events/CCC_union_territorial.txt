@@ -1,0 +1,9 @@
+add_namespace = CCC_union_territorial
+country_event = {
+ id = CCC_union_territorial.1
+ title = CCC_union_territorial.1.t
+ desc = CCC_union_territorial.1.d
+ is_triggered_only = yes
+ option = { name = CCC_union_territorial.1.a hidden_effect = { set_global_flag = CCC_ud_enabled clr_global_flag = CCC_ud_paused CCC_ud_refresh = yes } }
+ option = { name = CCC_union_territorial.1.b hidden_effect = { set_global_flag = CCC_ud_paused CCC_ud_clear_all = yes } }
+}

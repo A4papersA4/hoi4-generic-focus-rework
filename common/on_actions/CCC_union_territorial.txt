@@ -1,0 +1,16 @@
+on_actions = {
+ on_startup = {
+  effect = {
+   if = { limit = { NOT = { has_global_flag = CCC_ud_paused } } set_global_flag = CCC_ud_enabled }
+  }
+ }
+ on_monthly = {
+  effect = {
+   if = { limit = { NOT = { has_global_flag = CCC_ud_paused } NOT = { has_global_flag = CCC_ud_month_guard } }
+    set_global_flag = CCC_ud_enabled
+    set_global_flag = { flag = CCC_ud_month_guard days = 25 }
+    CCC_ud_refresh = yes
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+CCC_ud_member = {
+ OR = {
+  tag = SOV
+  AND = {
+   is_subject_of = SOV
+   OR = { has_autonomy_state = autonomy_union_direct has_autonomy_state = autonomy_union_republic has_autonomy_state = autonomy_union_league }
+  }
+ }
+}
