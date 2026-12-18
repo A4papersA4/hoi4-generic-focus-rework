@@ -1,42 +1,57 @@
 add_namespace = UKR_crimea
-
-# 乌克兰请求克里米亚（由国策 UKR_crimea 触发，发往苏联）
 country_event = {
-	id = UKR_crimea.1
-	title = UKR_crimea.1.t
-	desc = UKR_crimea.1.d
-	picture = GFX_news_event_generic_soviet_flag
-
-	is_triggered_only = yes
-
-	option = { # 同意移交
-		name = UKR_crimea.1.a
-		ai_chance = { factor = 60 }
-		FROM = { transfer_state = 137 }
-		FROM = { country_event = { id = UKR_crimea.2 days = 1 } }
-	}
-
-	option = { # 拒绝
-		name = UKR_crimea.1.b
-		ai_chance = { factor = 40 }
-		FROM = { country_event = { id = UKR_crimea.3 days = 1 } }
-	}
+    id = UKR_crimea.1
+    title = UKR_crimea.1.t
+    desc = UKR_crimea.1.d
+    picture = GFX_news_event_generic_soviet_flag
+    is_triggered_only = yes
+    option = {
+        name = UKR_crimea.1.a
+        ai_chance = {
+            base = 90
+            modifier = { add = 5 OR = { has_opinion = { target = UKR value > 24 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.05 } } } } NOT = { OR = { UKR = { is_subject_of = SOV OR = { has_autonomy_state = autonomy_union_direct has_autonomy_state = autonomy_union_republic has_autonomy_state = autonomy_union_league } } has_opinion = { target = UKR value > 49 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.10 } } } AND = { has_opinion = { target = UKR value > 24 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.05 } } } } } } }
+            modifier = { add = 10 OR = { UKR = { is_subject_of = SOV OR = { has_autonomy_state = autonomy_union_direct has_autonomy_state = autonomy_union_republic has_autonomy_state = autonomy_union_league } } has_opinion = { target = UKR value > 49 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.10 } } } AND = { has_opinion = { target = UKR value > 24 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.05 } } } } } }
+        }
+        if = {
+            limit = { owns_state = 137 controls_state = 137 country_exists = UKR }
+            UKR = {
+                transfer_state = 137
+                add_state_core = 137
+                clr_country_flag = UKR_crimea_retry_unlocked
+                clr_country_flag = UKR_crimea_request_pending
+                country_event = { id = UKR_crimea.2 }
+            }
+        }
+        else = { UKR = { clr_country_flag = UKR_crimea_request_pending set_country_flag = UKR_crimea_retry_unlocked } }
+    }
+    option = {
+        name = UKR_crimea.1.b
+        ai_chance = {
+            base = 10
+            modifier = { add = -5 OR = { has_opinion = { target = UKR value > 24 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.05 } } } } NOT = { OR = { UKR = { is_subject_of = SOV OR = { has_autonomy_state = autonomy_union_direct has_autonomy_state = autonomy_union_republic has_autonomy_state = autonomy_union_league } } has_opinion = { target = UKR value > 49 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.10 } } } AND = { has_opinion = { target = UKR value > 24 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.05 } } } } } } }
+            modifier = { factor = 0 OR = { UKR = { is_subject_of = SOV OR = { has_autonomy_state = autonomy_union_direct has_autonomy_state = autonomy_union_republic has_autonomy_state = autonomy_union_league } } has_opinion = { target = UKR value > 49 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.10 } } } AND = { has_opinion = { target = UKR value > 24 } UKR = { NOT = { ic_ratio = { tag = SOV ratio < 0.05 } } } } } }
+        }
+        UKR = {
+            add_state_claim = 137
+            set_country_flag = UKR_crimea_retry_unlocked
+            clr_country_flag = UKR_crimea_request_pending
+            country_event = { id = UKR_crimea.3 }
+        }
+    }
 }
-
 country_event = {
-	id = UKR_crimea.2
-	title = UKR_crimea.2.t
-	desc = UKR_crimea.2.d
-	picture = GFX_news_event_generic_soviet_flag
-	is_triggered_only = yes
-	option = { name = UKR_crimea.2.a  add_state_core = 137 }
+    id = UKR_crimea.2
+    title = UKR_crimea.2.t
+    desc = UKR_crimea.2.d
+    picture = GFX_news_event_generic_soviet_flag
+    is_triggered_only = yes
+    option = { name = UKR_crimea.2.a }
 }
-
 country_event = {
-	id = UKR_crimea.3
-	title = UKR_crimea.3.t
-	desc = UKR_crimea.3.d
-	picture = GFX_news_event_generic_soviet_flag
-	is_triggered_only = yes
-	option = { name = UKR_crimea.3.a  add_state_claim = 137  add_political_power = -25 }
+    id = UKR_crimea.3
+    title = UKR_crimea.3.t
+    desc = UKR_crimea.3.d
+    picture = GFX_news_event_generic_soviet_flag
+    is_triggered_only = yes
+    option = { name = UKR_crimea.3.a }
 }

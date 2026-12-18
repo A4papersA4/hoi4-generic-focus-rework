@@ -1,0 +1,5 @@
+UKR_crimea_diplomacy = {
+    icon = GFX_decision_category_generic_political_actions
+    allowed = { original_tag = UKR }
+    visible_when_empty = no
+}

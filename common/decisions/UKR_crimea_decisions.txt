@@ -1,0 +1,21 @@
+UKR_crimea_diplomacy = {
+    UKR_crimea_retry = {
+        cost = 25
+        days_re_enable = 90
+        fire_only_once = no
+        visible = {
+            has_country_flag = UKR_crimea_retry_unlocked
+            NOT = { owns_state = 137 }
+        }
+        available = {
+            SOV = { owns_state = 137 controls_state = 137 }
+            NOT = { has_war_with = SOV }
+            NOT = { has_country_flag = UKR_crimea_request_pending }
+        }
+        complete_effect = {
+            set_country_flag = UKR_crimea_request_pending
+            SOV = { country_event = { id = UKR_crimea.1 } }
+        }
+        ai_will_do = { factor = 1 }
+    }
+}

@@ -1948,10 +1948,19 @@ every_owned_state = { limit = { state = 766 } add_building_construction = { type
 		available = { }
 		bypass = { }
 		completion_reward = {
-		add_state_core = 137
-		add_state_claim = 137
-		hidden_effect = {
-			SOV = { country_event = { id = UKR_crimea.1 days = 3 } }
+		if = {
+		    limit = { owns_state = 137 }
+		    add_state_core = 137
+		}
+		else = {
+		    if = {
+		        limit = { SOV = { owns_state = 137 controls_state = 137 } }
+		        SOV = { country_event = { id = UKR_crimea.1 days = 3 } }
+		    }
+		    else = {
+		        add_state_claim = 137
+		        set_country_flag = UKR_crimea_retry_unlocked
+		    }
 		}
 		}
 		ai_will_do = {
