@@ -33,8 +33,6 @@
  gft_light_industry_machinery_desc:0 "给织布机和缝纫机装上马达，产量就能翻一番。"
  gft_heavy_machinery_plant:0 "重型机械厂"
  gft_heavy_machinery_plant_desc:0 "轧机、起重机、锻锤，一个都不能少。"
- gft_five_year_plan:0 "五年计划"
- gft_five_year_plan_desc:0 "把五年的野心压进几页表格，再逼着现实追上它。"
  gft_uniform_supply:0 "军服供给"
  gft_uniform_supply_desc:0 "士兵的第一件装备不是步枪，而是一双不磨脚的靴子。"
  gft_resource_extraction_plan:0 "全国资源挖掘计划"

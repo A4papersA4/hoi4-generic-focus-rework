@@ -1,0 +1,173 @@
+gft_econ_refresh_market = {
+ set_variable = { gft_ec_consumer_goods_factor = 0 }
+ set_variable = { gft_ec_industrial_capacity_factory = 0 }
+ set_variable = { gft_ec_line_change_production_efficiency_factor = 0 }
+ set_variable = { gft_ec_local_resources_factor = 0 }
+ set_variable = { gft_ec_production_factory_efficiency_gain_factor = 0 }
+ set_variable = { gft_ec_production_factory_max_efficiency_factor = 0 }
+ set_variable = { gft_ec_production_speed_arms_factory_factor = 0 }
+ set_variable = { gft_ec_production_speed_industrial_complex_factor = 0 }
+ set_variable = { gft_ec_production_speed_infrastructure_factor = 0 }
+ set_variable = { gft_ec_trade_opinion_factor = 0 }
+ if = { limit = { has_completed_focus = gft_free_market }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.05 }
+  add_to_variable = { gft_ec_production_factory_efficiency_gain_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = generic_focus_new_13 }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_financial_reform }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_foreign_trade }
+  add_to_variable = { gft_ec_trade_opinion_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = gft_small_business }
+  add_to_variable = { gft_ec_production_factory_efficiency_gain_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_large_enterprises }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_international_trade_network }
+  add_to_variable = { gft_ec_local_resources_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_financial_opening }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.10 }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_prudential_regulation }
+  add_to_variable = { gft_ec_line_change_production_efficiency_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = generic_focus_new_46 }
+  add_to_variable = { gft_ec_line_change_production_efficiency_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_credit_system }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_industrial_upgrading }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.10 }
+  add_to_variable = { gft_ec_production_factory_max_efficiency_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_prosperous_market }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.05 }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { NOT = { has_dynamic_modifier = { modifier = gft_econ_market } } } add_dynamic_modifier = { modifier = gft_econ_market } }
+ force_update_dynamic_modifier = yes
+}
+gft_econ_refresh_plan = {
+ set_variable = { gft_ec_consumer_goods_factor = 0 }
+ set_variable = { gft_ec_industrial_capacity_factory = 0 }
+ set_variable = { gft_ec_line_change_production_efficiency_factor = 0 }
+ set_variable = { gft_ec_local_resources_factor = 0 }
+ set_variable = { gft_ec_production_factory_efficiency_gain_factor = 0 }
+ set_variable = { gft_ec_production_factory_max_efficiency_factor = 0 }
+ set_variable = { gft_ec_production_speed_arms_factory_factor = 0 }
+ set_variable = { gft_ec_production_speed_industrial_complex_factor = 0 }
+ set_variable = { gft_ec_production_speed_infrastructure_factor = 0 }
+ set_variable = { gft_ec_trade_opinion_factor = 0 }
+ if = { limit = { has_completed_focus = gft_planned_economy }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.05 }
+  add_to_variable = { gft_ec_production_factory_max_efficiency_factor = 0.05 }
+  add_to_variable = { gft_ec_production_factory_efficiency_gain_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_five_year_plan }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.10 }
+  add_to_variable = { gft_ec_production_speed_arms_factory_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_low_interest_loans }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_central_regulation }
+  add_to_variable = { gft_ec_production_factory_max_efficiency_factor = 0.10 }
+  add_to_variable = { gft_ec_line_change_production_efficiency_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_industrialization }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.10 }
+  add_to_variable = { gft_ec_production_speed_arms_factory_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_agricultural_mechanization }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_expand_welfare }
+  add_to_variable = { gft_ec_consumer_goods_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_rationing }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.15 }
+ }
+ if = { limit = { has_completed_focus = gft_supply_on_demand }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_currency_reform }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_work_relief }
+  add_to_variable = { gft_ec_production_speed_infrastructure_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = gft_secure_food_supply }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_mature_planned_economy }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.05 }
+  add_to_variable = { gft_ec_production_factory_max_efficiency_factor = 0.05 }
+ }
+ if = { limit = { NOT = { has_dynamic_modifier = { modifier = gft_econ_plan } } } add_dynamic_modifier = { modifier = gft_econ_plan } }
+ force_update_dynamic_modifier = yes
+}
+gft_econ_refresh_mixed = {
+ set_variable = { gft_ec_consumer_goods_factor = 0 }
+ set_variable = { gft_ec_industrial_capacity_factory = 0 }
+ set_variable = { gft_ec_line_change_production_efficiency_factor = 0 }
+ set_variable = { gft_ec_local_resources_factor = 0 }
+ set_variable = { gft_ec_production_factory_efficiency_gain_factor = 0 }
+ set_variable = { gft_ec_production_factory_max_efficiency_factor = 0 }
+ set_variable = { gft_ec_production_speed_arms_factory_factor = 0 }
+ set_variable = { gft_ec_production_speed_industrial_complex_factor = 0 }
+ set_variable = { gft_ec_production_speed_infrastructure_factor = 0 }
+ set_variable = { gft_ec_trade_opinion_factor = 0 }
+ if = { limit = { has_completed_focus = gft_mixed_economy }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.05 }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.05 }
+  add_to_variable = { gft_ec_production_speed_arms_factory_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_state_enterprises }
+  add_to_variable = { gft_ec_production_speed_arms_factory_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_private_enterprises }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_public_private_partnership }
+  add_to_variable = { gft_ec_production_speed_infrastructure_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_mixed_credit_system }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_introduce_market_competition }
+  add_to_variable = { gft_ec_production_factory_efficiency_gain_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_strategic_industry_planning }
+  add_to_variable = { gft_ec_production_factory_max_efficiency_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_state_led_economy }
+  add_to_variable = { gft_ec_production_speed_arms_factory_factor = 0.10 }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_market_driven_economy }
+  add_to_variable = { gft_ec_production_speed_industrial_complex_factor = 0.10 }
+  add_to_variable = { gft_ec_production_factory_efficiency_gain_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_macroeconomic_regulation }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_market_regulation }
+ }
+ if = { limit = { has_completed_focus = gft_optimize_industrial_structure }
+  add_to_variable = { gft_ec_line_change_production_efficiency_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_mature_mixed_economy }
+  add_to_variable = { gft_ec_industrial_capacity_factory = 0.10 }
+  add_to_variable = { gft_ec_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { NOT = { has_dynamic_modifier = { modifier = gft_econ_mixed } } } add_dynamic_modifier = { modifier = gft_econ_mixed } }
+ force_update_dynamic_modifier = yes
+}

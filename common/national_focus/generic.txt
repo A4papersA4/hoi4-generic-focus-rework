@@ -1572,177 +1572,20 @@ focus_tree = {
 
 		ai_will_do = { factor = 6 }
 	}
-	focus = {
-		id = gft_free_market
-		icon = GFX_goal_generic_trade
-		x = 77
-		y = 1
-		mutually_exclusive = { focus = gft_planned_economy }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 0 }
-	}
-	focus = {
-		id = gft_planned_economy
-		icon = GFX_focus_generic_central_planning
-		x = 86
-		y = 1
-		mutually_exclusive = { focus = gft_free_market }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { add_ideas = "generic_jihuajingji" }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_five_year_plan
-		icon = GFX_focus_generic_industry_3
-		x = 86
-		y = 2
-		prerequisite = { focus = gft_planned_economy }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { add_ideas = "" }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_low_interest_loans
-		icon = GFX_focus_generic_industry_investment
-		x = 82
-		y = 2
-		prerequisite = { }
-		prerequisite = { focus = gft_planned_economy }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_expand_welfare
-		icon = GFX_focus_generic_welfare
-		x = 84
-		y = 2
-		prerequisite = { focus = gft_planned_economy }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_central_regulation
-		icon = GFX_focus_generic_price_controls
-		x = 90
-		y = 2
-		prerequisite = { focus = gft_planned_economy }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_industrialization
-		icon = GFX_focus_generic_modernize_industry
-		x = 85
-		y = 3
-		prerequisite = { focus = gft_five_year_plan }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_agricultural_mechanization
-		icon = GFX_focus_generic_modernizing_agriculture
-		x = 87
-		y = 3
-		prerequisite = { focus = gft_five_year_plan }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_rationing
-		icon = GFX_focus_SWE_rations
-		x = 89
-		y = 3
-		prerequisite = { focus = gft_central_regulation }
-		mutually_exclusive = { focus = gft_supply_on_demand }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_supply_on_demand
-		icon = GFX_goal_generic_consumer_goods
-		x = 91
-		y = 3
-		prerequisite = { focus = gft_central_regulation }
-		mutually_exclusive = { focus = gft_rationing }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_currency_reform
-		icon = GFX_focus_generic_currency_reforms
-		x = 83
-		y = 3
-		prerequisite = { focus = gft_low_interest_loans }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_work_relief
-		icon = GFX_focus_generic_public_works
-		x = 81
-		y = 3
-		prerequisite = { focus = gft_low_interest_loans }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = generic_focus_new_13
-		icon = GFX_goal_unknown
-		x = 77
-		y = 2
-		prerequisite = { focus = gft_free_market }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
-	focus = {
-		id = gft_secure_food_supply
-		icon = GFX_focus_generic_farmland
-		x = 88
-		y = 2
-		prerequisite = { focus = gft_planned_economy }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 	focus = {
 		id = gft_expand_special_forces
 		icon = GFX_goal_generic_special_forces
@@ -1753,7 +1596,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_15 } }
+ hidden_effect = { gft_mil_joint_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1766,7 +1612,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_16 } }
+ hidden_effect = { gft_mil_joint_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1778,7 +1627,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_17 } }
+ hidden_effect = { gft_mil_joint_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1790,7 +1642,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_18 } }
+ hidden_effect = { gft_mil_joint_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1802,7 +1657,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_19 } }
+ hidden_effect = { gft_mil_joint_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1818,7 +1676,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_20 } }
+ hidden_effect = { gft_mil_joint_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1831,7 +1692,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { add_ideas = "generic_Air_Force_Coordination" }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_21 } }
+ hidden_effect = { gft_mil_joint_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1843,7 +1707,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_22 } }
+ hidden_effect = { gft_mil_joint_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1855,7 +1722,9 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ add_tech_bonus = { name = gft_mil_research bonus = 1.0 uses = 1 category = cv_tech }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1866,7 +1735,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ navy_experience = 50
+add_doctrine_cost_reduction = { name = gft_mil_naval_doctrine cost_reduction = 0.5 uses = 1 category = naval_doctrine }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1878,7 +1750,9 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ random_owned_controlled_state = { limit = { is_core_of = ROOT is_coastal = yes } add_extra_state_shared_building_slots = 3 add_building_construction = { type = dockyard level = 3 instant_build = yes } }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1890,7 +1764,9 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ random_owned_controlled_state = { limit = { is_core_of = ROOT is_coastal = yes } add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1903,7 +1779,9 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ navy_experience = 25
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1915,7 +1793,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_28 } }
+ hidden_effect = { gft_mil_fleet_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1927,7 +1808,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_29 } }
+ hidden_effect = { gft_mil_fleet_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1939,7 +1823,9 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ navy_experience = 25
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1951,7 +1837,9 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ navy_experience = 25
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1963,7 +1851,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_32 } }
+ hidden_effect = { gft_mil_fleet_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1975,7 +1866,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_33 } }
+ hidden_effect = { gft_mil_fleet_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1987,7 +1881,9 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ navy_experience = 25
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -1999,7 +1895,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_35 } }
+ hidden_effect = { gft_mil_fleet_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2016,7 +1915,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_mil_preview_36 } }
+ hidden_effect = { gft_mil_fleet_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2028,7 +1930,11 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_37 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+ add_tech_bonus = { name = gft_advanced_research bonus = 1.0 uses = 1 category = rocketry }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2039,7 +1945,11 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_38 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+ add_tech_bonus = { name = gft_advanced_research bonus = 1.0 uses = 1 category = nuclear }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2051,7 +1961,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_39 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2064,7 +1977,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_40 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2077,7 +1993,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_41 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2085,12 +2004,15 @@ focus_tree = {
 		icon = GFX_focus_JAP_ni_go_nuclear_project
 		x = 37
 		y = 12
-		prerequisite = { focus = gft_unrestricted_nuclear_warfare }
-		prerequisite = { focus = gft_nuclear_deterrence }
+		prerequisite = { focus = gft_unrestricted_nuclear_warfare focus = gft_nuclear_deterrence }
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_42 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+ add_tech_bonus = { name = gft_advanced_research bonus = 1.0 uses = 1 category = nuclear }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2102,7 +2024,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_43 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2114,7 +2039,10 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_44 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
 	focus = {
@@ -2126,21 +2054,13 @@ focus_tree = {
 		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
+		completion_reward = {
+ effect_tooltip = { add_dynamic_modifier = { modifier = gft_advanced_preview_45 } }
+ hidden_effect = { gft_advanced_weapons_system_refresh = yes }
+}
 		ai_will_do = { factor = 1 }
 	}
-	focus = {
-		id = generic_focus_new_46
-		icon = GFX_goal_unknown
-		x = 77
-		y = 3
-		prerequisite = { focus = generic_focus_new_13 }
-		cost = 5
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-	}
+
 	focus = {
 		id = generic_focus_new_47
 		icon = GFX_goal_unknown
@@ -2152,4 +2072,631 @@ focus_tree = {
 		completion_reward = { }
 		ai_will_do = { factor = 0 }
 	}
+
+	 focus = {
+		 id = gft_free_market
+		 icon = GFX_goal_generic_trade
+		 x = 80
+		 y = 1
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 mutually_exclusive = { focus = gft_planned_economy focus = gft_mixed_economy }
+		 completion_reward = {
+			 effect_tooltip = { add_dynamic_modifier = { modifier = gft_econ_market_preview } }
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = generic_focus_new_13
+		 icon = GFX_focus_generic_industry_1
+		 x = 76
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_free_market }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_generic_focus_new_13
+			 random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_financial_reform
+		 icon = GFX_focus_generic_industry_1
+		 x = 80
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_free_market }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_financial_reform
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_foreign_trade
+		 icon = GFX_goal_generic_trade
+		 x = 84
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_free_market }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_foreign_trade
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_small_business
+		 icon = GFX_focus_generic_industry_1
+		 x = 76
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = generic_focus_new_13 }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_small_business
+			 random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_large_enterprises
+		 icon = GFX_focus_generic_industry_1
+		 x = 80
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_financial_reform }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_large_enterprises
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_international_trade_network
+		 icon = GFX_goal_generic_trade
+		 x = 84
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_foreign_trade }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_international_trade_network
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_financial_opening
+		 icon = GFX_focus_generic_industry_1
+		 x = 78
+		 y = 4
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_small_business }
+		 prerequisite = { focus = gft_large_enterprises }
+		 prerequisite = { focus = gft_international_trade_network }
+		 mutually_exclusive = { focus = gft_prudential_regulation }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_financial_opening
+			 add_stability = -0.05
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_prudential_regulation
+		 icon = GFX_focus_generic_industry_1
+		 x = 82
+		 y = 4
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_small_business }
+		 prerequisite = { focus = gft_large_enterprises }
+		 prerequisite = { focus = gft_international_trade_network }
+		 mutually_exclusive = { focus = gft_financial_opening }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_prudential_regulation
+			 add_stability = 0.05
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = generic_focus_new_46
+		 icon = GFX_focus_generic_industry_1
+		 x = 76
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_small_business }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_generic_focus_new_46
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_credit_system
+		 icon = GFX_focus_generic_industry_1
+		 x = 80
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_large_enterprises }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_credit_system
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_industrial_upgrading
+		 icon = GFX_focus_generic_industry_1
+		 x = 84
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_international_trade_network }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_industrial_upgrading
+			 random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_prosperous_market
+		 icon = GFX_focus_generic_industry_1
+		 x = 80
+		 y = 6
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = generic_focus_new_46 }
+		 prerequisite = { focus = gft_credit_system }
+		 prerequisite = { focus = gft_industrial_upgrading }
+		 prerequisite = { focus = gft_financial_opening focus = gft_prudential_regulation }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_prosperous_market
+			 hidden_effect = { gft_econ_refresh_market = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_planned_economy
+		 icon = GFX_focus_generic_central_planning
+		 x = 92
+		 y = 1
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 mutually_exclusive = { focus = gft_free_market focus = gft_mixed_economy }
+		 completion_reward = {
+			 effect_tooltip = { add_dynamic_modifier = { modifier = gft_econ_plan_preview } }
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_five_year_plan
+		 icon = GFX_focus_generic_industry_3
+		 x = 88
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_planned_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_five_year_plan
+			 random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_low_interest_loans
+		 icon = GFX_focus_generic_industry_investment
+		 x = 92
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_planned_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_low_interest_loans
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_central_regulation
+		 icon = GFX_focus_generic_price_controls
+		 x = 96
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_planned_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_central_regulation
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_industrialization
+		 icon = GFX_focus_generic_modernize_industry
+		 x = 88
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_five_year_plan }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_industrialization
+			 random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_agricultural_mechanization
+		 icon = GFX_focus_generic_modernizing_agriculture
+		 x = 92
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_low_interest_loans }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_agricultural_mechanization
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_expand_welfare
+		 icon = GFX_focus_generic_welfare
+		 x = 96
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_central_regulation }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_expand_welfare
+			 add_stability = 0.05
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_rationing
+		 icon = GFX_focus_SWE_rations
+		 x = 90
+		 y = 4
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_industrialization }
+		 prerequisite = { focus = gft_agricultural_mechanization }
+		 prerequisite = { focus = gft_expand_welfare }
+		 mutually_exclusive = { focus = gft_supply_on_demand }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_rationing
+			 add_stability = -0.05
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_supply_on_demand
+		 icon = GFX_goal_generic_consumer_goods
+		 x = 94
+		 y = 4
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_industrialization }
+		 prerequisite = { focus = gft_agricultural_mechanization }
+		 prerequisite = { focus = gft_expand_welfare }
+		 mutually_exclusive = { focus = gft_rationing }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_supply_on_demand
+			 add_stability = 0.05
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_currency_reform
+		 icon = GFX_focus_generic_currency_reforms
+		 x = 88
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_industrialization }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_currency_reform
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_work_relief
+		 icon = GFX_focus_generic_public_works
+		 x = 92
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_agricultural_mechanization }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_work_relief
+			 add_stability = 0.03
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_secure_food_supply
+		 icon = GFX_focus_generic_farmland
+		 x = 96
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_expand_welfare }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_secure_food_supply
+			 add_stability = 0.05
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_mature_planned_economy
+		 icon = GFX_focus_generic_industry_1
+		 x = 92
+		 y = 6
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_currency_reform }
+		 prerequisite = { focus = gft_work_relief }
+		 prerequisite = { focus = gft_secure_food_supply }
+		 prerequisite = { focus = gft_rationing focus = gft_supply_on_demand }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_mature_planned_economy
+			 hidden_effect = { gft_econ_refresh_plan = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_mixed_economy
+		 icon = GFX_focus_generic_industry_1
+		 x = 104
+		 y = 1
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 mutually_exclusive = { focus = gft_free_market focus = gft_planned_economy }
+		 completion_reward = {
+			 effect_tooltip = { add_dynamic_modifier = { modifier = gft_econ_mixed_preview } }
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_state_enterprises
+		 icon = GFX_focus_generic_industry_1
+		 x = 100
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_mixed_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_state_enterprises
+			 random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_private_enterprises
+		 icon = GFX_focus_generic_industry_1
+		 x = 104
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_mixed_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_private_enterprises
+			 random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_public_private_partnership
+		 icon = GFX_focus_generic_industry_1
+		 x = 108
+		 y = 2
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_mixed_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_public_private_partnership
+			 random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_mixed_credit_system
+		 icon = GFX_focus_generic_industry_1
+		 x = 100
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_state_enterprises }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_mixed_credit_system
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_introduce_market_competition
+		 icon = GFX_focus_generic_industry_1
+		 x = 104
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_private_enterprises }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_introduce_market_competition
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_strategic_industry_planning
+		 icon = GFX_focus_generic_industry_1
+		 x = 108
+		 y = 3
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_public_private_partnership }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_strategic_industry_planning
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_state_led_economy
+		 icon = GFX_focus_generic_industry_1
+		 x = 102
+		 y = 4
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_mixed_credit_system }
+		 prerequisite = { focus = gft_introduce_market_competition }
+		 prerequisite = { focus = gft_strategic_industry_planning }
+		 mutually_exclusive = { focus = gft_market_driven_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_state_led_economy
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_market_driven_economy
+		 icon = GFX_focus_generic_industry_1
+		 x = 106
+		 y = 4
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_mixed_credit_system }
+		 prerequisite = { focus = gft_introduce_market_competition }
+		 prerequisite = { focus = gft_strategic_industry_planning }
+		 mutually_exclusive = { focus = gft_state_led_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_market_driven_economy
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_macroeconomic_regulation
+		 icon = GFX_focus_generic_industry_1
+		 x = 100
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_mixed_credit_system }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_macroeconomic_regulation
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_market_regulation
+		 icon = GFX_focus_generic_industry_1
+		 x = 104
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_introduce_market_competition }
+		 completion_reward = {
+			 add_stability = 0.05
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_optimize_industrial_structure
+		 icon = GFX_focus_generic_industry_1
+		 x = 108
+		 y = 5
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_strategic_industry_planning }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_optimize_industrial_structure
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
+
+	 focus = {
+		 id = gft_mature_mixed_economy
+		 icon = GFX_focus_generic_industry_1
+		 x = 104
+		 y = 6
+		 cost = 5
+		 search_filters = { FOCUS_FILTER_INDUSTRY }
+		 prerequisite = { focus = gft_macroeconomic_regulation }
+		 prerequisite = { focus = gft_market_regulation }
+		 prerequisite = { focus = gft_optimize_industrial_structure }
+		 prerequisite = { focus = gft_state_led_economy focus = gft_market_driven_economy }
+		 completion_reward = {
+			 custom_effect_tooltip = gft_econ_tt_gft_mature_mixed_economy
+			 hidden_effect = { gft_econ_refresh_mixed = yes }
+		 }
+		 ai_will_do = { factor = 5 }
+	 }
 }

@@ -1,0 +1,82 @@
+gft_advanced_weapons_system = {
+ nuclear_production_factor = gft_advanced_weapons_system_nuclear_production_factor
+ production_speed_commercial_nuclear_reactor_factor = gft_advanced_weapons_system_production_speed_commercial_nuclear_reactor_factor
+ production_speed_nuclear_reactor_factor = gft_advanced_weapons_system_production_speed_nuclear_reactor_factor
+ production_speed_nuclear_reactor_heavy_water_factor = gft_advanced_weapons_system_production_speed_nuclear_reactor_heavy_water_factor
+ sp_tag_rocket_speed_factor = gft_advanced_weapons_system_sp_tag_rocket_speed_factor
+ specialization_nuclear_speed_factor = gft_advanced_weapons_system_specialization_nuclear_speed_factor
+ thermonuclear_production_factor = gft_advanced_weapons_system_thermonuclear_production_factor
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ army_defence_factor = gft_advanced_weapons_system_army_defence_factor
+ consumer_goods_factor = gft_advanced_weapons_system_consumer_goods_factor
+ industrial_capacity_factory = gft_advanced_weapons_system_industrial_capacity_factory
+ production_speed_buildings_factor = gft_advanced_weapons_system_production_speed_buildings_factor
+ research_speed_factor = gft_advanced_weapons_system_research_speed_factor
+ stability_factor = gft_advanced_weapons_system_stability_factor
+ war_support_factor = gft_advanced_weapons_system_war_support_factor
+}
+gft_advanced_preview_37 = {
+ sp_tag_rocket_speed_factor = 0.25
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ research_speed_factor = 0.05
+}
+gft_advanced_preview_38 = {
+ specialization_nuclear_speed_factor = 0.25
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ research_speed_factor = 0.05
+}
+gft_advanced_preview_39 = {
+ specialization_nuclear_speed_factor = 0.20
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ research_speed_factor = 0.05
+ production_speed_buildings_factor = 0.05
+}
+gft_advanced_preview_40 = {
+ nuclear_production_factor = 0.50
+ thermonuclear_production_factor = 0.50
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ industrial_capacity_factory = 0.10
+ war_support_factor = 0.10
+}
+gft_advanced_preview_41 = {
+ nuclear_production_factor = 0.25
+ thermonuclear_production_factor = 0.25
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ army_defence_factor = 0.10
+ stability_factor = 0.10
+}
+gft_advanced_preview_42 = {
+ specialization_nuclear_speed_factor = 0.25
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ research_speed_factor = 0.05
+}
+gft_advanced_preview_43 = {
+ nuclear_production_factor = 0.50
+ thermonuclear_production_factor = 0.50
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ industrial_capacity_factory = 0.10
+}
+gft_advanced_preview_44 = {
+ production_speed_nuclear_reactor_factor = 0.50
+ production_speed_nuclear_reactor_heavy_water_factor = 0.50
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ production_speed_buildings_factor = 0.10
+}
+gft_advanced_preview_45 = {
+ production_speed_commercial_nuclear_reactor_factor = 0.75
+ production_speed_nuclear_reactor_factor = 0.25
+ production_speed_nuclear_reactor_heavy_water_factor = 0.25
+ icon = GFX_idea_generic_research_bonus
+ enable = { always = yes }
+ industrial_capacity_factory = 0.05
+ consumer_goods_factor = -0.05
+}

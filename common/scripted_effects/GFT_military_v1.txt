@@ -1,0 +1,71 @@
+gft_mil_joint_refresh = {
+ set_variable = { gft_mil_joint_air_cas_efficiency = 0 }
+ set_variable = { gft_mil_joint_air_mission_efficiency = 0 }
+ set_variable = { gft_mil_joint_army_org_factor = 0 }
+ set_variable = { gft_mil_joint_coordination_bonus = 0 }
+ set_variable = { gft_mil_joint_land_reinforce_rate = 0 }
+ set_variable = { gft_mil_joint_navy_org_factor = 0 }
+ set_variable = { gft_mil_joint_planning_speed = 0 }
+ set_variable = { gft_mil_joint_special_forces_attack_factor = 0 }
+ set_variable = { gft_mil_joint_special_forces_cap = 0 }
+ set_variable = { gft_mil_joint_special_forces_defence_factor = 0 }
+ set_variable = { gft_mil_joint_supply_consumption_factor = 0 }
+ if = { limit = { has_completed_focus = gft_expand_special_forces }
+ add_to_variable = { gft_mil_joint_special_forces_attack_factor = 0.10 }
+ add_to_variable = { gft_mil_joint_special_forces_cap = 0.35 }
+ }
+ if = { limit = { has_completed_focus = gft_elite_forces }
+ add_to_variable = { gft_mil_joint_special_forces_defence_factor = 0.15 }
+ add_to_variable = { gft_mil_joint_special_forces_attack_factor = 0.20 }
+ }
+ if = { limit = { has_completed_focus = gft_complex_terrain_training }
+ add_to_variable = { gft_mil_joint_special_forces_defence_factor = 0.10 }
+ add_to_variable = { gft_mil_joint_special_forces_attack_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_modern_supply_system }
+ add_to_variable = { gft_mil_joint_supply_consumption_factor = -0.15 }
+ }
+ if = { limit = { has_completed_focus = gft_modern_communications }
+ add_to_variable = { gft_mil_joint_land_reinforce_rate = 0.05 }
+ add_to_variable = { gft_mil_joint_planning_speed = 0.20 }
+ }
+ if = { limit = { has_completed_focus = gft_joint_operations }
+ add_to_variable = { gft_mil_joint_coordination_bonus = 0.10 }
+ add_to_variable = { gft_mil_joint_army_org_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_air_force_coordination }
+ add_to_variable = { gft_mil_joint_air_mission_efficiency = 0.10 }
+ add_to_variable = { gft_mil_joint_air_cas_efficiency = 0.20 }
+ }
+ if = { limit = { has_completed_focus = gft_naval_coordination }
+ add_to_variable = { gft_mil_joint_navy_org_factor = 0.10 }
+ }
+ if = { limit = { NOT = { has_dynamic_modifier = { modifier = gft_mil_joint } } } add_dynamic_modifier = { modifier = gft_mil_joint } }
+ force_update_dynamic_modifier = yes
+}
+gft_mil_fleet_refresh = {
+ set_variable = { gft_mil_fleet_navy_capital_ship_attack_factor = 0 }
+ set_variable = { gft_mil_fleet_navy_capital_ship_defence_factor = 0 }
+ set_variable = { gft_mil_fleet_navy_org_factor = 0 }
+ set_variable = { gft_mil_fleet_navy_submarine_attack_factor = 0 }
+ if = { limit = { has_completed_focus = gft_grand_fleet_strategy }
+ add_to_variable = { gft_mil_fleet_navy_capital_ship_attack_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_wolfpacks }
+ add_to_variable = { gft_mil_fleet_navy_submarine_attack_factor = 0.25 }
+ }
+ if = { limit = { has_completed_focus = gft_improved_naval_armor }
+ add_to_variable = { gft_mil_fleet_navy_capital_ship_defence_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_high_explosives }
+ add_to_variable = { gft_mil_fleet_navy_capital_ship_attack_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_floating_fortress }
+ add_to_variable = { gft_mil_fleet_navy_capital_ship_defence_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_combined_fleet }
+ add_to_variable = { gft_mil_fleet_navy_org_factor = 0.10 }
+ }
+ if = { limit = { NOT = { has_dynamic_modifier = { modifier = gft_mil_fleet } } } add_dynamic_modifier = { modifier = gft_mil_fleet } }
+ force_update_dynamic_modifier = yes
+}

@@ -1,0 +1,5 @@
+on_actions = { on_monthly = { effect = {
+ if = { limit = { has_completed_focus = gft_free_market } gft_econ_refresh_market = yes }
+ if = { limit = { has_completed_focus = gft_planned_economy } gft_econ_refresh_plan = yes }
+ if = { limit = { has_completed_focus = gft_mixed_economy } gft_econ_refresh_mixed = yes }
+ } } }

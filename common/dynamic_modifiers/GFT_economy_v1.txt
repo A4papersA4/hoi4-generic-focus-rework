@@ -1,0 +1,62 @@
+gft_econ_market = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ consumer_goods_factor = gft_ec_consumer_goods_factor
+ industrial_capacity_factory = gft_ec_industrial_capacity_factory
+ line_change_production_efficiency_factor = gft_ec_line_change_production_efficiency_factor
+ local_resources_factor = gft_ec_local_resources_factor
+ production_factory_efficiency_gain_factor = gft_ec_production_factory_efficiency_gain_factor
+ production_factory_max_efficiency_factor = gft_ec_production_factory_max_efficiency_factor
+ production_speed_arms_factory_factor = gft_ec_production_speed_arms_factory_factor
+ production_speed_industrial_complex_factor = gft_ec_production_speed_industrial_complex_factor
+ production_speed_infrastructure_factor = gft_ec_production_speed_infrastructure_factor
+ trade_opinion_factor = gft_ec_trade_opinion_factor
+}
+gft_econ_market_preview = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ production_speed_industrial_complex_factor = 0.05
+ production_factory_efficiency_gain_factor = 0.05
+}
+gft_econ_plan = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ consumer_goods_factor = gft_ec_consumer_goods_factor
+ industrial_capacity_factory = gft_ec_industrial_capacity_factory
+ line_change_production_efficiency_factor = gft_ec_line_change_production_efficiency_factor
+ local_resources_factor = gft_ec_local_resources_factor
+ production_factory_efficiency_gain_factor = gft_ec_production_factory_efficiency_gain_factor
+ production_factory_max_efficiency_factor = gft_ec_production_factory_max_efficiency_factor
+ production_speed_arms_factory_factor = gft_ec_production_speed_arms_factory_factor
+ production_speed_industrial_complex_factor = gft_ec_production_speed_industrial_complex_factor
+ production_speed_infrastructure_factor = gft_ec_production_speed_infrastructure_factor
+ trade_opinion_factor = gft_ec_trade_opinion_factor
+}
+gft_econ_plan_preview = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ industrial_capacity_factory = 0.05
+ production_factory_max_efficiency_factor = 0.05
+ production_factory_efficiency_gain_factor = -0.05
+}
+gft_econ_mixed = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ consumer_goods_factor = gft_ec_consumer_goods_factor
+ industrial_capacity_factory = gft_ec_industrial_capacity_factory
+ line_change_production_efficiency_factor = gft_ec_line_change_production_efficiency_factor
+ local_resources_factor = gft_ec_local_resources_factor
+ production_factory_efficiency_gain_factor = gft_ec_production_factory_efficiency_gain_factor
+ production_factory_max_efficiency_factor = gft_ec_production_factory_max_efficiency_factor
+ production_speed_arms_factory_factor = gft_ec_production_speed_arms_factory_factor
+ production_speed_industrial_complex_factor = gft_ec_production_speed_industrial_complex_factor
+ production_speed_infrastructure_factor = gft_ec_production_speed_infrastructure_factor
+ trade_opinion_factor = gft_ec_trade_opinion_factor
+}
+gft_econ_mixed_preview = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ industrial_capacity_factory = 0.05
+ production_speed_industrial_complex_factor = 0.05
+ production_speed_arms_factory_factor = 0.05
+}

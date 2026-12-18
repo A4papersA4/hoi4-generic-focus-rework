@@ -1,0 +1,99 @@
+gft_mil_joint = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ air_cas_efficiency = gft_mil_joint_air_cas_efficiency
+ air_mission_efficiency = gft_mil_joint_air_mission_efficiency
+ army_org_factor = gft_mil_joint_army_org_factor
+ coordination_bonus = gft_mil_joint_coordination_bonus
+ land_reinforce_rate = gft_mil_joint_land_reinforce_rate
+ navy_org_factor = gft_mil_joint_navy_org_factor
+ planning_speed = gft_mil_joint_planning_speed
+ special_forces_attack_factor = gft_mil_joint_special_forces_attack_factor
+ special_forces_cap = gft_mil_joint_special_forces_cap
+ special_forces_defence_factor = gft_mil_joint_special_forces_defence_factor
+ supply_consumption_factor = gft_mil_joint_supply_consumption_factor
+}
+gft_mil_preview_15 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ special_forces_attack_factor = 0.10
+ special_forces_cap = 0.35
+}
+gft_mil_preview_16 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ special_forces_defence_factor = 0.15
+ special_forces_attack_factor = 0.20
+}
+gft_mil_preview_17 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ special_forces_defence_factor = 0.10
+ special_forces_attack_factor = 0.10
+}
+gft_mil_preview_18 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ supply_consumption_factor = -0.15
+}
+gft_mil_preview_19 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ land_reinforce_rate = 0.05
+ planning_speed = 0.20
+}
+gft_mil_preview_20 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ coordination_bonus = 0.10
+ army_org_factor = 0.10
+}
+gft_mil_preview_21 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ air_mission_efficiency = 0.10
+ air_cas_efficiency = 0.20
+}
+gft_mil_preview_22 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ navy_org_factor = 0.10
+}
+gft_mil_fleet = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ navy_capital_ship_attack_factor = gft_mil_fleet_navy_capital_ship_attack_factor
+ navy_capital_ship_defence_factor = gft_mil_fleet_navy_capital_ship_defence_factor
+ navy_org_factor = gft_mil_fleet_navy_org_factor
+ navy_submarine_attack_factor = gft_mil_fleet_navy_submarine_attack_factor
+}
+gft_mil_preview_28 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ navy_capital_ship_attack_factor = 0.10
+}
+gft_mil_preview_29 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ navy_submarine_attack_factor = 0.25
+}
+gft_mil_preview_32 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ navy_capital_ship_defence_factor = 0.10
+}
+gft_mil_preview_33 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ navy_capital_ship_attack_factor = 0.10
+}
+gft_mil_preview_35 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ navy_capital_ship_defence_factor = 0.10
+}
+gft_mil_preview_36 = {
+ icon = GFX_idea_generic_economic_crisis
+ enable = { always = yes }
+ navy_org_factor = 0.10
+}

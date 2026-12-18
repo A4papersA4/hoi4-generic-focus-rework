@@ -1,0 +1,64 @@
+gft_advanced_weapons_system_refresh = {
+ set_variable = { gft_advanced_weapons_system_nuclear_production_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_production_speed_commercial_nuclear_reactor_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_production_speed_nuclear_reactor_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_production_speed_nuclear_reactor_heavy_water_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_sp_tag_rocket_speed_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_specialization_nuclear_speed_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_thermonuclear_production_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_army_defence_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_consumer_goods_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_industrial_capacity_factory = 0 }
+ set_variable = { gft_advanced_weapons_system_production_speed_buildings_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_research_speed_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_stability_factor = 0 }
+ set_variable = { gft_advanced_weapons_system_war_support_factor = 0 }
+ if = { limit = { has_completed_focus = gft_missile_warfare }
+  add_to_variable = { gft_advanced_weapons_system_sp_tag_rocket_speed_factor = 0.25 }
+ add_to_variable = { gft_advanced_weapons_system_research_speed_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_nuclear_weapons_research }
+  add_to_variable = { gft_advanced_weapons_system_specialization_nuclear_speed_factor = 0.25 }
+ add_to_variable = { gft_advanced_weapons_system_research_speed_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_miracle_project }
+  add_to_variable = { gft_advanced_weapons_system_specialization_nuclear_speed_factor = 0.20 }
+ add_to_variable = { gft_advanced_weapons_system_research_speed_factor = 0.05 }
+ add_to_variable = { gft_advanced_weapons_system_production_speed_buildings_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_unrestricted_nuclear_warfare }
+  add_to_variable = { gft_advanced_weapons_system_nuclear_production_factor = 0.50 }
+  add_to_variable = { gft_advanced_weapons_system_thermonuclear_production_factor = 0.50 }
+ add_to_variable = { gft_advanced_weapons_system_industrial_capacity_factory = 0.10 }
+ add_to_variable = { gft_advanced_weapons_system_war_support_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_nuclear_deterrence }
+  add_to_variable = { gft_advanced_weapons_system_nuclear_production_factor = 0.25 }
+  add_to_variable = { gft_advanced_weapons_system_thermonuclear_production_factor = 0.25 }
+ add_to_variable = { gft_advanced_weapons_system_army_defence_factor = 0.10 }
+ add_to_variable = { gft_advanced_weapons_system_stability_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_hydrogen_bomb }
+  add_to_variable = { gft_advanced_weapons_system_specialization_nuclear_speed_factor = 0.25 }
+ add_to_variable = { gft_advanced_weapons_system_research_speed_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = gft_expand_nuclear_arsenal }
+  add_to_variable = { gft_advanced_weapons_system_nuclear_production_factor = 0.50 }
+  add_to_variable = { gft_advanced_weapons_system_thermonuclear_production_factor = 0.50 }
+ add_to_variable = { gft_advanced_weapons_system_industrial_capacity_factory = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_expand_uranium_enrichment }
+  add_to_variable = { gft_advanced_weapons_system_production_speed_nuclear_reactor_factor = 0.50 }
+  add_to_variable = { gft_advanced_weapons_system_production_speed_nuclear_reactor_heavy_water_factor = 0.50 }
+ add_to_variable = { gft_advanced_weapons_system_production_speed_buildings_factor = 0.10 }
+ }
+ if = { limit = { has_completed_focus = gft_civilian_nuclear_power }
+  add_to_variable = { gft_advanced_weapons_system_production_speed_commercial_nuclear_reactor_factor = 0.75 }
+  add_to_variable = { gft_advanced_weapons_system_production_speed_nuclear_reactor_factor = 0.25 }
+  add_to_variable = { gft_advanced_weapons_system_production_speed_nuclear_reactor_heavy_water_factor = 0.25 }
+ add_to_variable = { gft_advanced_weapons_system_industrial_capacity_factory = 0.05 }
+ add_to_variable = { gft_advanced_weapons_system_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { NOT = { has_dynamic_modifier = { modifier = gft_advanced_weapons_system } } } add_dynamic_modifier = { modifier = gft_advanced_weapons_system } }
+ force_update_dynamic_modifier = yes
+}
