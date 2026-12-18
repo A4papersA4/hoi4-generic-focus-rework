@@ -20,3 +20,7 @@ desktop.ini
 # ── Python
 __pycache__/
 *.pyc
+
+# Local temporary scripts and new tool backups
+/_tmp_*.js
+/__logs/
