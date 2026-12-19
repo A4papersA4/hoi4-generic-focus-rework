@@ -4,7 +4,7 @@ KAZ_acc_industry = { icon = GFX_idea_generic_political_support enable = { always
  local_resources_factor = kaz_industry_local_resources_factor
  max_fuel_factor = kaz_industry_max_fuel_factor
  production_factory_efficiency_gain_factor = kaz_industry_production_factory_efficiency_gain_factor
- production_factory_efficiency_retention_factor = kaz_industry_production_factory_efficiency_retention_factor
+ line_change_production_efficiency_factor = kaz_industry_production_factory_efficiency_retention_factor
  production_factory_max_efficiency_factor = kaz_industry_production_factory_max_efficiency_factor
  production_speed_buildings_factor = kaz_industry_production_speed_buildings_factor
  production_speed_synthetic_refinery_factor = kaz_industry_production_speed_synthetic_refinery_factor
@@ -407,7 +407,7 @@ KAZ_ext_industry_08_delta = { icon = GFX_idea_generic_political_support enable =
  production_speed_synthetic_refinery_factor = 0.2
 }
 KAZ_ext_industry_09_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
- production_factory_efficiency_retention_factor = 0.05
+ line_change_production_efficiency_factor = 0.05
 }
 KAZ_ext_industry_10_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
  production_factory_efficiency_gain_factor = 0.05

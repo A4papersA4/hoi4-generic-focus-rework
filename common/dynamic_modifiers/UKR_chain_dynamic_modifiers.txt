@@ -41,5 +41,5 @@ UKR_dm_black_sea_fishing = { # 黑海渔业（设计表第 31 / 42 / 50 行）
 	consumer_goods_factor                      = UKR_fish_consumer_goods
 	production_speed_naval_base_factor         = UKR_fish_naval_base
 	production_speed_industrial_complex_factor = UKR_fish_civ_build
-	convoy_design_cost_factor                  = UKR_fish_convoy_cost
+	custom_modifier_tooltip = UKR_fishing_convoy_bonus_tt
 }

@@ -1,0 +1,22 @@
+UKR_refresh_fishing_convoy_bonus = {
+ if = {
+  limit = {
+   original_tag = UKR
+   has_completed_focus = UKR_fishing_grounds
+   any_controlled_state = {
+    is_coastal = yes
+    OR = { state = 192 state = 196 state = 197 state = 766 state = 137 }
+   }
+  }
+  if = {
+   limit = { NOT = { has_idea = UKR_fishing_convoy_bonus } }
+   add_ideas = UKR_fishing_convoy_bonus
+  }
+ }
+ else = {
+  if = {
+   limit = { has_idea = UKR_fishing_convoy_bonus }
+   remove_ideas = UKR_fishing_convoy_bonus
+  }
+ }
+}

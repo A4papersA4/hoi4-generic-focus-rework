@@ -1,0 +1,10 @@
+on_actions = {
+ on_daily = {
+  effect = {
+   if = {
+    limit = { original_tag = UKR }
+    UKR_refresh_fishing_convoy_bonus = yes
+   }
+  }
+ }
+}

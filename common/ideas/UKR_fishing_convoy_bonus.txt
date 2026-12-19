@@ -1,0 +1,16 @@
+ideas = {
+ hidden_ideas = {
+  UKR_fishing_convoy_bonus = {
+   name = UKR_dm_black_sea_fishing
+   picture = generic_convoys
+   removal_cost = -1
+   allowed = { original_tag = UKR }
+   equipment_bonus = {
+    convoy_1 = {
+     instant = yes
+     build_cost_ic = -0.15
+    }
+   }
+  }
+ }
+}

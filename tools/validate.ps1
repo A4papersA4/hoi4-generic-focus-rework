@@ -122,7 +122,7 @@ function Inspect-Blocks($Node, $Name, $Depth) {
             Reference loc $item.Value ($Name + ':' + $item.Line)
         }
         if (($dynamic -or $ideaModifier) -and $modifiers.Count -and $item.Key -and
-            !($dynamic -and $item.Key -in @('enable', 'remove_trigger', 'icon')) -and !$modifiers.ContainsKey($item.Key)) {
+            !($dynamic -and $item.Key -in @('enable', 'remove_trigger', 'icon', 'custom_modifier_tooltip')) -and !$modifiers.ContainsKey($item.Key) -and !(($dynamic -and $vanillaDynamic.ContainsKey($item.Key)) -or ($ideaModifier -and $vanillaIdea.ContainsKey($item.Key)))) {
             Issue WARN ($Name + ':' + $item.Line) "修正参数 $($item.Key) 未见于本机修正表"
         }
     }
@@ -188,6 +188,62 @@ else {
         }
     }
 }
+# Scope-specific evidence from installed vanilla scripts, not arbitrary assignments.
+$vanillaDynamic = @{}
+$vanillaIdea = @{}
+function Collect-VanillaModifierFields($Node, $Depth, $Kind, $Index) {
+    if (($Kind -eq 'dynamic' -and $Depth -eq 1) -or
+        ($Kind -eq 'idea' -and $Depth -eq 4 -and $Node.Key -eq 'modifier')) {
+        foreach ($item in $Node.Items) {
+            if (!$item.ContainsKey('Items') -and $item.Key -match '^[\w.-]+$') { $Index[$item.Key] = $true }
+        }
+    }
+    foreach ($item in $Node.Items) {
+        if ($item.ContainsKey('Items')) { Collect-VanillaModifierFields $item ($Depth + 1) $Kind $Index }
+    }
+}
+function Get-VanillaModifierEvidence {
+    # Keep vanilla parser diagnostics separate from MOD diagnostics.
+    $issues = New-Object 'System.Collections.Generic.List[string]'
+    $files = @()
+    foreach ($kind in @('dynamic_modifiers','ideas')) {
+        $dir = Join-Path $VanillaRoot ('common\' + $kind)
+        if (Test-Path -LiteralPath $dir -PathType Container) {
+            $files += @(Get-ChildItem -LiteralPath $dir -Filter '*.txt' -File -Recurse | Sort-Object FullName)
+        }
+    }
+    $stamp = @('scope-evidence-v1', $VanillaRoot) + @($files | ForEach-Object { "$($_.FullName)|$($_.Length)|$($_.LastWriteTimeUtc.Ticks)" })
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try { $fingerprint = [Convert]::ToBase64String($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes(($stamp -join "`n")))) } finally { $sha.Dispose() }
+    $cache = Join-Path $RepoRoot '__logs\vanilla-modifier-evidence-v1.json'
+    try {
+        if (Test-Path -LiteralPath $cache) {
+            $saved = [IO.File]::ReadAllText($cache) | ConvertFrom-Json
+            if ($saved.fingerprint -ceq $fingerprint) {
+                foreach ($key in $saved.dynamic) { if ($key) { $vanillaDynamic[$key] = $true } }
+                foreach ($key in $saved.idea) { if ($key) { $vanillaIdea[$key] = $true } }
+                return
+            }
+        }
+    } catch { Write-Verbose 'Modifier evidence cache unavailable; rebuilding.' }
+    foreach ($file in $files) {
+        $kind = if ($file.FullName.StartsWith((Join-Path $VanillaRoot 'common\dynamic_modifiers'), [StringComparison]::OrdinalIgnoreCase)) { 'dynamic' } else { 'idea' }
+        $index = if ($kind -eq 'dynamic') { $vanillaDynamic } else { $vanillaIdea }
+        try {
+            $issues.Clear()
+            $tree = Read-BlockTree @{ Path = $file.FullName; Name = $file.FullName }
+            if (!@($issues | Where-Object { $_ -like '[[]ERROR]*' }).Count) { Collect-VanillaModifierFields $tree 0 $kind $index }
+        } catch { Write-Verbose ('Skipped vanilla evidence file: ' + $file.FullName) }
+    }
+    try {
+        $json = @{ fingerprint = $fingerprint; dynamic = @($vanillaDynamic.Keys | Sort-Object); idea = @($vanillaIdea.Keys | Sort-Object) } | ConvertTo-Json -Compress
+        $temp = $cache + '.' + $PID + '.tmp'
+        [IO.File]::WriteAllText($temp, $json, $Utf8)
+        Move-Item -LiteralPath $temp -Destination $cache -Force
+    } catch { Write-Verbose 'Modifier evidence cache could not be saved.' }
+}
+Get-VanillaModifierEvidence
+
 $entries = @(Get-PayloadEntries $PayloadRoot -IncludeScratch | Sort-Object Name)
 foreach ($entry in $entries) {
     try {
