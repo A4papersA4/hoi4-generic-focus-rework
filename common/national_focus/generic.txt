@@ -49,6 +49,18 @@ focus_tree = {
 	reset_on_civilwar = no
 	initial_show_position = { focus = gft_emphasis_construction }
 
+	# Compatibility for the vanilla political decision that checks this focus ID.
+	focus = {
+		id = liberty_ethos
+		icon = GFX_goal_generic_demand_territory
+		x = 0
+		y = 0
+		cost = 10
+		allow_branch = { always = no }
+		available = { always = no }
+		ai_will_do = { factor = 0 }
+	}
+
 	focus = {
 		id = gft_emphasis_construction
 		icon = GFX_goal_generic_construction2
@@ -766,7 +778,22 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
 		completion_reward = {
-			recruit_character = GFT_armor_chief
+			if = {
+				limit = { NOR = { has_country_flag = gft_armor_chief_generated has_character = GFT_armor_chief } }
+				generate_character = {
+					token_base = ccc_gft_armor_chief
+					name = GFT_armor_chief
+					advisor = {
+						idea_token = army_chief
+						slot = army_chief
+						allowed = { always = yes }
+						traits = { gft_advisor_armor }
+						cost = 100
+						ai_will_do = { factor = 1 }
+					}
+				}
+				set_country_flag = gft_armor_chief_generated
+			}
 		}
 		ai_will_do = { factor = 12 }
 
@@ -784,7 +811,22 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
 		completion_reward = {
-			recruit_character = GFT_strategy_chief
+			if = {
+				limit = { NOR = { has_country_flag = gft_strategy_chief_generated has_character = GFT_strategy_chief } }
+				generate_character = {
+					token_base = ccc_gft_strategy_chief
+					name = GFT_strategy_chief
+					advisor = {
+						idea_token = army_chief
+						slot = army_chief
+						allowed = { always = yes }
+						traits = { gft_advisor_strategy }
+						cost = 100
+						ai_will_do = { factor = 1 }
+					}
+				}
+				set_country_flag = gft_strategy_chief_generated
+			}
 		}
 		ai_will_do = { factor = 12 }
 
@@ -802,7 +844,22 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		available_if_capitulated = yes
 		completion_reward = {
-			recruit_character = GFT_artillery_chief
+			if = {
+				limit = { NOR = { has_country_flag = gft_artillery_chief_generated has_character = GFT_artillery_chief } }
+				generate_character = {
+					token_base = ccc_gft_artillery_chief
+					name = GFT_artillery_chief
+					advisor = {
+						idea_token = army_chief
+						slot = army_chief
+						allowed = { always = yes }
+						traits = { gft_advisor_artillery }
+						cost = 100
+						ai_will_do = { factor = 1 }
+					}
+				}
+				set_country_flag = gft_artillery_chief_generated
+			}
 		}
 		ai_will_do = { factor = 12 }
 
@@ -820,7 +877,22 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		available_if_capitulated = yes
 		completion_reward = {
-			recruit_character = GFT_militia_chief
+			if = {
+				limit = { NOR = { has_country_flag = gft_militia_chief_generated has_character = GFT_militia_chief } }
+				generate_character = {
+					token_base = ccc_gft_militia_chief
+					name = GFT_militia_chief
+					advisor = {
+						idea_token = army_chief
+						slot = army_chief
+						allowed = { always = yes }
+						traits = { gft_advisor_militia }
+						cost = 100
+						ai_will_do = { factor = 1 }
+					}
+				}
+				set_country_flag = gft_militia_chief_generated
+			}
 		}
 		ai_will_do = { factor = 12 }
 

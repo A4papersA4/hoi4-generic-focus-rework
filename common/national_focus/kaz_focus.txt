@@ -816,6 +816,7 @@ focus_tree = {
 		prerequisite = { focus = KAZ_focus_new_46 }
 		prerequisite = { focus = KAZ_focus_new_41 }
 		completion_reward = {
+			custom_effect_tooltip = KAZ_vl_unlock_47_tt
 			custom_effect_tooltip = KAZ_focus_new_47_append
 			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_47_delta } }
 			hidden_effect = { KAZ_refresh_agriculture = yes }
@@ -833,6 +834,7 @@ focus_tree = {
 		bypass = { }
 		prerequisite = { focus = KAZ_focus_new_47 }
 		completion_reward = {
+			custom_effect_tooltip = KAZ_vl_unlock_48_tt
 			custom_effect_tooltip = KAZ_focus_new_48_append
 			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_48_delta } }
 			hidden_effect = { KAZ_refresh_agriculture = yes }
@@ -852,6 +854,7 @@ focus_tree = {
 		bypass = { }
 		prerequisite = { focus = KAZ_focus_new_47 }
 		completion_reward = {
+			custom_effect_tooltip = KAZ_vl_unlock_49_tt
 			custom_effect_tooltip = KAZ_focus_new_49_append
 			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_49_delta } }
 			hidden_effect = { KAZ_refresh_agriculture = yes }
@@ -870,6 +873,7 @@ focus_tree = {
 		bypass = { }
 		prerequisite = { focus = KAZ_focus_new_48 focus = KAZ_focus_new_49 }
 		completion_reward = {
+			custom_effect_tooltip = KAZ_vl_unlock_50_tt
 			custom_effect_tooltip = KAZ_focus_new_50_append
 			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_50_delta } }
 			hidden_effect = { KAZ_refresh_agriculture = yes }
@@ -2531,7 +2535,7 @@ focus_tree = {
                     add_extra_state_shared_building_slots = 2
                     add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
                     if = {
-                        limit = { has_building = { type = dam level > 0 } }
+                        limit = { dam > 0 }
                         add_extra_state_shared_building_slots = 4
                         add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
                     }
@@ -2557,7 +2561,7 @@ focus_tree = {
                     add_extra_state_shared_building_slots = 3
                     add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
                     if = {
-                        limit = { has_building = { type = dam level > 0 } }
+                        limit = { dam > 0 }
                         add_extra_state_shared_building_slots = 4
                         add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
                     }

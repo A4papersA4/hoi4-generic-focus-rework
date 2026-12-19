@@ -24,14 +24,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         NOT = { has_state_flag = KAZ_vl_level_1 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_1
-                        FACTORIES = 2
-                        SLOTS = 3
-                        SPEED = 0.1
-                        RESOURCES = 0.05
-                        MIGRATION = 1
+                    hidden_effect = { set_state_flag = KAZ_vl_level_1 }
+                    add_extra_state_shared_building_slots = 3
+                    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.1 }
+                        set_variable = { KAZ_vl_resources = 0.05 }
+                        set_variable = { KAZ_vl_migration = 1 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -45,7 +47,7 @@ KAZ_virgin_lands = {
         highlight_states = { highlight_state_targets = { state = 583 } }
         visible = {
             has_completed_focus = KAZ_focus_new_48
-            583 = { has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable } }
+            583 = { has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable } }
         }
         available = {
             583 = {
@@ -62,16 +64,18 @@ KAZ_virgin_lands = {
                     limit = {
                         KAZ_vl_eligible_state = yes
                         has_state_flag = KAZ_vl_in_progress
-                        has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable }
+                        has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_large
-                        FACTORIES = 4
-                        SLOTS = 5
-                        SPEED = 0.25
-                        RESOURCES = 0.15
-                        MIGRATION = 3
+                    hidden_effect = { set_state_flag = KAZ_vl_large }
+                    add_extra_state_shared_building_slots = 5
+                    add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.25 }
+                        set_variable = { KAZ_vl_resources = 0.15 }
+                        set_variable = { KAZ_vl_migration = 3 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -104,14 +108,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         has_state_flag = KAZ_vl_large NOT = { has_state_flag = KAZ_vl_level_3 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_3
-                        FACTORIES = 8
-                        SLOTS = 9
-                        SPEED = 0.5
-                        RESOURCES = 0.3
-                        MIGRATION = 5
+                    hidden_effect = { set_state_flag = KAZ_vl_level_3 }
+                    add_extra_state_shared_building_slots = 9
+                    add_building_construction = { type = industrial_complex level = 8 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.5 }
+                        set_variable = { KAZ_vl_resources = 0.3 }
+                        set_variable = { KAZ_vl_migration = 5 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -125,7 +131,7 @@ KAZ_virgin_lands = {
         highlight_states = { highlight_state_targets = { state = 583 } }
         visible = {
             has_completed_focus = KAZ_focus_new_49
-            583 = { has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable } }
+            583 = { has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable } }
         }
         available = {
             583 = {
@@ -142,16 +148,18 @@ KAZ_virgin_lands = {
                     limit = {
                         KAZ_vl_eligible_state = yes
                         has_state_flag = KAZ_vl_in_progress
-                        has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable }
+                        has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_sustainable
-                        FACTORIES = 3
-                        SLOTS = 4
-                        SPEED = 0.35
-                        RESOURCES = 0.25
-                        MIGRATION = 1.5
+                    hidden_effect = { set_state_flag = KAZ_vl_sustainable }
+                    add_extra_state_shared_building_slots = 4
+                    add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.35 }
+                        set_variable = { KAZ_vl_resources = 0.25 }
+                        set_variable = { KAZ_vl_migration = 1.5 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -184,14 +192,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         has_state_flag = KAZ_vl_sustainable NOT = { has_state_flag = KAZ_vl_level_3 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_3
-                        FACTORIES = 6
-                        SLOTS = 7
-                        SPEED = 0.75
-                        RESOURCES = 0.5
-                        MIGRATION = 2.5
+                    hidden_effect = { set_state_flag = KAZ_vl_level_3 }
+                    add_extra_state_shared_building_slots = 7
+                    add_building_construction = { type = industrial_complex level = 6 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.75 }
+                        set_variable = { KAZ_vl_resources = 0.5 }
+                        set_variable = { KAZ_vl_migration = 2.5 }
                     }
+                    KAZ_vl_finish = yes
                     ROOT = { add_stability = 0.02 }
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
@@ -225,14 +235,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         NOT = { has_state_flag = KAZ_vl_level_1 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_1
-                        FACTORIES = 2
-                        SLOTS = 3
-                        SPEED = 0.1
-                        RESOURCES = 0.05
-                        MIGRATION = 1
+                    hidden_effect = { set_state_flag = KAZ_vl_level_1 }
+                    add_extra_state_shared_building_slots = 3
+                    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.1 }
+                        set_variable = { KAZ_vl_resources = 0.05 }
+                        set_variable = { KAZ_vl_migration = 1 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -246,7 +258,7 @@ KAZ_virgin_lands = {
         highlight_states = { highlight_state_targets = { state = 590 } }
         visible = {
             has_completed_focus = KAZ_focus_new_48
-            590 = { has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable } }
+            590 = { has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable } }
         }
         available = {
             590 = {
@@ -263,16 +275,18 @@ KAZ_virgin_lands = {
                     limit = {
                         KAZ_vl_eligible_state = yes
                         has_state_flag = KAZ_vl_in_progress
-                        has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable }
+                        has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_large
-                        FACTORIES = 4
-                        SLOTS = 5
-                        SPEED = 0.25
-                        RESOURCES = 0.15
-                        MIGRATION = 3
+                    hidden_effect = { set_state_flag = KAZ_vl_large }
+                    add_extra_state_shared_building_slots = 5
+                    add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.25 }
+                        set_variable = { KAZ_vl_resources = 0.15 }
+                        set_variable = { KAZ_vl_migration = 3 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -305,14 +319,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         has_state_flag = KAZ_vl_large NOT = { has_state_flag = KAZ_vl_level_3 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_3
-                        FACTORIES = 6
-                        SLOTS = 7
-                        SPEED = 0.5
-                        RESOURCES = 0.3
-                        MIGRATION = 6.5
+                    hidden_effect = { set_state_flag = KAZ_vl_level_3 }
+                    add_extra_state_shared_building_slots = 7
+                    add_building_construction = { type = industrial_complex level = 6 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.5 }
+                        set_variable = { KAZ_vl_resources = 0.3 }
+                        set_variable = { KAZ_vl_migration = 6.5 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -326,7 +342,7 @@ KAZ_virgin_lands = {
         highlight_states = { highlight_state_targets = { state = 590 } }
         visible = {
             has_completed_focus = KAZ_focus_new_49
-            590 = { has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable } }
+            590 = { has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable } }
         }
         available = {
             590 = {
@@ -343,16 +359,18 @@ KAZ_virgin_lands = {
                     limit = {
                         KAZ_vl_eligible_state = yes
                         has_state_flag = KAZ_vl_in_progress
-                        has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable }
+                        has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_sustainable
-                        FACTORIES = 3
-                        SLOTS = 4
-                        SPEED = 0.35
-                        RESOURCES = 0.25
-                        MIGRATION = 1.5
+                    hidden_effect = { set_state_flag = KAZ_vl_sustainable }
+                    add_extra_state_shared_building_slots = 4
+                    add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.35 }
+                        set_variable = { KAZ_vl_resources = 0.25 }
+                        set_variable = { KAZ_vl_migration = 1.5 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -385,14 +403,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         has_state_flag = KAZ_vl_sustainable NOT = { has_state_flag = KAZ_vl_level_3 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_3
-                        FACTORIES = 4
-                        SLOTS = 5
-                        SPEED = 0.75
-                        RESOURCES = 0.5
-                        MIGRATION = 4
+                    hidden_effect = { set_state_flag = KAZ_vl_level_3 }
+                    add_extra_state_shared_building_slots = 5
+                    add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.75 }
+                        set_variable = { KAZ_vl_resources = 0.5 }
+                        set_variable = { KAZ_vl_migration = 4 }
                     }
+                    KAZ_vl_finish = yes
                     ROOT = { add_stability = 0.02 }
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
@@ -426,14 +446,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         NOT = { has_state_flag = KAZ_vl_level_1 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_1
-                        FACTORIES = 2
-                        SLOTS = 3
-                        SPEED = 0.1
-                        RESOURCES = 0.05
-                        MIGRATION = 1
+                    hidden_effect = { set_state_flag = KAZ_vl_level_1 }
+                    add_extra_state_shared_building_slots = 3
+                    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.1 }
+                        set_variable = { KAZ_vl_resources = 0.05 }
+                        set_variable = { KAZ_vl_migration = 1 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -447,7 +469,7 @@ KAZ_virgin_lands = {
         highlight_states = { highlight_state_targets = { state = 882 } }
         visible = {
             has_completed_focus = KAZ_focus_new_48
-            882 = { has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable } }
+            882 = { has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable } }
         }
         available = {
             882 = {
@@ -464,16 +486,18 @@ KAZ_virgin_lands = {
                     limit = {
                         KAZ_vl_eligible_state = yes
                         has_state_flag = KAZ_vl_in_progress
-                        has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable }
+                        has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_large
-                        FACTORIES = 4
-                        SLOTS = 5
-                        SPEED = 0.25
-                        RESOURCES = 0.15
-                        MIGRATION = 3
+                    hidden_effect = { set_state_flag = KAZ_vl_large }
+                    add_extra_state_shared_building_slots = 5
+                    add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.25 }
+                        set_variable = { KAZ_vl_resources = 0.15 }
+                        set_variable = { KAZ_vl_migration = 3 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -506,14 +530,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         has_state_flag = KAZ_vl_large NOT = { has_state_flag = KAZ_vl_level_3 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_3
-                        FACTORIES = 6
-                        SLOTS = 7
-                        SPEED = 0.5
-                        RESOURCES = 0.45
-                        MIGRATION = 5
+                    hidden_effect = { set_state_flag = KAZ_vl_level_3 }
+                    add_extra_state_shared_building_slots = 7
+                    add_building_construction = { type = industrial_complex level = 6 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.5 }
+                        set_variable = { KAZ_vl_resources = 0.45 }
+                        set_variable = { KAZ_vl_migration = 5 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -527,7 +553,7 @@ KAZ_virgin_lands = {
         highlight_states = { highlight_state_targets = { state = 882 } }
         visible = {
             has_completed_focus = KAZ_focus_new_49
-            882 = { has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable } }
+            882 = { has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable } }
         }
         available = {
             882 = {
@@ -544,16 +570,18 @@ KAZ_virgin_lands = {
                     limit = {
                         KAZ_vl_eligible_state = yes
                         has_state_flag = KAZ_vl_in_progress
-                        has_state_flag = KAZ_vl_level_1 NOR = { has_state_flag = KAZ_vl_large has_state_flag = KAZ_vl_sustainable }
+                        has_state_flag = KAZ_vl_level_1 NOT = { has_state_flag = KAZ_vl_large } NOT = { has_state_flag = KAZ_vl_sustainable }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_sustainable
-                        FACTORIES = 3
-                        SLOTS = 4
-                        SPEED = 0.35
-                        RESOURCES = 0.25
-                        MIGRATION = 1.5
+                    hidden_effect = { set_state_flag = KAZ_vl_sustainable }
+                    add_extra_state_shared_building_slots = 4
+                    add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.35 }
+                        set_variable = { KAZ_vl_resources = 0.25 }
+                        set_variable = { KAZ_vl_migration = 1.5 }
                     }
+                    KAZ_vl_finish = yes
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }
             }
@@ -586,14 +614,16 @@ KAZ_virgin_lands = {
                         has_state_flag = KAZ_vl_in_progress
                         has_state_flag = KAZ_vl_sustainable NOT = { has_state_flag = KAZ_vl_level_3 }
                     }
-                    KAZ_vl_finish = {
-                        COMPLETED = KAZ_vl_level_3
-                        FACTORIES = 4
-                        SLOTS = 5
-                        SPEED = 0.75
-                        RESOURCES = 0.65
-                        MIGRATION = 2.5
+                    hidden_effect = { set_state_flag = KAZ_vl_level_3 }
+                    add_extra_state_shared_building_slots = 5
+                    add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+                    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+                    hidden_effect = {
+                        set_variable = { KAZ_vl_construction = 0.75 }
+                        set_variable = { KAZ_vl_resources = 0.65 }
+                        set_variable = { KAZ_vl_migration = 2.5 }
                     }
+                    KAZ_vl_finish = yes
                     ROOT = { add_stability = 0.02 }
                 }
                 hidden_effect = { clr_state_flag = KAZ_vl_in_progress }

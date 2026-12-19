@@ -1,6 +1,10 @@
 ﻿l_english:
  KAZ_virgin_lands:0 "Virgin Lands Development"
- KAZ_virgin_lands_desc:0 "Develop Kostanay, Akmolinsk and Pavlodar in parallel. Each state can complete one project per stage. The agricultural focuses improve project time, cost, construction or settlement."
+ KAZ_virgin_lands_desc:0 "Develop $STATE_583$, $STATE_590$ and $STATE_882$ in parallel. Each state progresses through three stages in order, once per stage. Stages II and III follow the mutually exclusive large-scale or sustainable focus route. Only owned and controlled core states are eligible. Supporting agricultural focuses reduce project duration and cost or improve construction and settlement."
+ KAZ_vl_unlock_47_tt:0 "Unlocks the §YVirgin Lands Development§! decision category and Stage I decisions in three states."
+ KAZ_vl_unlock_48_tt:0 "Unlocks §YLarge-scale Stage II§! decisions after Stage I in the corresponding state."
+ KAZ_vl_unlock_49_tt:0 "Unlocks §YSustainable Stage II§! decisions after Stage I in the corresponding state."
+ KAZ_vl_unlock_50_tt:0 "Unlocks §YStage III§! decisions for the chosen route after Stage II in the corresponding state."
  KAZ_virgin_lands_modifier:0 "Virgin Lands Development"
  KAZ_vl_583_level_1:0 "$STATE_583$: Stage I"
  KAZ_vl_583_level_1_desc:0 "On completion: 2 civilian factories, 3 building slots and 1 infrastructure. Cumulative state construction speed: §G+10%§!, resource output: §G+5%§!, monthly settlement: §G0.1%§! of current state population."

@@ -294,10 +294,9 @@
 		bypass = { }
 		completion_reward = {
 		# 哈尔科夫全部 MIO 各 +1 规模
-		mio:UKR_malyshev_plant = { add_mio_size = 1 }
-		mio:UKR_kharkiv_design_bureau = { add_mio_size = 1 }
-		mio:UKR_kharkiv_tractor_plant = { add_mio_size = 1 }
-		mio:UKR_kharkiv_aviation_plant = { add_mio_size = 1 }
+		mio:generic_tank_organization = { add_mio_size = 2 }
+		mio:generic_motorized_mechanized_organization = { add_mio_size = 1 }
+		mio:generic_general_aircraft_organization = { add_mio_size = 1 }
 		}
 		ai_will_do = {
 			base = 8
@@ -407,8 +406,7 @@
 		available = { }
 		bypass = { }
 		completion_reward = {
-		mio:UKR_malyshev_plant = { add_mio_size = 1 }
-		mio:UKR_kharkiv_design_bureau = { add_mio_size = 1 }
+		mio:generic_tank_organization = { add_mio_size = 2 }
 		}
 		ai_will_do = {
 			base = 8
@@ -426,7 +424,7 @@
 		available = { }
 		bypass = { }
 		completion_reward = {
-		mio:UKR_kharkiv_aviation_plant = { add_mio_size = 1 }
+		mio:generic_general_aircraft_organization = { add_mio_size = 1 }
 		}
 		ai_will_do = {
 			base = 8
@@ -880,7 +878,7 @@
 		available = { }
 		bypass = { }
 		completion_reward = {
-		# recruit_character 只能在 history/事件里用，国策里改为触发隐藏事件
+		# Promote the character already recruited in UKR country history.
 		country_event = { id = UKR_congress.3 }
 		}
 		ai_will_do = {
@@ -1442,11 +1440,11 @@ every_owned_state = { limit = { state = 766 } add_building_construction = { type
 		bypass = { }
 		completion_reward = {
 		# 基辅阿尔谢纳尔工厂 + 南方机械制造厂：规模 +1、经费 +300（原版写法 mio:<id> = { }）
-		mio:UKR_kyiv_arsenal = {
+		mio:generic_artillery_organization = {
 			add_mio_size = 1
 			add_mio_funds = 300
 		}
-		mio:UKR_southern_machine_building = {
+		mio:generic_motorized_mechanized_organization = {
 			add_mio_size = 1
 			add_mio_funds = 300
 		}
@@ -1521,8 +1519,7 @@ every_owned_state = { limit = { state = 766 } add_building_construction = { type
 			limit = { NOT = { has_tech = basic_medium_tank_chassis } }
 			set_technology = { basic_medium_tank_chassis = 1 }
 		}
-		mio:UKR_malyshev_plant = { add_mio_size = 1 }
-		mio:UKR_kharkiv_design_bureau = { add_mio_size = 1 }
+		mio:generic_tank_organization = { add_mio_size = 2 }
 		add_timed_idea = { idea = UKR_armor_breakthrough_idea days = 365 }
 		}
 		ai_will_do = {
@@ -2614,7 +2611,7 @@ random_owned_controlled_state = {
 		y = 2
 		prerequisite = { focus = UKR_childless_tax }
 		cost = 3
-		available = { custom_trigger_tooltip = { tooltip = UKR_requires_sov_khrushchev_tt SOV = { has_country_leader = { character = UKR_nikita_krushchyov ruling_only = yes } } } }
+		available = { custom_trigger_tooltip = { tooltip = UKR_requires_sov_khrushchev_tt SOV = { has_country_leader = { character = SOV_nikita_khrushchyov ruling_only = yes } } } }
 		bypass = { }
 		completion_reward = {
 		hidden_effect = {
@@ -2718,7 +2715,7 @@ random_owned_controlled_state = {
 		prerequisite = { }
 		prerequisite = { focus = UKR_soviet_legal_code }
 		cost = 10
-		available = { has_country_leader = { id = UKR_nikita_krushchyov } }
+		available = { has_country_leader = { character = UKR_nikita_krushchyov ruling_only = yes } }
 		bypass = { }
 		completion_reward = {
 		hidden_effect = {

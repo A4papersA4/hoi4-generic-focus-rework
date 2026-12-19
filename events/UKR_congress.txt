@@ -35,7 +35,7 @@ country_event = {
 		add_stability = 0.05
 	}
 }
-# 赫鲁晓夫上台（由国策 UKR_khrushchev_rise 触发；recruit/promote 只能在这里做）
+# UKR_khrushchev_rise promotes the character recruited in country history.
 country_event = {
 	id = UKR_congress.3
 	title = UKR_congress.3.t
@@ -45,9 +45,8 @@ country_event = {
 	hidden = yes
 
 	immediate = {
-		recruit_character = UKR_nikita_krushchyov
 		promote_character = { character = UKR_nikita_krushchyov }
-		log = "UKRDBG|khrushchev recruit+promote executed"
+		log = "UKRDBG|khrushchev promote executed"
 	}
 
 	option = { name = UKR_congress.3.a }
