@@ -90,7 +90,7 @@
 		x = 32
 		y = 1
 		prerequisite = { focus = UKR_holodomor_aftermath }
-		cost = 5
+		cost = 3
 		available = { }
 		bypass = { }
 		completion_reward = {
@@ -170,7 +170,7 @@
 		available = { }
 		bypass = { }
 		completion_reward = {
-			add_timed_idea = { idea = "UKR_second_five_year_idea" days = "200" }
+			add_timed_idea = { idea = "UKR_second_five_year_idea" days = "400" }
 		}
 		ai_will_do = {
 			base = 8
@@ -2740,7 +2740,7 @@ random_owned_controlled_state = {
 		available = { }
 		bypass = { }
 		completion_reward = {
-		add_stability = 0.10
+		add_stability = 0.15
 		add_war_support = 0.10
 		}
 		ai_will_do = {
@@ -2822,7 +2822,6 @@ random_owned_controlled_state = {
 		prerequisite = { focus = UKR_never_forget }
 		cost = 5
 		available = { custom_trigger_tooltip = { tooltip = UKR_requires_sov_not_stalin_tt SOV = { NOT = { has_country_leader = { character = SOV_iosif_stalin ruling_only = yes } } } } }
-		bypass = { }
 		completion_reward = {
 		add_timed_idea = { idea = UKR_mourn_stalin_idea days = 180 }
 		add_political_power = -100
