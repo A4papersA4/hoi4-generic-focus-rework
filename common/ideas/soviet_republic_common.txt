@@ -18,5 +18,15 @@ ideas = {
 				political_power_factor = -0.05
 			}
 		}
+
+		BLR_union_republic_status = {
+			allowed = { tag = BLR }
+			removal_cost = -1
+			picture = generic_political_support
+			modifier = {
+				communism_drift = 0.01
+				political_power_factor = -0.05
+			}
+		}
 	}
 }

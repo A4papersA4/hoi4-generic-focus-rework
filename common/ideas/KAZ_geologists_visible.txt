@@ -1,0 +1,1 @@
+ideas = { country = { KAZ_soviet_geologists_idea = { allowed = { original_tag = KAZ } removal_cost = -1 picture = generic_industry_1 modifier = { } } } }

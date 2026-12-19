@@ -1,0 +1,6 @@
+KAZ_virgin_lands_modifier = {
+    enable = { KAZ_vl_eligible_state = yes }
+    icon = GFX_modifiers_ETH_state_development
+    state_production_speed_buildings_factor = KAZ_vl_construction
+    local_resources_factor = KAZ_vl_resources
+}

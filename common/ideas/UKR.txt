@@ -10,17 +10,10 @@ ideas = {
 		# 阶段1 · 政治线（用户精校 buff）
 		################################################################
 
-
-
-
-
-
-
 		################################################################
 		# 开局国家精神（1936 · 苏联加盟共和国状态）
 		# 学习原版苏联开局设计：政治创伤 + 体制约束 + 产业状态
 		################################################################
-
 
 		UKR_union_republic_status = {
 			allowed = { tag = UKR }
@@ -47,7 +40,7 @@ ideas = {
 			}
 		}
 
-UKR_hydro_power_idea = { # 水力发电（永久）
+		UKR_hydro_power_idea = { # 水力发电（永久）
 			allowed = { tag = UKR }
 			removal_cost = -1
 			picture = generic_build_infrastructure
@@ -55,8 +48,6 @@ UKR_hydro_power_idea = { # 水力发电（永久）
 				energy_gain_factor = 0.05
 			}
 		}
-
-
 
 		################################################################
 		# 压力系统 · 信任阈值精神（由 UKR_refresh_trust_state_effect 自动挂载）
@@ -95,7 +86,6 @@ UKR_hydro_power_idea = { # 水力发电（永久）
 			}
 		}
 
-
 		UKR_famine_trauma = {
 			allowed = { tag = UKR }
 			removal_cost = -1
@@ -117,10 +107,6 @@ UKR_hydro_power_idea = { # 水力发电（永久）
 				political_power_gain = 0.03
 			}
 		}
-
-
-
-
 
 		UKR_crackdown_idea = { # 反对派阴谋败露（镇压后 365 天）
 			allowed = { tag = UKR }
@@ -199,7 +185,6 @@ UKR_hydro_power_idea = { # 水力发电（永久）
 			}
 		}
 
-
 		# ===== 政治局简报：纯展示，数值实时刷新 =====
 
 		UKR_famine_trauma_1 = {
@@ -237,7 +222,6 @@ UKR_hydro_power_idea = { # 水力发电（永久）
 			}
 		}
 
-
 		UKR_union_republic_status_2 = {
 			allowed = { tag = UKR }
 			removal_cost = -1
@@ -257,7 +241,6 @@ UKR_hydro_power_idea = { # 水力发电（永久）
 				political_power_factor = 0.2
 			}
 		}
-
 
 	}
 }

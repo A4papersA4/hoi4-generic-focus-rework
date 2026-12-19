@@ -1,0 +1,10 @@
+KAZ_east_hydro_1 = {
+    enable = { always = yes }
+    local_resources_factor = 0.05
+    state_production_speed_buildings_factor = 0.10
+}
+KAZ_east_hydro_2 = {
+    enable = { always = yes }
+    local_resources_factor = 0.10
+    state_production_speed_buildings_factor = 0.15
+}

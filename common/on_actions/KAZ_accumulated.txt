@@ -1,0 +1,31 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            KAZ = {
+                if = {
+                    limit = { exists = yes }
+                    KAZ_refresh_recovery = yes
+                }
+            }
+        }
+    }
+    on_daily_KAZ = {
+        effect = {
+            if = {
+                limit = { NOT = { has_country_flag = KAZ_closeout_initialized } }
+                KAZ_refresh_all_rewards = yes
+                KAZ_closeout_award_completed = yes
+                set_country_flag = KAZ_closeout_initialized
+            }
+        }
+    }
+    on_monthly = {
+        effect = {
+            if = {
+                limit = { original_tag = KAZ }
+                KAZ_refresh_all_rewards = yes
+                KAZ_closeout_award_completed = yes
+            }
+        }
+    }
+}

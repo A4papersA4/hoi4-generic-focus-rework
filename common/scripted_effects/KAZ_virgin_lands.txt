@@ -1,0 +1,92 @@
+KAZ_vl_refresh_project_terms = {
+    set_temp_variable = { KAZ_vl_time_factor = 1 }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_41 }
+        multiply_temp_variable = { KAZ_vl_time_factor = 0.9 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_agriculture_02 }
+        multiply_temp_variable = { KAZ_vl_time_factor = 0.9 }
+    }
+    set_temp_variable = { KAZ_vl_cost_factor = 1 }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_agriculture_03 }
+        set_temp_variable = { KAZ_vl_cost_factor = 0.8 }
+    }
+    set_variable = { KAZ_vl_days_level_1 = 60 }
+    multiply_variable = { KAZ_vl_days_level_1 = KAZ_vl_time_factor }
+    round_variable = KAZ_vl_days_level_1
+    set_variable = { KAZ_vl_cost_level_1 = 25 }
+    multiply_variable = { KAZ_vl_cost_level_1 = KAZ_vl_cost_factor }
+    set_variable = { KAZ_vl_days_large_2 = 68 }
+    multiply_variable = { KAZ_vl_days_large_2 = KAZ_vl_time_factor }
+    round_variable = KAZ_vl_days_large_2
+    set_variable = { KAZ_vl_cost_large_2 = 35 }
+    multiply_variable = { KAZ_vl_cost_large_2 = KAZ_vl_cost_factor }
+    set_variable = { KAZ_vl_days_large_3 = 90 }
+    multiply_variable = { KAZ_vl_days_large_3 = KAZ_vl_time_factor }
+    round_variable = KAZ_vl_days_large_3
+    set_variable = { KAZ_vl_cost_large_3 = 50 }
+    multiply_variable = { KAZ_vl_cost_large_3 = KAZ_vl_cost_factor }
+    set_variable = { KAZ_vl_days_sustainable_2 = 90 }
+    multiply_variable = { KAZ_vl_days_sustainable_2 = KAZ_vl_time_factor }
+    round_variable = KAZ_vl_days_sustainable_2
+    set_variable = { KAZ_vl_cost_sustainable_2 = 28 }
+    multiply_variable = { KAZ_vl_cost_sustainable_2 = KAZ_vl_cost_factor }
+    set_variable = { KAZ_vl_days_sustainable_3 = 120 }
+    multiply_variable = { KAZ_vl_days_sustainable_3 = KAZ_vl_time_factor }
+    round_variable = KAZ_vl_days_sustainable_3
+    set_variable = { KAZ_vl_cost_sustainable_3 = 35 }
+    multiply_variable = { KAZ_vl_cost_sustainable_3 = KAZ_vl_cost_factor }
+}
+
+KAZ_vl_finish = {
+    hidden_effect = { set_state_flag = $COMPLETED$ }
+    add_extra_state_shared_building_slots = $SLOTS$
+    add_building_construction = { type = industrial_complex level = $FACTORIES$ instant_build = yes }
+    add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+    hidden_effect = {
+        if = {
+            limit = { has_dynamic_modifier = KAZ_virgin_lands_modifier }
+            remove_dynamic_modifier = { modifier = KAZ_virgin_lands_modifier }
+        }
+        set_variable = { KAZ_vl_construction = $SPEED$ }
+        set_variable = { KAZ_vl_resources = $RESOURCES$ }
+        # Population is read in thousands; this is people per thousand.
+        set_variable = { KAZ_vl_migration = $MIGRATION$ }
+        clr_state_flag = KAZ_vl_training_applied
+        KAZ_vl_apply_training = yes
+    }
+    add_dynamic_modifier = { modifier = KAZ_virgin_lands_modifier }
+}
+
+KAZ_vl_apply_training = {
+    if = {
+        limit = {
+            has_state_flag = KAZ_vl_level_1
+            NOT = { has_state_flag = KAZ_vl_training_applied }
+            KAZ = { has_completed_focus = KAZ_focus_new_46 }
+        }
+        add_to_variable = { KAZ_vl_construction = 0.10 }
+        set_state_flag = KAZ_vl_training_applied
+        force_update_dynamic_modifier = yes
+    }
+}
+
+KAZ_vl_monthly_migration = {
+    if = {
+        limit = {
+            has_state_flag = KAZ_vl_level_1
+            KAZ_vl_eligible_state = yes
+        }
+        set_temp_variable = { KAZ_vl_monthly_rate = KAZ_vl_migration }
+        if = {
+            limit = { KAZ = { has_completed_focus = KAZ_ext_agriculture_07 } }
+            add_to_temp_variable = { KAZ_vl_monthly_rate = 1 }
+        }
+        set_temp_variable = { KAZ_vl_new_population = state_population_k }
+        multiply_temp_variable = { KAZ_vl_new_population = KAZ_vl_monthly_rate }
+        round_temp_variable = KAZ_vl_new_population
+        add_manpower = var:KAZ_vl_new_population
+    }
+}

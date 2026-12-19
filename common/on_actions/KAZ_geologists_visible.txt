@@ -1,0 +1,23 @@
+on_actions = {
+    on_daily_KAZ = {
+        effect = {
+            if = {
+                limit = {
+                    KAZ_has_soviet_geologists = yes
+                    OR = {
+                        NOT = { has_country_flag = KAZ_soviet_geologists }
+                        NOT = { has_idea = KAZ_soviet_geologists_idea }
+                    }
+                }
+                KAZ_grant_soviet_geologists = yes
+            }
+            else_if = {
+                limit = {
+                    has_country_flag = KAZ_geologists_pending
+                    NOT = { SOV = { exists = yes } }
+                }
+                KAZ_cancel_geologists_request = yes
+            }
+        }
+    }
+}

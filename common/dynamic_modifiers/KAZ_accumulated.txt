@@ -1,0 +1,711 @@
+KAZ_acc_industry = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ fuel_gain_factor = kaz_industry_fuel_gain_factor
+ industrial_capacity_factory = kaz_industry_industrial_capacity_factory
+ local_resources_factor = kaz_industry_local_resources_factor
+ max_fuel_factor = kaz_industry_max_fuel_factor
+ production_factory_efficiency_gain_factor = kaz_industry_production_factory_efficiency_gain_factor
+ production_factory_efficiency_retention_factor = kaz_industry_production_factory_efficiency_retention_factor
+ production_factory_max_efficiency_factor = kaz_industry_production_factory_max_efficiency_factor
+ production_speed_buildings_factor = kaz_industry_production_speed_buildings_factor
+ production_speed_synthetic_refinery_factor = kaz_industry_production_speed_synthetic_refinery_factor
+}
+KAZ_acc_science = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    conscription_factor = kaz_science_conscription_factor
+    industrial_capacity_factory = kaz_science_industrial_capacity_factory
+    local_resources_factor = kaz_science_local_resources_factor
+    monthly_population = kaz_science_monthly_population
+    political_power_factor = kaz_science_political_power_factor
+    production_factory_efficiency_gain_factor = kaz_science_production_factory_efficiency_gain_factor
+    production_factory_max_efficiency_factor = kaz_science_production_factory_max_efficiency_factor
+    research_speed_factor = kaz_science_research_speed_factor
+    stability_factor = kaz_science_stability_factor
+}
+KAZ_acc_space = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_factory_efficiency_gain_factor = kaz_space_production_factory_efficiency_gain_factor
+ nuclear_production_factor = kaz_space_nuclear_production_factor
+ production_factory_max_efficiency_factor = kaz_space_production_factory_max_efficiency_factor
+ production_speed_nuclear_reactor_factor = kaz_space_production_speed_nuclear_reactor_factor
+ research_speed_factor = kaz_space_research_speed_factor
+ sp_tag_rocket_speed_factor = kaz_space_sp_tag_rocket_speed_factor
+ specialization_nuclear_speed_factor = kaz_space_specialization_nuclear_speed_factor
+}
+KAZ_acc_military = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    army_attack_factor = kaz_military_army_attack_factor
+    army_defence_factor = kaz_military_army_defence_factor
+    army_org_factor = kaz_military_army_org_factor
+    attrition = kaz_military_attrition
+    casualty_trickleback = kaz_military_casualty_trickleback
+    conscription = kaz_military_conscription
+    conscription_factor = kaz_military_conscription_factor
+    industrial_capacity_factory = kaz_military_industrial_capacity_factory
+    land_reinforce_rate = kaz_military_land_reinforce_rate
+    monthly_population = kaz_military_monthly_population
+    production_factory_efficiency_gain_factor = kaz_military_production_factory_efficiency_gain_factor
+    production_factory_max_efficiency_factor = kaz_military_production_factory_max_efficiency_factor
+    production_speed_anti_air_building_factor = kaz_military_production_speed_anti_air_building_factor
+    production_speed_arms_factory_factor = kaz_military_production_speed_arms_factory_factor
+    production_speed_rail_way_factor = kaz_military_production_speed_rail_way_factor
+    stability_factor = kaz_military_stability_factor
+    supply_consumption_factor = kaz_military_supply_consumption_factor
+    training_time_army_factor = kaz_military_training_time_army_factor
+    war_support_factor = kaz_military_war_support_factor
+}
+KAZ_acc_agriculture = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = kaz_agriculture_consumer_goods_factor
+ monthly_population = kaz_agriculture_monthly_population
+ production_factory_efficiency_gain_factor = kaz_agriculture_production_factory_efficiency_gain_factor
+ production_speed_buildings_factor = kaz_agriculture_production_speed_buildings_factor
+ production_speed_industrial_complex_factor = kaz_agriculture_production_speed_industrial_complex_factor
+ production_speed_infrastructure_factor = kaz_agriculture_production_speed_infrastructure_factor
+ research_speed_factor = kaz_agriculture_research_speed_factor
+ supply_consumption_factor = kaz_agriculture_supply_consumption_factor
+}
+KAZ_acc_transport = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_air_base_factor = kaz_transport_production_speed_air_base_factor
+ production_speed_buildings_factor = kaz_transport_production_speed_buildings_factor
+ production_speed_infrastructure_factor = kaz_transport_production_speed_infrastructure_factor
+ production_speed_naval_base_factor = kaz_transport_production_speed_naval_base_factor
+ production_speed_rail_way_factor = kaz_transport_production_speed_rail_way_factor
+ supply_consumption_factor = kaz_transport_supply_consumption_factor
+}
+KAZ_acc_political = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = kaz_political_consumer_goods_factor
+    global_building_slots_factor = kaz_political_global_building_slots_factor
+    monthly_population = kaz_political_monthly_population
+    political_advisor_cost_factor = kaz_political_political_advisor_cost_factor
+    political_power_factor = kaz_political_political_power_factor
+    production_factory_efficiency_gain_factor = kaz_political_production_factory_efficiency_gain_factor
+    production_speed_buildings_factor = kaz_political_production_speed_buildings_factor
+    production_speed_infrastructure_factor = kaz_political_production_speed_infrastructure_factor
+    research_speed_factor = kaz_political_research_speed_factor
+    stability_factor = kaz_political_stability_factor
+}
+KAZ_acc_recovery = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = kaz_recovery_consumer_goods_factor
+    industrial_capacity_factory = kaz_recovery_industrial_capacity_factory
+    monthly_population = kaz_recovery_monthly_population
+    political_power_factor = kaz_recovery_political_power_factor
+    production_speed_buildings_factor = kaz_recovery_production_speed_buildings_factor
+    research_speed_factor = kaz_recovery_research_speed_factor
+    stability_factor = kaz_recovery_stability_factor
+}
+KAZ_acc_recovery_rebuilding = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = kaz_recovery_consumer_goods_factor
+    industrial_capacity_factory = kaz_recovery_industrial_capacity_factory
+    monthly_population = kaz_recovery_monthly_population
+    political_power_factor = kaz_recovery_political_power_factor
+    production_speed_buildings_factor = kaz_recovery_production_speed_buildings_factor
+    research_speed_factor = kaz_recovery_research_speed_factor
+    stability_factor = kaz_recovery_stability_factor
+}
+KAZ_acc_recovery_reviving = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = kaz_recovery_consumer_goods_factor
+    industrial_capacity_factory = kaz_recovery_industrial_capacity_factory
+    monthly_population = kaz_recovery_monthly_population
+    political_power_factor = kaz_recovery_political_power_factor
+    production_speed_buildings_factor = kaz_recovery_production_speed_buildings_factor
+    research_speed_factor = kaz_recovery_research_speed_factor
+    stability_factor = kaz_recovery_stability_factor
+}
+KAZ_acc_recovery_renewed = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = kaz_recovery_consumer_goods_factor
+    industrial_capacity_factory = kaz_recovery_industrial_capacity_factory
+    monthly_population = kaz_recovery_monthly_population
+    political_power_factor = kaz_recovery_political_power_factor
+    production_speed_buildings_factor = kaz_recovery_production_speed_buildings_factor
+    research_speed_factor = kaz_recovery_research_speed_factor
+    stability_factor = kaz_recovery_stability_factor
+}
+KAZ_focus_new_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.2
+}
+KAZ_focus_new_2_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.09
+}
+KAZ_focus_new_4_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.14
+}
+KAZ_focus_new_6_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.11
+}
+KAZ_focus_new_11_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_advisor_cost_factor = -0.05
+    political_power_factor = 0.1
+}
+KAZ_focus_new_12_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_buildings_factor = 0.05
+}
+KAZ_focus_new_13_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ local_resources_factor = 0.1
+}
+KAZ_focus_new_14_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ local_resources_factor = 0.1
+}
+KAZ_focus_new_15_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ industrial_capacity_factory = 0.1
+}
+KAZ_focus_new_16_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ industrial_capacity_factory = 0.15
+}
+KAZ_focus_new_17_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ industrial_capacity_factory = 0.05
+}
+KAZ_focus_new_20_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ local_resources_factor = 0.15
+}
+KAZ_focus_new_21_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ fuel_gain_factor = 0.15
+}
+KAZ_focus_new_22_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_infrastructure_factor = 0.15
+}
+KAZ_focus_new_23_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_rail_way_factor = 0.05
+}
+KAZ_focus_new_24_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_rail_way_factor = 0.05
+}
+KAZ_focus_new_25_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_rail_way_factor = 0.05
+}
+KAZ_focus_new_26_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_rail_way_factor = 0.05
+}
+KAZ_focus_new_27_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ supply_consumption_factor = -0.05
+}
+KAZ_focus_new_28_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_rail_way_factor = 0.25
+}
+KAZ_focus_new_31_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_buildings_factor = 0.1
+}
+KAZ_focus_new_33_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    conscription = 0.02
+}
+KAZ_focus_new_35_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.22
+}
+KAZ_focus_new_37_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    industrial_capacity_factory = 0.15
+}
+KAZ_focus_new_38_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    industrial_capacity_factory = 0.075
+    production_factory_efficiency_gain_factor = 0.1
+    production_factory_max_efficiency_factor = 0.1
+}
+KAZ_focus_new_39_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    army_attack_factor = 0.1
+    army_org_factor = 0.05
+}
+KAZ_focus_new_40_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = -0.05
+}
+KAZ_focus_new_41_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_industrial_complex_factor = 0.1
+}
+KAZ_focus_new_42_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = -0.05
+}
+KAZ_focus_new_45_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_infrastructure_factor = 0.15
+}
+KAZ_focus_new_46_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ research_speed_factor = 0.03
+}
+KAZ_focus_new_47_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_industrial_complex_factor = 0.05
+}
+KAZ_focus_new_48_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = -0.15
+}
+KAZ_focus_new_49_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = -0.08
+}
+KAZ_focus_new_50_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = -0.05
+}
+KAZ_focus_new_51_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    research_speed_factor = 0.07
+}
+KAZ_focus_new_52_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    industrial_capacity_factory = 0.05
+    production_factory_efficiency_gain_factor = 0.05
+}
+KAZ_focus_new_53_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    local_resources_factor = 0.14
+}
+KAZ_focus_new_55_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    research_speed_factor = 0.07
+}
+KAZ_focus_new_56_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ specialization_nuclear_speed_factor = 0.25
+}
+KAZ_focus_new_57_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ research_speed_factor = 0.05
+ specialization_nuclear_speed_factor = 0.1
+ sp_tag_rocket_speed_factor = 0.1
+}
+KAZ_focus_new_58_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ specialization_nuclear_speed_factor = 0.15
+}
+KAZ_focus_new_59_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ nuclear_production_factor = 0.5
+ production_speed_nuclear_reactor_factor = 0.25
+}
+KAZ_focus_new_60_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ sp_tag_rocket_speed_factor = 0.2
+}
+KAZ_focus_new_61_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ sp_tag_rocket_speed_factor = 0.25
+}
+KAZ_focus_new_62_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ sp_tag_rocket_speed_factor = 0.2
+}
+KAZ_focus_new_63_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ research_speed_factor = 0.03
+}
+KAZ_ext_political_01_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    global_building_slots_factor = 0.05
+    production_speed_infrastructure_factor = 0.05
+}
+KAZ_ext_political_02_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.1
+}
+KAZ_ext_political_04_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.05
+    research_speed_factor = 0.04
+}
+KAZ_ext_political_05_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_advisor_cost_factor = -0.05
+    political_power_factor = 0.05
+}
+KAZ_ext_political_07_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.17
+}
+KAZ_ext_political_08_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = -0.05
+    production_speed_buildings_factor = 0.08
+}
+KAZ_ext_political_09_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = -0.08
+}
+KAZ_ext_political_11_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.03
+    production_factory_efficiency_gain_factor = 0.05
+}
+KAZ_ext_political_12_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.13
+    production_speed_buildings_factor = 0.07
+    production_speed_infrastructure_factor = 0.05
+}
+KAZ_ext_recovery_02_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.2
+    research_speed_factor = 0.1
+    stability_factor = 0.05
+}
+KAZ_ext_recovery_04_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.4
+}
+KAZ_ext_recovery_06_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.2
+    stability_factor = 0.05
+}
+KAZ_ext_recovery_07_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    research_speed_factor = 0.1
+}
+KAZ_ext_industry_01_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ industrial_capacity_factory = 0.05
+ production_speed_buildings_factor = 0.05
+}
+KAZ_ext_industry_02_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ local_resources_factor = 0.05
+ production_factory_efficiency_gain_factor = 0.05
+}
+KAZ_ext_industry_03_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ local_resources_factor = 0.05
+}
+KAZ_ext_industry_05_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ local_resources_factor = 0.05
+}
+KAZ_ext_industry_06_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ industrial_capacity_factory = 0.05
+}
+KAZ_ext_industry_07_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ fuel_gain_factor = 0.25
+ max_fuel_factor = 0.2
+}
+KAZ_ext_industry_08_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_synthetic_refinery_factor = 0.2
+}
+KAZ_ext_industry_09_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_factory_efficiency_retention_factor = 0.05
+}
+KAZ_ext_industry_10_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_factory_efficiency_gain_factor = 0.05
+}
+KAZ_ext_industry_11_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_factory_max_efficiency_factor = 0.1
+}
+KAZ_ext_industry_12_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_buildings_factor = 0.05
+}
+KAZ_ext_industry_14_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ industrial_capacity_factory = 0.1
+ local_resources_factor = 0.15
+ production_factory_efficiency_gain_factor = 0.05
+}
+KAZ_ext_transport_01_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_naval_base_factor = 0.25
+}
+KAZ_ext_transport_02_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ supply_consumption_factor = -0.05
+}
+KAZ_ext_transport_03_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_air_base_factor = 0.1
+}
+KAZ_ext_transport_06_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_rail_way_factor = 0.15
+}
+KAZ_ext_transport_07_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_infrastructure_factor = 0.2
+}
+KAZ_ext_transport_09_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_air_base_factor = 0.2
+}
+KAZ_ext_military_01_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    conscription = 0.005
+    conscription_factor = 0.15
+}
+KAZ_ext_military_02_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    army_org_factor = 0.1
+}
+KAZ_ext_military_03_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    casualty_trickleback = 0.1
+    conscription_factor = 0.05
+}
+KAZ_ext_military_04_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    supply_consumption_factor = -0.2
+}
+KAZ_ext_military_05_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    attrition = -0.15
+}
+KAZ_ext_military_06_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    production_speed_rail_way_factor = 0.3
+}
+KAZ_ext_military_08_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    production_speed_anti_air_building_factor = 0.45
+}
+KAZ_ext_military_09_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    land_reinforce_rate = 0.1
+}
+KAZ_ext_military_11_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    training_time_army_factor = -0.25
+}
+KAZ_ext_military_12_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    army_defence_factor = 0.25
+    war_support_factor = 0.05
+}
+KAZ_ext_agriculture_01_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ monthly_population = 0.05
+}
+KAZ_ext_agriculture_02_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_industrial_complex_factor = 0.1
+}
+KAZ_ext_agriculture_03_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_factory_efficiency_gain_factor = 0.05
+}
+KAZ_ext_agriculture_04_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = -0.03
+}
+KAZ_ext_agriculture_06_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ supply_consumption_factor = -0.05
+}
+KAZ_ext_agriculture_08_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = -0.02
+}
+KAZ_ext_agriculture_09_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ consumer_goods_factor = -0.02
+}
+KAZ_ext_agriculture_10_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ research_speed_factor = 0.03
+}
+KAZ_ext_agriculture_11_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_buildings_factor = 0.05
+}
+KAZ_ext_agriculture_12_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_speed_industrial_complex_factor = 0.15
+}
+KAZ_ext_science_01_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    research_speed_factor = 0.04
+}
+KAZ_ext_science_02_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    local_resources_factor = 0.02
+    research_speed_factor = 0.02
+}
+KAZ_ext_science_03_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.05
+    research_speed_factor = 0.03
+}
+KAZ_ext_science_04_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    research_speed_factor = 0.04
+}
+KAZ_ext_science_07_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    conscription_factor = 0.05
+    monthly_population = 0.25
+}
+KAZ_ext_science_08_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    local_resources_factor = 0.14
+}
+KAZ_ext_science_10_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    production_factory_efficiency_gain_factor = 0.05
+    production_factory_max_efficiency_factor = 0.1
+    research_speed_factor = 0.05
+}
+KAZ_ext_science_11_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.05
+    research_speed_factor = 0.11
+}
+KAZ_ext_space_01_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ specialization_nuclear_speed_factor = 0.15
+}
+KAZ_ext_space_02_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ specialization_nuclear_speed_factor = 0.15
+}
+KAZ_ext_space_03_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ research_speed_factor = 0.03
+}
+KAZ_ext_space_04_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ sp_tag_rocket_speed_factor = 0.15
+}
+KAZ_ext_space_05_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ research_speed_factor = 0.05
+}
+KAZ_ext_space_06_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ research_speed_factor = 0.05
+}
+KAZ_ext_space_08_delta = { icon = GFX_idea_generic_political_support enable = { always = yes }
+ production_factory_efficiency_gain_factor = 0.05
+ production_factory_max_efficiency_factor = 0.05
+ research_speed_factor = 0.03
+}
+KAZ_focus_new_54_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    stability_factor = 0.03
+}
+KAZ_ext_science_05_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    stability_factor = 0.02
+}
+KAZ_ext_science_06_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.05
+}
+KAZ_ext_science_09_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    stability_factor = 0.05
+}
+KAZ_ext_military_10_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    supply_consumption_factor = -0.05
+}
+KAZ_focus_new_32_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    war_support_factor = 0.1
+}
+KAZ_focus_new_34_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    industrial_capacity_factory = 0.025
+}
+KAZ_focus_new_36_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    production_speed_arms_factory_factor = 0.1
+}
+KAZ_ext_military_07_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.08
+    stability_factor = 0.05
+}
+KAZ_ext_political_10_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.04
+    stability_factor = 0.03
+}
+KAZ_focus_start_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    stability_factor = 0.02
+}
+KAZ_focus_new_3_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    stability_factor = 0.03
+}
+KAZ_focus_new_5_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    stability_factor = 0.02
+}
+KAZ_focus_new_7_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.04
+}
+KAZ_ext_political_03_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    stability_factor = 0.02
+}
+KAZ_ext_political_06_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    stability_factor = 0.02
+}
+KAZ_focus_new_8_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.1
+    stability_factor = 0.15
+}
+KAZ_focus_new_9_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = -0.15
+    industrial_capacity_factory = 0.15
+}
+KAZ_focus_new_10_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    production_speed_buildings_factor = 0.2
+}
+KAZ_ext_recovery_01_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    monthly_population = 0.6
+}
+KAZ_ext_recovery_03_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    consumer_goods_factor = -0.1
+    industrial_capacity_factory = 0.05
+}
+KAZ_ext_recovery_05_delta = {
+    icon = GFX_idea_generic_political_support
+    enable = { always = yes }
+    political_power_factor = 0.1
+    production_speed_buildings_factor = 0.1
+}

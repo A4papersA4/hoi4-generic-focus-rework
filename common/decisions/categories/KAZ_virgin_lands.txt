@@ -1,0 +1,4 @@
+KAZ_virgin_lands = {
+    allowed = { original_tag = KAZ }
+    visible = { has_completed_focus = KAZ_focus_new_47 }
+}

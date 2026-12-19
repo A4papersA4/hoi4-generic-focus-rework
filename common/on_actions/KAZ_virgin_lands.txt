@@ -1,0 +1,21 @@
+on_actions = {
+    on_daily_KAZ = {
+        effect = {
+            if = {
+                limit = { has_completed_focus = KAZ_focus_new_47 }
+                KAZ_vl_refresh_project_terms = yes
+                583 = { KAZ_vl_apply_training = yes }
+                590 = { KAZ_vl_apply_training = yes }
+                882 = { KAZ_vl_apply_training = yes }
+            }
+        }
+    }
+
+    on_monthly_KAZ = {
+        effect = {
+            583 = { KAZ_vl_monthly_migration = yes }
+            590 = { KAZ_vl_monthly_migration = yes }
+            882 = { KAZ_vl_monthly_migration = yes }
+        }
+    }
+}

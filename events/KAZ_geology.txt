@@ -1,0 +1,70 @@
+add_namespace = kaz_geology
+
+country_event = {
+	id = kaz_geology.1
+	title = kaz_geology.1.t
+	desc = kaz_geology.1.d
+	is_triggered_only = yes
+	trigger = { tag = SOV }
+
+	option = {
+		name = kaz_geology.1.a
+		ai_chance = {
+			factor = 100
+			modifier = { factor = 0 NOT = { KAZ = { KAZ_has_valid_geologists_request = yes } } }
+		}
+		custom_effect_tooltip = KAZ_geologists_approval_tt
+		hidden_effect = {
+			KAZ = {
+				if = {
+					limit = { KAZ_has_valid_geologists_request = yes }
+					KAZ_grant_soviet_geologists = yes
+					country_event = { id = kaz_geology.2 }
+				}
+				else_if = {
+					limit = { has_country_flag = KAZ_geologists_pending }
+					KAZ_cancel_geologists_request = yes
+				}
+			}
+		}
+	}
+
+	option = {
+		name = kaz_geology.1.b
+		ai_chance = {
+			factor = 1
+			modifier = { factor = 0 KAZ = { KAZ_has_valid_geologists_request = yes } }
+		}
+		custom_effect_tooltip = KAZ_geologists_rejection_tt
+		hidden_effect = {
+			KAZ = {
+				if = {
+					limit = { KAZ_has_valid_geologists_request = yes }
+					clr_country_flag = KAZ_geologists_pending
+					set_country_flag = KAZ_geologists_retry_allowed
+					set_country_flag = { flag = KAZ_geologists_cooldown days = 90 }
+					country_event = { id = kaz_geology.3 }
+				}
+				else_if = {
+					limit = { has_country_flag = KAZ_geologists_pending }
+					KAZ_cancel_geologists_request = yes
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = kaz_geology.2
+	title = kaz_geology.2.t
+	desc = kaz_geology.2.d
+	is_triggered_only = yes
+	trigger = { tag = KAZ }
+	option = {
+		name = kaz_geology.ok
+		custom_effect_tooltip = KAZ_geologists_bonus_tt
+	}
+}
+
+country_event = { id = kaz_geology.3 title = kaz_geology.3.t desc = kaz_geology.3.d is_triggered_only = yes option = { name = kaz_geology.ok custom_effect_tooltip = KAZ_geologists_rejection_tt } }
+country_event = { id = kaz_geology.4 title = kaz_geology.4.t desc = kaz_geology.4.d is_triggered_only = yes option = { name = kaz_geology.ok } }

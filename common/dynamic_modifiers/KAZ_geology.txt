@@ -1,0 +1,10 @@
+KAZ_mining_emba = { enable = { always = yes } local_resources_factor = 0.10 state_production_speed_buildings_factor = 0.05 }
+KAZ_mining_west = { enable = { always = yes } local_resources_factor = 0.10 state_production_speed_buildings_factor = 0.05 }
+KAZ_mining_chrome = { enable = { always = yes } local_resources_factor = 0.10 state_production_speed_buildings_factor = 0.05 }
+KAZ_mining_iron = { enable = { always = yes } local_resources_factor = 0.10 state_production_speed_buildings_factor = 0.05 }
+KAZ_mining_coal = { enable = { always = yes } local_resources_factor = 0.10 state_production_speed_buildings_factor = 0.05 }
+KAZ_mining_ekib = { enable = { always = yes } local_resources_factor = 0.10 state_production_speed_buildings_factor = 0.05 }
+KAZ_mining_iron2 = { enable = { always = yes } local_resources_factor = 0.20 state_production_speed_buildings_factor = 0.10 }
+KAZ_geology_stage1 = { enable = { always = yes } local_resources_factor = 0.05  }
+KAZ_geology_stage2 = { enable = { always = yes } local_resources_factor = 0.1 research_speed_factor = 0.02 }
+KAZ_geology_stage3 = { enable = { always = yes } local_resources_factor = 0.2 research_speed_factor = 0.02 }

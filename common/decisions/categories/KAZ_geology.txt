@@ -1,0 +1,1 @@
+KAZ_geology_decisions = { allowed = { original_tag = KAZ } visible = { has_completed_focus = KAZ_geology_institute } }

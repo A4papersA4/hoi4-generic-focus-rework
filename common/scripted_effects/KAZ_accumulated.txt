@@ -1,0 +1,1014 @@
+KAZ_refresh_industry = {
+ set_variable = { kaz_industry_fuel_gain_factor = 0 }
+ set_variable = { kaz_industry_industrial_capacity_factory = 0 }
+ set_variable = { kaz_industry_local_resources_factor = 0 }
+ set_variable = { kaz_industry_max_fuel_factor = 0 }
+ set_variable = { kaz_industry_production_factory_efficiency_gain_factor = 0 }
+ set_variable = { kaz_industry_production_factory_efficiency_retention_factor = 0 }
+ set_variable = { kaz_industry_production_factory_max_efficiency_factor = 0 }
+ set_variable = { kaz_industry_production_speed_buildings_factor = 0 }
+ set_variable = { kaz_industry_production_speed_synthetic_refinery_factor = 0 }
+ if = { limit = { has_completed_focus = KAZ_focus_new_12 }
+ add_to_variable = { kaz_industry_production_speed_buildings_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_13 }
+ add_to_variable = { kaz_industry_local_resources_factor = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_14 }
+ add_to_variable = { kaz_industry_local_resources_factor = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_15 }
+ add_to_variable = { kaz_industry_industrial_capacity_factory = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_16 }
+ add_to_variable = { kaz_industry_industrial_capacity_factory = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_17 }
+ add_to_variable = { kaz_industry_industrial_capacity_factory = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_20 }
+ add_to_variable = { kaz_industry_local_resources_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_21 }
+ add_to_variable = { kaz_industry_fuel_gain_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_01 }
+ add_to_variable = { kaz_industry_industrial_capacity_factory = 0.05 }
+ add_to_variable = { kaz_industry_production_speed_buildings_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_02 }
+ add_to_variable = { kaz_industry_local_resources_factor = 0.05 }
+ add_to_variable = { kaz_industry_production_factory_efficiency_gain_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_03 }
+ add_to_variable = { kaz_industry_local_resources_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_05 }
+ add_to_variable = { kaz_industry_local_resources_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_06 }
+ add_to_variable = { kaz_industry_industrial_capacity_factory = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_07 }
+ add_to_variable = { kaz_industry_fuel_gain_factor = 0.25 }
+ add_to_variable = { kaz_industry_max_fuel_factor = 0.2 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_08 }
+ add_to_variable = { kaz_industry_production_speed_synthetic_refinery_factor = 0.2 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_09 }
+ add_to_variable = { kaz_industry_production_factory_efficiency_retention_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_10 }
+ add_to_variable = { kaz_industry_production_factory_efficiency_gain_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_11 }
+ add_to_variable = { kaz_industry_production_factory_max_efficiency_factor = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_12 }
+ add_to_variable = { kaz_industry_production_speed_buildings_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_industry_14 }
+ add_to_variable = { kaz_industry_industrial_capacity_factory = 0.1 }
+ add_to_variable = { kaz_industry_local_resources_factor = 0.15 }
+ add_to_variable = { kaz_industry_production_factory_efficiency_gain_factor = 0.05 }
+ }
+ if = { limit = { OR = { has_completed_focus = KAZ_focus_new_12 has_completed_focus = KAZ_focus_new_13 has_completed_focus = KAZ_focus_new_14 has_completed_focus = KAZ_focus_new_15 has_completed_focus = KAZ_focus_new_16 has_completed_focus = KAZ_focus_new_17 has_completed_focus = KAZ_focus_new_20 has_completed_focus = KAZ_focus_new_21 has_completed_focus = KAZ_ext_industry_01 has_completed_focus = KAZ_ext_industry_02 has_completed_focus = KAZ_ext_industry_03 has_completed_focus = KAZ_ext_industry_05 has_completed_focus = KAZ_ext_industry_06 has_completed_focus = KAZ_ext_industry_07 has_completed_focus = KAZ_ext_industry_08 has_completed_focus = KAZ_ext_industry_09 has_completed_focus = KAZ_ext_industry_10 has_completed_focus = KAZ_ext_industry_11 has_completed_focus = KAZ_ext_industry_12 has_completed_focus = KAZ_ext_industry_14 } NOT = { has_dynamic_modifier = { modifier = KAZ_acc_industry } } } add_dynamic_modifier = { modifier = KAZ_acc_industry } }
+ force_update_dynamic_modifier = yes
+}
+KAZ_refresh_science = {
+    set_variable = { kaz_science_conscription_factor = 0 }
+    set_variable = { kaz_science_industrial_capacity_factory = 0 }
+    set_variable = { kaz_science_local_resources_factor = 0 }
+    set_variable = { kaz_science_monthly_population = 0 }
+    set_variable = { kaz_science_political_power_factor = 0 }
+    set_variable = { kaz_science_production_factory_efficiency_gain_factor = 0 }
+    set_variable = { kaz_science_production_factory_max_efficiency_factor = 0 }
+    set_variable = { kaz_science_research_speed_factor = 0 }
+    set_variable = { kaz_science_stability_factor = 0 }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_10 }
+        add_to_variable = { kaz_science_production_factory_efficiency_gain_factor = 0.05 }
+        add_to_variable = { kaz_science_production_factory_max_efficiency_factor = 0.1 }
+        add_to_variable = { kaz_science_research_speed_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_11 }
+        add_to_variable = { kaz_science_political_power_factor = 0.05 }
+        add_to_variable = { kaz_science_research_speed_factor = 0.11 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_51 }
+        add_to_variable = { kaz_science_research_speed_factor = 0.07 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_52 }
+        add_to_variable = { kaz_science_industrial_capacity_factory = 0.05 }
+        add_to_variable = { kaz_science_production_factory_efficiency_gain_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_53 }
+        add_to_variable = { kaz_science_local_resources_factor = 0.14 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_54 }
+        add_to_variable = { kaz_science_stability_factor = 0.03 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_55 }
+        add_to_variable = { kaz_science_research_speed_factor = 0.07 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_01 }
+        add_to_variable = { kaz_science_research_speed_factor = 0.04 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_02 }
+        add_to_variable = { kaz_science_local_resources_factor = 0.02 }
+        add_to_variable = { kaz_science_research_speed_factor = 0.02 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_03 }
+        add_to_variable = { kaz_science_monthly_population = 0.05 }
+        add_to_variable = { kaz_science_research_speed_factor = 0.03 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_04 }
+        add_to_variable = { kaz_science_research_speed_factor = 0.04 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_05 }
+        add_to_variable = { kaz_science_stability_factor = 0.02 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_06 }
+        add_to_variable = { kaz_science_political_power_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_07 }
+        add_to_variable = { kaz_science_conscription_factor = 0.05 }
+        add_to_variable = { kaz_science_monthly_population = 0.25 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_08 }
+        add_to_variable = { kaz_science_local_resources_factor = 0.14 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_science_09 }
+        add_to_variable = { kaz_science_stability_factor = 0.05 }
+    }
+    if = {
+        limit = {
+            OR = {
+                has_completed_focus = KAZ_ext_science_10
+                has_completed_focus = KAZ_ext_science_11
+                has_completed_focus = KAZ_focus_new_51
+                has_completed_focus = KAZ_focus_new_52
+                has_completed_focus = KAZ_focus_new_53
+                has_completed_focus = KAZ_focus_new_54
+                has_completed_focus = KAZ_focus_new_55
+                has_completed_focus = KAZ_ext_science_01
+                has_completed_focus = KAZ_ext_science_02
+                has_completed_focus = KAZ_ext_science_03
+                has_completed_focus = KAZ_ext_science_04
+                has_completed_focus = KAZ_ext_science_05
+                has_completed_focus = KAZ_ext_science_06
+                has_completed_focus = KAZ_ext_science_07
+                has_completed_focus = KAZ_ext_science_08
+                has_completed_focus = KAZ_ext_science_09
+            }
+            NOT = { has_dynamic_modifier = KAZ_acc_science }
+        }
+        add_dynamic_modifier = { modifier = KAZ_acc_science }
+    }
+    force_update_dynamic_modifier = yes
+}
+KAZ_refresh_space = {
+ set_variable = { kaz_space_production_factory_efficiency_gain_factor = 0 }
+ set_variable = { kaz_space_nuclear_production_factor = 0 }
+ set_variable = { kaz_space_production_factory_max_efficiency_factor = 0 }
+ set_variable = { kaz_space_production_speed_nuclear_reactor_factor = 0 }
+ set_variable = { kaz_space_research_speed_factor = 0 }
+ set_variable = { kaz_space_sp_tag_rocket_speed_factor = 0 }
+ set_variable = { kaz_space_specialization_nuclear_speed_factor = 0 }
+ if = { limit = { has_completed_focus = KAZ_focus_new_56 }
+ add_to_variable = { kaz_space_specialization_nuclear_speed_factor = 0.25 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_57 }
+ add_to_variable = { kaz_space_research_speed_factor = 0.05 }
+ add_to_variable = { kaz_space_specialization_nuclear_speed_factor = 0.1 }
+ add_to_variable = { kaz_space_sp_tag_rocket_speed_factor = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_58 }
+ add_to_variable = { kaz_space_specialization_nuclear_speed_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_59 }
+ add_to_variable = { kaz_space_nuclear_production_factor = 0.5 }
+ add_to_variable = { kaz_space_production_speed_nuclear_reactor_factor = 0.25 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_60 }
+ add_to_variable = { kaz_space_sp_tag_rocket_speed_factor = 0.2 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_61 }
+ add_to_variable = { kaz_space_sp_tag_rocket_speed_factor = 0.25 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_62 }
+ add_to_variable = { kaz_space_sp_tag_rocket_speed_factor = 0.2 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_63 }
+ add_to_variable = { kaz_space_research_speed_factor = 0.03 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_space_01 }
+ add_to_variable = { kaz_space_specialization_nuclear_speed_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_space_02 }
+ add_to_variable = { kaz_space_specialization_nuclear_speed_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_space_03 }
+ add_to_variable = { kaz_space_research_speed_factor = 0.03 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_space_04 }
+ add_to_variable = { kaz_space_sp_tag_rocket_speed_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_space_05 }
+ add_to_variable = { kaz_space_research_speed_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_space_06 }
+ add_to_variable = { kaz_space_research_speed_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_space_08 }
+ add_to_variable = { kaz_space_production_factory_efficiency_gain_factor = 0.05 }
+ add_to_variable = { kaz_space_production_factory_max_efficiency_factor = 0.05 }
+ add_to_variable = { kaz_space_research_speed_factor = 0.03 }
+ }
+ if = { limit = { OR = { has_completed_focus = KAZ_focus_new_56 has_completed_focus = KAZ_focus_new_57 has_completed_focus = KAZ_focus_new_58 has_completed_focus = KAZ_focus_new_59 has_completed_focus = KAZ_focus_new_60 has_completed_focus = KAZ_focus_new_61 has_completed_focus = KAZ_focus_new_62 has_completed_focus = KAZ_focus_new_63 has_completed_focus = KAZ_ext_space_01 has_completed_focus = KAZ_ext_space_02 has_completed_focus = KAZ_ext_space_03 has_completed_focus = KAZ_ext_space_04 has_completed_focus = KAZ_ext_space_05 has_completed_focus = KAZ_ext_space_06 has_completed_focus = KAZ_ext_space_08 } NOT = { has_dynamic_modifier = { modifier = KAZ_acc_space } } } add_dynamic_modifier = { modifier = KAZ_acc_space } }
+ force_update_dynamic_modifier = yes
+}
+KAZ_refresh_military = {
+    set_variable = { kaz_military_army_attack_factor = 0 }
+    set_variable = { kaz_military_army_defence_factor = 0 }
+    set_variable = { kaz_military_army_org_factor = 0 }
+    set_variable = { kaz_military_attrition = 0 }
+    set_variable = { kaz_military_casualty_trickleback = 0 }
+    set_variable = { kaz_military_conscription = 0 }
+    set_variable = { kaz_military_conscription_factor = 0 }
+    set_variable = { kaz_military_industrial_capacity_factory = 0 }
+    set_variable = { kaz_military_land_reinforce_rate = 0 }
+    set_variable = { kaz_military_monthly_population = 0 }
+    set_variable = { kaz_military_production_factory_efficiency_gain_factor = 0 }
+    set_variable = { kaz_military_production_factory_max_efficiency_factor = 0 }
+    set_variable = { kaz_military_production_speed_anti_air_building_factor = 0 }
+    set_variable = { kaz_military_production_speed_arms_factory_factor = 0 }
+    set_variable = { kaz_military_production_speed_rail_way_factor = 0 }
+    set_variable = { kaz_military_stability_factor = 0 }
+    set_variable = { kaz_military_supply_consumption_factor = 0 }
+    set_variable = { kaz_military_training_time_army_factor = 0 }
+    set_variable = { kaz_military_war_support_factor = 0 }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_10 }
+        add_to_variable = { kaz_military_supply_consumption_factor = -0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_11 }
+        add_to_variable = { kaz_military_training_time_army_factor = -0.25 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_12 }
+        add_to_variable = { kaz_military_army_defence_factor = 0.25 }
+        add_to_variable = { kaz_military_war_support_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_32 }
+        add_to_variable = { kaz_military_war_support_factor = 0.1 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_33 }
+        add_to_variable = { kaz_military_conscription = 0.02 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_34 }
+        add_to_variable = { kaz_military_industrial_capacity_factory = 0.025 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_35 }
+        add_to_variable = { kaz_military_monthly_population = 0.22 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_36 }
+        add_to_variable = { kaz_military_production_speed_arms_factory_factor = 0.1 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_37 }
+        add_to_variable = { kaz_military_industrial_capacity_factory = 0.15 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_38 }
+        add_to_variable = { kaz_military_industrial_capacity_factory = 0.075 }
+        add_to_variable = { kaz_military_production_factory_efficiency_gain_factor = 0.1 }
+        add_to_variable = { kaz_military_production_factory_max_efficiency_factor = 0.1 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_39 }
+        add_to_variable = { kaz_military_army_attack_factor = 0.1 }
+        add_to_variable = { kaz_military_army_org_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_01 }
+        add_to_variable = { kaz_military_conscription = 0.005 }
+        add_to_variable = { kaz_military_conscription_factor = 0.15 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_02 }
+        add_to_variable = { kaz_military_army_org_factor = 0.1 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_03 }
+        add_to_variable = { kaz_military_casualty_trickleback = 0.1 }
+        add_to_variable = { kaz_military_conscription_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_04 }
+        add_to_variable = { kaz_military_supply_consumption_factor = -0.2 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_05 }
+        add_to_variable = { kaz_military_attrition = -0.15 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_06 }
+        add_to_variable = { kaz_military_production_speed_rail_way_factor = 0.3 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_07 }
+        add_to_variable = { kaz_military_monthly_population = 0.08 }
+        add_to_variable = { kaz_military_stability_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_08 }
+        add_to_variable = { kaz_military_production_speed_anti_air_building_factor = 0.45 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_military_09 }
+        add_to_variable = { kaz_military_land_reinforce_rate = 0.1 }
+    }
+    if = {
+        limit = {
+            OR = {
+                has_completed_focus = KAZ_ext_military_10
+                has_completed_focus = KAZ_ext_military_11
+                has_completed_focus = KAZ_ext_military_12
+                has_completed_focus = KAZ_focus_new_32
+                has_completed_focus = KAZ_focus_new_33
+                has_completed_focus = KAZ_focus_new_34
+                has_completed_focus = KAZ_focus_new_35
+                has_completed_focus = KAZ_focus_new_36
+                has_completed_focus = KAZ_focus_new_37
+                has_completed_focus = KAZ_focus_new_38
+                has_completed_focus = KAZ_focus_new_39
+                has_completed_focus = KAZ_ext_military_01
+                has_completed_focus = KAZ_ext_military_02
+                has_completed_focus = KAZ_ext_military_03
+                has_completed_focus = KAZ_ext_military_04
+                has_completed_focus = KAZ_ext_military_05
+                has_completed_focus = KAZ_ext_military_06
+                has_completed_focus = KAZ_ext_military_07
+                has_completed_focus = KAZ_ext_military_08
+                has_completed_focus = KAZ_ext_military_09
+            }
+            NOT = { has_dynamic_modifier = KAZ_acc_military }
+        }
+        add_dynamic_modifier = { modifier = KAZ_acc_military }
+    }
+    force_update_dynamic_modifier = yes
+}
+KAZ_refresh_agriculture = {
+ set_variable = { kaz_agriculture_consumer_goods_factor = 0 }
+ set_variable = { kaz_agriculture_monthly_population = 0 }
+ set_variable = { kaz_agriculture_production_factory_efficiency_gain_factor = 0 }
+ set_variable = { kaz_agriculture_production_speed_buildings_factor = 0 }
+ set_variable = { kaz_agriculture_production_speed_industrial_complex_factor = 0 }
+ set_variable = { kaz_agriculture_production_speed_infrastructure_factor = 0 }
+ set_variable = { kaz_agriculture_research_speed_factor = 0 }
+ set_variable = { kaz_agriculture_supply_consumption_factor = 0 }
+ if = { limit = { has_completed_focus = KAZ_focus_new_40 }
+ add_to_variable = { kaz_agriculture_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_41 }
+ add_to_variable = { kaz_agriculture_production_speed_industrial_complex_factor = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_42 }
+ add_to_variable = { kaz_agriculture_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_45 }
+ add_to_variable = { kaz_agriculture_production_speed_infrastructure_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_46 }
+ add_to_variable = { kaz_agriculture_research_speed_factor = 0.03 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_47 }
+ add_to_variable = { kaz_agriculture_production_speed_industrial_complex_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_48 }
+ add_to_variable = { kaz_agriculture_consumer_goods_factor = -0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_49 }
+ add_to_variable = { kaz_agriculture_consumer_goods_factor = -0.08 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_50 }
+ add_to_variable = { kaz_agriculture_consumer_goods_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_01 }
+ add_to_variable = { kaz_agriculture_monthly_population = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_02 }
+ add_to_variable = { kaz_agriculture_production_speed_industrial_complex_factor = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_03 }
+ add_to_variable = { kaz_agriculture_production_factory_efficiency_gain_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_04 }
+ add_to_variable = { kaz_agriculture_consumer_goods_factor = -0.03 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_06 }
+ add_to_variable = { kaz_agriculture_supply_consumption_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_08 }
+ add_to_variable = { kaz_agriculture_consumer_goods_factor = -0.02 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_09 }
+ add_to_variable = { kaz_agriculture_consumer_goods_factor = -0.02 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_10 }
+ add_to_variable = { kaz_agriculture_research_speed_factor = 0.03 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_11 }
+ add_to_variable = { kaz_agriculture_production_speed_buildings_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_agriculture_12 }
+ add_to_variable = { kaz_agriculture_production_speed_industrial_complex_factor = 0.15 }
+ }
+ if = { limit = { OR = { has_completed_focus = KAZ_focus_new_40 has_completed_focus = KAZ_focus_new_41 has_completed_focus = KAZ_focus_new_42 has_completed_focus = KAZ_focus_new_45 has_completed_focus = KAZ_focus_new_46 has_completed_focus = KAZ_focus_new_47 has_completed_focus = KAZ_focus_new_48 has_completed_focus = KAZ_focus_new_49 has_completed_focus = KAZ_focus_new_50 has_completed_focus = KAZ_ext_agriculture_01 has_completed_focus = KAZ_ext_agriculture_02 has_completed_focus = KAZ_ext_agriculture_03 has_completed_focus = KAZ_ext_agriculture_04 has_completed_focus = KAZ_ext_agriculture_06 has_completed_focus = KAZ_ext_agriculture_08 has_completed_focus = KAZ_ext_agriculture_09 has_completed_focus = KAZ_ext_agriculture_10 has_completed_focus = KAZ_ext_agriculture_11 has_completed_focus = KAZ_ext_agriculture_12 } NOT = { has_dynamic_modifier = { modifier = KAZ_acc_agriculture } } } add_dynamic_modifier = { modifier = KAZ_acc_agriculture } }
+ force_update_dynamic_modifier = yes
+}
+KAZ_refresh_transport = {
+ set_variable = { kaz_transport_production_speed_air_base_factor = 0 }
+ set_variable = { kaz_transport_production_speed_buildings_factor = 0 }
+ set_variable = { kaz_transport_production_speed_infrastructure_factor = 0 }
+ set_variable = { kaz_transport_production_speed_naval_base_factor = 0 }
+ set_variable = { kaz_transport_production_speed_rail_way_factor = 0 }
+ set_variable = { kaz_transport_supply_consumption_factor = 0 }
+ if = { limit = { has_completed_focus = KAZ_focus_new_22 }
+ add_to_variable = { kaz_transport_production_speed_infrastructure_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_23 }
+ add_to_variable = { kaz_transport_production_speed_rail_way_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_24 }
+ add_to_variable = { kaz_transport_production_speed_rail_way_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_25 }
+ add_to_variable = { kaz_transport_production_speed_rail_way_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_26 }
+ add_to_variable = { kaz_transport_production_speed_rail_way_factor = 0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_27 }
+ add_to_variable = { kaz_transport_supply_consumption_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_28 }
+ add_to_variable = { kaz_transport_production_speed_rail_way_factor = 0.25 }
+ }
+ if = { limit = { has_completed_focus = KAZ_focus_new_31 }
+ add_to_variable = { kaz_transport_production_speed_buildings_factor = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_transport_01 }
+ add_to_variable = { kaz_transport_production_speed_naval_base_factor = 0.25 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_transport_02 }
+ add_to_variable = { kaz_transport_supply_consumption_factor = -0.05 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_transport_03 }
+ add_to_variable = { kaz_transport_production_speed_air_base_factor = 0.1 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_transport_06 }
+ add_to_variable = { kaz_transport_production_speed_rail_way_factor = 0.15 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_transport_07 }
+ add_to_variable = { kaz_transport_production_speed_infrastructure_factor = 0.2 }
+ }
+ if = { limit = { has_completed_focus = KAZ_ext_transport_09 }
+ add_to_variable = { kaz_transport_production_speed_air_base_factor = 0.2 }
+ }
+ if = { limit = { OR = { has_completed_focus = KAZ_focus_new_22 has_completed_focus = KAZ_focus_new_23 has_completed_focus = KAZ_focus_new_24 has_completed_focus = KAZ_focus_new_25 has_completed_focus = KAZ_focus_new_26 has_completed_focus = KAZ_focus_new_27 has_completed_focus = KAZ_focus_new_28 has_completed_focus = KAZ_focus_new_31 has_completed_focus = KAZ_ext_transport_01 has_completed_focus = KAZ_ext_transport_02 has_completed_focus = KAZ_ext_transport_03 has_completed_focus = KAZ_ext_transport_06 has_completed_focus = KAZ_ext_transport_07 has_completed_focus = KAZ_ext_transport_09 } NOT = { has_dynamic_modifier = { modifier = KAZ_acc_transport } } } add_dynamic_modifier = { modifier = KAZ_acc_transport } }
+ force_update_dynamic_modifier = yes
+}
+KAZ_refresh_political = {
+    set_variable = { kaz_political_consumer_goods_factor = 0 }
+    set_variable = { kaz_political_global_building_slots_factor = 0 }
+    set_variable = { kaz_political_monthly_population = 0 }
+    set_variable = { kaz_political_political_advisor_cost_factor = 0 }
+    set_variable = { kaz_political_political_power_factor = 0 }
+    set_variable = { kaz_political_production_factory_efficiency_gain_factor = 0 }
+    set_variable = { kaz_political_production_speed_buildings_factor = 0 }
+    set_variable = { kaz_political_production_speed_infrastructure_factor = 0 }
+    set_variable = { kaz_political_research_speed_factor = 0 }
+    set_variable = { kaz_political_stability_factor = 0 }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_10 }
+        add_to_variable = { kaz_political_monthly_population = 0.04 }
+        add_to_variable = { kaz_political_stability_factor = 0.03 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_11 }
+        add_to_variable = { kaz_political_political_power_factor = 0.03 }
+        add_to_variable = { kaz_political_production_factory_efficiency_gain_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_12 }
+        add_to_variable = { kaz_political_political_power_factor = 0.13 }
+        add_to_variable = { kaz_political_production_speed_buildings_factor = 0.07 }
+        add_to_variable = { kaz_political_production_speed_infrastructure_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_start }
+        add_to_variable = { kaz_political_stability_factor = 0.02 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new }
+        add_to_variable = { kaz_political_monthly_population = 0.2 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_2 }
+        add_to_variable = { kaz_political_political_power_factor = 0.09 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_3 }
+        add_to_variable = { kaz_political_stability_factor = 0.03 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_4 }
+        add_to_variable = { kaz_political_political_power_factor = 0.14 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_5 }
+        add_to_variable = { kaz_political_stability_factor = 0.02 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_6 }
+        add_to_variable = { kaz_political_monthly_population = 0.11 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_7 }
+        add_to_variable = { kaz_political_political_power_factor = 0.04 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_11 }
+        add_to_variable = { kaz_political_political_advisor_cost_factor = -0.05 }
+        add_to_variable = { kaz_political_political_power_factor = 0.1 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_01 }
+        add_to_variable = { kaz_political_global_building_slots_factor = 0.05 }
+        add_to_variable = { kaz_political_production_speed_infrastructure_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_02 }
+        add_to_variable = { kaz_political_political_power_factor = 0.1 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_03 }
+        add_to_variable = { kaz_political_stability_factor = 0.02 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_04 }
+        add_to_variable = { kaz_political_political_power_factor = 0.05 }
+        add_to_variable = { kaz_political_research_speed_factor = 0.04 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_05 }
+        add_to_variable = { kaz_political_political_advisor_cost_factor = -0.05 }
+        add_to_variable = { kaz_political_political_power_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_06 }
+        add_to_variable = { kaz_political_stability_factor = 0.02 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_07 }
+        add_to_variable = { kaz_political_political_power_factor = 0.17 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_08 }
+        add_to_variable = { kaz_political_consumer_goods_factor = -0.05 }
+        add_to_variable = { kaz_political_production_speed_buildings_factor = 0.08 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_political_09 }
+        add_to_variable = { kaz_political_consumer_goods_factor = -0.08 }
+    }
+    if = {
+        limit = {
+            OR = {
+                has_completed_focus = KAZ_ext_political_10
+                has_completed_focus = KAZ_ext_political_11
+                has_completed_focus = KAZ_ext_political_12
+                has_completed_focus = KAZ_focus_start
+                has_completed_focus = KAZ_focus_new
+                has_completed_focus = KAZ_focus_new_2
+                has_completed_focus = KAZ_focus_new_3
+                has_completed_focus = KAZ_focus_new_4
+                has_completed_focus = KAZ_focus_new_5
+                has_completed_focus = KAZ_focus_new_6
+                has_completed_focus = KAZ_focus_new_7
+                has_completed_focus = KAZ_focus_new_11
+                has_completed_focus = KAZ_ext_political_01
+                has_completed_focus = KAZ_ext_political_02
+                has_completed_focus = KAZ_ext_political_03
+                has_completed_focus = KAZ_ext_political_04
+                has_completed_focus = KAZ_ext_political_05
+                has_completed_focus = KAZ_ext_political_06
+                has_completed_focus = KAZ_ext_political_07
+                has_completed_focus = KAZ_ext_political_08
+                has_completed_focus = KAZ_ext_political_09
+            }
+            NOT = { has_dynamic_modifier = KAZ_acc_political }
+        }
+        add_dynamic_modifier = { modifier = KAZ_acc_political }
+    }
+    force_update_dynamic_modifier = yes
+}
+KAZ_refresh_recovery = {
+    set_variable = { kaz_recovery_consumer_goods_factor = 0.15 }
+    set_variable = { kaz_recovery_industrial_capacity_factory = -0.15 }
+    set_variable = { kaz_recovery_monthly_population = -0.6 }
+    set_variable = { kaz_recovery_political_power_factor = -0.1 }
+    set_variable = { kaz_recovery_production_speed_buildings_factor = -0.2 }
+    set_variable = { kaz_recovery_research_speed_factor = -0.1 }
+    set_variable = { kaz_recovery_stability_factor = -0.15 }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_8 }
+        add_to_variable = { kaz_recovery_political_power_factor = 0.1 }
+        add_to_variable = { kaz_recovery_stability_factor = 0.15 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_9 }
+        add_to_variable = { kaz_recovery_consumer_goods_factor = -0.15 }
+        add_to_variable = { kaz_recovery_industrial_capacity_factory = 0.15 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_focus_new_10 }
+        add_to_variable = { kaz_recovery_production_speed_buildings_factor = 0.2 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_01 }
+        add_to_variable = { kaz_recovery_monthly_population = 0.6 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_02 }
+        add_to_variable = { kaz_recovery_monthly_population = 0.2 }
+        add_to_variable = { kaz_recovery_research_speed_factor = 0.1 }
+        add_to_variable = { kaz_recovery_stability_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_03 }
+        add_to_variable = { kaz_recovery_consumer_goods_factor = -0.1 }
+        add_to_variable = { kaz_recovery_industrial_capacity_factory = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_04 }
+        add_to_variable = { kaz_recovery_monthly_population = 0.4 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_05 }
+        add_to_variable = { kaz_recovery_political_power_factor = 0.1 }
+        add_to_variable = { kaz_recovery_production_speed_buildings_factor = 0.1 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_06 }
+        add_to_variable = { kaz_recovery_monthly_population = 0.2 }
+        add_to_variable = { kaz_recovery_stability_factor = 0.05 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_07 }
+        add_to_variable = { kaz_recovery_research_speed_factor = 0.1 }
+    }
+    if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_07 }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery }
+        }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_rebuilding }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_rebuilding }
+        }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_reviving }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_reviving }
+        }
+        if = {
+            limit = { NOT = { has_dynamic_modifier = KAZ_acc_recovery_renewed } }
+            add_dynamic_modifier = { modifier = KAZ_acc_recovery_renewed }
+        }
+    }
+    else_if = {
+        limit = { has_completed_focus = KAZ_ext_recovery_02 }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery }
+        }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_rebuilding }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_rebuilding }
+        }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_renewed }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_renewed }
+        }
+        if = {
+            limit = { NOT = { has_dynamic_modifier = KAZ_acc_recovery_reviving } }
+            add_dynamic_modifier = { modifier = KAZ_acc_recovery_reviving }
+        }
+    }
+    else_if = {
+        limit = { has_completed_focus = KAZ_focus_new_8 }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery }
+        }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_reviving }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_reviving }
+        }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_renewed }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_renewed }
+        }
+        if = {
+            limit = { NOT = { has_dynamic_modifier = KAZ_acc_recovery_rebuilding } }
+            add_dynamic_modifier = { modifier = KAZ_acc_recovery_rebuilding }
+        }
+    }
+    else = {
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_rebuilding }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_rebuilding }
+        }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_reviving }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_reviving }
+        }
+        if = {
+            limit = { has_dynamic_modifier = KAZ_acc_recovery_renewed }
+            remove_dynamic_modifier = { modifier = KAZ_acc_recovery_renewed }
+        }
+        if = {
+            limit = { NOT = { has_dynamic_modifier = KAZ_acc_recovery } }
+            add_dynamic_modifier = { modifier = KAZ_acc_recovery }
+        }
+    }
+    force_update_dynamic_modifier = yes
+}
+KAZ_refresh_all_rewards = {
+ KAZ_refresh_industry = yes
+ KAZ_refresh_science = yes
+ KAZ_refresh_space = yes
+ KAZ_refresh_military = yes
+ KAZ_refresh_agriculture = yes
+ KAZ_refresh_transport = yes
+ KAZ_refresh_political = yes
+ KAZ_refresh_recovery = yes
+ remove_ideas = KAZ_reward_0
+ remove_ideas = KAZ_reward_1
+ remove_ideas = KAZ_reward_2
+ remove_ideas = KAZ_reward_3
+ remove_ideas = KAZ_reward_4
+ remove_ideas = KAZ_reward_5
+ remove_ideas = KAZ_reward_6
+ remove_ideas = KAZ_reward_7
+ remove_ideas = KAZ_reward_8
+ remove_ideas = KAZ_reward_9
+ remove_ideas = KAZ_reward_10
+ remove_ideas = KAZ_reward_11
+ remove_ideas = KAZ_reward_12
+ remove_ideas = KAZ_reward_13
+ remove_ideas = KAZ_reward_14
+ remove_ideas = KAZ_reward_15
+ remove_ideas = KAZ_reward_16
+ remove_ideas = KAZ_reward_17
+ remove_ideas = KAZ_reward_18
+ remove_ideas = KAZ_reward_19
+ remove_ideas = KAZ_reward_20
+ remove_ideas = KAZ_reward_21
+ remove_ideas = KAZ_reward_22
+ remove_ideas = KAZ_reward_23
+ remove_ideas = KAZ_reward_24
+ remove_ideas = KAZ_reward_25
+ remove_ideas = KAZ_reward_26
+ remove_ideas = KAZ_reward_27
+ remove_ideas = KAZ_reward_28
+ remove_ideas = KAZ_reward_29
+ remove_ideas = KAZ_reward_30
+ remove_ideas = KAZ_reward_31
+ remove_ideas = KAZ_reward_32
+ remove_ideas = KAZ_reward_33
+ remove_ideas = KAZ_reward_34
+ remove_ideas = KAZ_reward_35
+ remove_ideas = KAZ_reward_36
+ remove_ideas = KAZ_reward_37
+ remove_ideas = KAZ_reward_38
+ remove_ideas = KAZ_reward_39
+ remove_ideas = KAZ_reward_40
+ remove_ideas = KAZ_reward_41
+ remove_ideas = KAZ_reward_42
+ remove_ideas = KAZ_reward_43
+ remove_ideas = KAZ_reward_44
+ remove_ideas = KAZ_reward_45
+ remove_ideas = KAZ_reward_46
+ remove_ideas = KAZ_reward_47
+ remove_ideas = KAZ_reward_48
+ remove_ideas = KAZ_reward_49
+ remove_ideas = KAZ_reward_50
+ remove_ideas = KAZ_reward_51
+ remove_ideas = KAZ_reward_52
+ remove_ideas = KAZ_reward_53
+ remove_ideas = KAZ_reward_54
+ remove_ideas = KAZ_reward_55
+ remove_ideas = KAZ_reward_56
+ remove_ideas = KAZ_reward_57
+ remove_ideas = KAZ_reward_58
+ remove_ideas = KAZ_reward_59
+ remove_ideas = KAZ_reward_60
+ remove_ideas = KAZ_reward_61
+ remove_ideas = KAZ_reward_62
+ remove_ideas = KAZ_reward_63
+ remove_ideas = KAZ_reward_64
+}
+
+KAZ_closeout_grant_new_51 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_new_51_paid }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_new_51_paid }
+        add_research_slot = 1
+    }
+}
+
+KAZ_closeout_grant_science_01 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_science_01_paid }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_science_01_paid }
+        add_research_slot = 1
+    }
+}
+
+KAZ_closeout_grant_new_52 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_new_52_paid }
+            any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_new_52_paid }
+        random_owned_controlled_state = {
+            limit = { is_core_of = ROOT }
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+        }
+    }
+}
+
+KAZ_closeout_grant_new_34 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_new_34_paid }
+            any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_new_34_paid }
+        random_owned_controlled_state = {
+            limit = { is_core_of = ROOT }
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+        }
+        random_owned_controlled_state = {
+            limit = { is_core_of = ROOT }
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+        }
+    }
+}
+
+KAZ_closeout_grant_new_36 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_new_36_paid }
+            any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_new_36_paid }
+        random_owned_controlled_state = {
+            limit = { is_core_of = ROOT }
+            add_extra_state_shared_building_slots = 3
+            add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+        }
+    }
+}
+
+KAZ_closeout_grant_new_37 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_new_37_paid }
+            any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_new_37_paid }
+        random_owned_controlled_state = {
+            limit = { is_core_of = ROOT }
+            add_extra_state_shared_building_slots = 2
+            add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+        }
+    }
+}
+
+KAZ_closeout_grant_new_38 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_new_38_paid }
+            any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_new_38_paid }
+        random_owned_controlled_state = {
+            limit = { is_core_of = ROOT }
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+        }
+    }
+}
+
+KAZ_closeout_grant_military_07 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_military_07_paid }
+            any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_military_07_paid }
+        random_owned_controlled_state = {
+            limit = { is_core_of = ROOT }
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+        }
+    }
+}
+
+KAZ_closeout_grant_new_33 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_new_33_paid }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_new_33_paid }
+        army_experience = 25
+    }
+}
+
+KAZ_closeout_grant_military_11 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_military_11_paid }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_military_11_paid }
+        army_experience = 25
+    }
+}
+
+KAZ_closeout_grant_new_4 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_new_4_paid }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_new_4_paid }
+        add_political_power = 50
+    }
+}
+
+KAZ_closeout_grant_political_11 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_political_11_paid }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_political_11_paid }
+        add_political_power = 25
+    }
+}
+
+KAZ_closeout_grant_political_12 = {
+    if = {
+        limit = { NOT = { has_country_flag = KAZ_closeout_grant_political_12_paid }
+        }
+        hidden_effect = { set_country_flag = KAZ_closeout_grant_political_12_paid }
+        add_political_power = 25
+    }
+}
+
+KAZ_closeout_award_completed = {
+    if = { limit = { has_completed_focus = KAZ_focus_new_51 } KAZ_closeout_grant_new_51 = yes }
+    if = { limit = { has_completed_focus = KAZ_ext_science_01 } KAZ_closeout_grant_science_01 = yes }
+    if = { limit = { has_completed_focus = KAZ_focus_new_52 } KAZ_closeout_grant_new_52 = yes }
+    if = { limit = { has_completed_focus = KAZ_focus_new_34 } KAZ_closeout_grant_new_34 = yes }
+    if = { limit = { has_completed_focus = KAZ_focus_new_36 } KAZ_closeout_grant_new_36 = yes }
+    if = { limit = { has_completed_focus = KAZ_focus_new_37 } KAZ_closeout_grant_new_37 = yes }
+    if = { limit = { has_completed_focus = KAZ_focus_new_38 } KAZ_closeout_grant_new_38 = yes }
+    if = { limit = { has_completed_focus = KAZ_ext_military_07 } KAZ_closeout_grant_military_07 = yes }
+    if = { limit = { has_completed_focus = KAZ_focus_new_33 } KAZ_closeout_grant_new_33 = yes }
+    if = { limit = { has_completed_focus = KAZ_ext_military_11 } KAZ_closeout_grant_military_11 = yes }
+    if = { limit = { has_completed_focus = KAZ_focus_new_4 } KAZ_closeout_grant_new_4 = yes }
+    if = { limit = { has_completed_focus = KAZ_ext_political_11 } KAZ_closeout_grant_political_11 = yes }
+    if = { limit = { has_completed_focus = KAZ_ext_political_12 } KAZ_closeout_grant_political_12 = yes }
+}

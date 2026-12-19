@@ -7,3 +7,10 @@
 - 不覆盖未知改动、不盲删、不自动提交或推送；用户通过 GitHub Desktop 提交推送。远端权限此前仅可读。
 - 区分静态检查、用户实测、推测和未验证事项；不得声称未执行的测试已通过。每个阶段更新 docs/。
 - 临时测试模块与正式玩法隔离，使用临时存档，合并前核验并清理测试文件。
+
+## 本地开发
+
+- 使用中文交流，先读 [当前状态](docs/PROJECT_STATE.md)、[设计规范](docs/DESIGN_RULES.md) 和相关模块文档，再确认 Git 状态与实际源码。以当前 Git 工作树为唯一源码，修改前辨认已有的未提交内容。
+- 游戏 MOD 部署目录为 `C:\Users\Administrator\Documents\Paradox Interactive\Hearts of Iron IV\mod\common_country_change`，原版目录为 `E:\SteamLibrary\steamapps\common\Hearts of Iron IV`。原版只读，部署单向进行。遵守沙箱权限，不启动本地桥接服务。
+- 修改玩法文件后运行 `tools\sync.ps1`，由它完成静态检查、差异记录、确认、备份、同步、SHA256 校验和异常回滚。先查看预演或同步报告再确认覆盖。仅目标文件须逐项核对后才使用 `-Prune`，旧部署随备份保留。
+- 普通编辑和同步不要求关闭游戏或启动器。实际生效及运行验证按引擎加载行为安排，使用 `tools\diagnose.ps1` 检查新生成的日志。每阶段更新 docs，分别记录静态检查、用户实测和待验证项。

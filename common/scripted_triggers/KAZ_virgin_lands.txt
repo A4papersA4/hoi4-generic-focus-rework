@@ -1,0 +1,5 @@
+KAZ_vl_eligible_state = {
+    is_owned_by = KAZ
+    is_controlled_by = KAZ
+    is_core_of = KAZ
+}

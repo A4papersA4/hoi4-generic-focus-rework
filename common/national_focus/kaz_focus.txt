@@ -7,796 +7,2653 @@ focus_tree = {
 	default = no
 	focus = {
 		id = KAZ_focus_start
-		icon = GFX_goal_unknown
-		x = 3
-		y = 0
-		cost = 10
+		icon = GFX_goal_generic_political_pressure
+		x = 105
+		y = -8
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_start_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_start_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_political_power = 150
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new
-		icon = GFX_goal_unknown
-		x = 0
-		y = 1
+		icon = GFX_goal_generic_political_pressure
+		x = 102
+		y = -7
 		prerequisite = { focus = KAZ_focus_start }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-		text = "KAZ_focus_new_text"
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_stability = -0.03
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new_2
-		icon = GFX_goal_unknown
-		x = -2
-		y = 1
+		icon = GFX_goal_generic_political_pressure
+		x = 100
+		y = -7
 		prerequisite = { focus = KAZ_focus_start }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_2_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_2_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new_3
-		icon = GFX_goal_unknown
-		x = 2
-		y = 1
+		icon = GFX_goal_generic_political_pressure
+		x = 104
+		y = -7
 		prerequisite = { focus = KAZ_focus_start }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_3_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_3_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_stability = 0.1
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new_4
-		icon = GFX_goal_unknown
-		x = 2
-		y = 2
+		icon = GFX_goal_generic_political_pressure
+		x = 104
+		y = -6
 		prerequisite = { focus = KAZ_focus_new_3 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			KAZ_closeout_grant_new_4 = yes
+			custom_effect_tooltip = KAZ_focus_new_4_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_4_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new_5
-		icon = GFX_goal_unknown
-		x = 2
-		y = 3
+		icon = GFX_goal_generic_political_pressure
+		x = 104
+		y = -5
 		prerequisite = { focus = KAZ_focus_new_4 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_5_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_5_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_popularity = { ideology = communism popularity = 0.15 }
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new_6
-		icon = GFX_goal_unknown
-		x = 0
-		y = 2
+		icon = GFX_goal_generic_political_pressure
+		x = 102
+		y = -5
 		prerequisite = { focus = KAZ_focus_new }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_6_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_6_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_stability = 0.08
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new_7
-		icon = GFX_goal_unknown
-		x = 4
-		y = 1
+		icon = GFX_goal_generic_political_pressure
+		x = 106
+		y = -7
 		prerequisite = { focus = KAZ_focus_start }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_7_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_7_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_political_power = 100
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new_8
-		icon = GFX_goal_unknown
-		x = -6
-		y = 0
-		cost = 10
+		icon = GFX_goal_generic_political_pressure
+		x = 114
+		y = -8
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
-		select_effect = { complete_national_focus = "KAZ_focus_new_8" }
-		text = ""
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_8_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_8_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 30 }
 	}
 	focus = {
 		id = KAZ_focus_new_9
-		icon = GFX_goal_unknown
-		x = -6
-		y = 1
+		icon = GFX_goal_generic_political_pressure
+		x = 114
+		y = -7
 		prerequisite = { focus = KAZ_focus_new_8 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_9_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_9_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 30 }
 	}
 	focus = {
 		id = KAZ_focus_new_10
-		icon = GFX_goal_unknown
-		x = -6
-		y = 2
+		icon = GFX_goal_generic_political_pressure
+		x = 114
+		y = -6
 		prerequisite = { focus = KAZ_focus_new_9 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_10_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_10_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+			add_stability = 0.04
+		}
+		ai_will_do = { factor = 30 }
 	}
 	focus = {
 		id = KAZ_focus_new_11
-		icon = GFX_goal_unknown
-		x = 6
-		y = 1
+		icon = GFX_goal_generic_political_pressure
+		x = 108
+		y = -7
 		prerequisite = { focus = KAZ_focus_start }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_11_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_11_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
 	}
 	focus = {
 		id = KAZ_focus_new_12
-		icon = GFX_goal_unknown
-		x = 35
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 114
 		y = 0
-		cost = 10
+		prerequisite = { focus = KAZ_ext_recovery_07 }
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_12_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_12_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			add_political_power = 75
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_13
-		icon = GFX_goal_unknown
-		x = 16
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 106
 		y = 1
-		prerequisite = { focus = KAZ_focus_new_12 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_12 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_13_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_13_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_14
-		icon = GFX_goal_unknown
-		x = 15
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 102
 		y = 3
-		prerequisite = { }
-		prerequisite = { focus = KAZ_focus_new_15 }
-		prerequisite = { }
-		prerequisite = { focus = KAZ_focus_new_20 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_20 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_14_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_14_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_15
-		icon = GFX_goal_unknown
-		x = 15
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 98
 		y = 2
-		prerequisite = { focus = KAZ_focus_new_13 }
-		cost = 10
-		available = { }
+		cost = 5
+		available = { 881 = { is_owned_by = ROOT is_controlled_by = ROOT } }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_region_c }
+		completion_reward = {
+			KAZ_mine_coal_develop = yes
+			custom_effect_tooltip = KAZ_focus_new_15_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_15_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			881 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_16
-		icon = GFX_goal_unknown
-		x = 17
-		y = 3
-		prerequisite = { focus = KAZ_focus_new_15 }
-		prerequisite = { }
-		prerequisite = { focus = KAZ_focus_new_20 }
-		cost = 10
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 100
+		y = 5
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_ext_industry_09 }
+		prerequisite = { focus = KAZ_ext_industry_01 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_16_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_16_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_17
-		icon = GFX_goal_unknown
-		x = 13
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 142
 		y = 2
-		prerequisite = { }
-		prerequisite = { focus = KAZ_focus_new_13 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_region_s }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_17_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_17_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_18
-		icon = GFX_goal_unknown
-		x = 11
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 93
 		y = 2
-		prerequisite = { focus = KAZ_focus_new_13 }
-		cost = 10
-		available = { }
+		cost = 5
+		available = { 402 = { is_owned_by = ROOT is_controlled_by = ROOT } }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_region_w }
+		completion_reward = {
+			KAZ_mine_chrome_develop = yes
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_19
-		icon = GFX_goal_unknown
-		x = 9
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 91
 		y = 2
-		prerequisite = { focus = KAZ_focus_new_13 }
-		cost = 10
-		available = { }
+		cost = 5
+		available = { 406 = { is_owned_by = ROOT is_controlled_by = ROOT } }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_region_w }
+		completion_reward = {
+			KAZ_mine_emba_develop = yes
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_20
-		icon = GFX_goal_unknown
-		x = 17
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 102
 		y = 2
-		prerequisite = { focus = KAZ_focus_new_13 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_region_c }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_20_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_20_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_21
-		icon = GFX_goal_unknown
-		x = 9
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 91
 		y = 3
-		prerequisite = { focus = KAZ_focus_new_19 }
-		cost = 10
-		available = { }
+		cost = 5
+		available = { 587 = { is_owned_by = ROOT is_controlled_by = ROOT } }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_19 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_21_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_21_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			KAZ_mine_west_develop = yes
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_22
-		icon = GFX_goal_unknown
-		x = 22
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 122
 		y = 1
-		prerequisite = { focus = KAZ_focus_new_12 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_12 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_22_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_22_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_23
-		icon = GFX_goal_unknown
-		x = 21
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 144
 		y = 2
-		prerequisite = { focus = KAZ_focus_new_22 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_region_s }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_23_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_23_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT }  add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_24
-		icon = GFX_goal_unknown
-		x = 19
-		y = 3
-		prerequisite = { focus = KAZ_focus_new_23 }
-		cost = 10
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 91
+		y = 5
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_ext_industry_07 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_24_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_24_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT }  add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_25
-		icon = GFX_goal_unknown
-		x = 21
-		y = 3
-		prerequisite = { focus = KAZ_focus_new_23 }
-		cost = 10
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 91
+		y = 6
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_24 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_25_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_25_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT }  add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_26
-		icon = GFX_goal_unknown
-		x = 23
-		y = 3
-		prerequisite = { focus = KAZ_focus_new_23 }
-		cost = 10
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 119
+		y = 4
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_ext_industry_04 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_26_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_26_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT }  add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_27
-		icon = GFX_goal_unknown
-		x = 21
-		y = 4
-		prerequisite = { focus = KAZ_focus_new_24 }
-		prerequisite = { focus = KAZ_focus_new_25 }
-		prerequisite = { focus = KAZ_focus_new_26 }
-		cost = 10
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 144
+		y = 3
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_23 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_27_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_27_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_28
-		icon = GFX_goal_unknown
-		x = 21
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 144
 		y = 5
-		prerequisite = { focus = KAZ_focus_new_27 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_27 }
+		prerequisite = { focus = KAZ_ext_transport_03 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_28_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_28_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_29
-		icon = GFX_goal_unknown
-		x = 25
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 140
 		y = 2
-		prerequisite = { focus = KAZ_focus_new_22 }
-		cost = 10
-		available = { }
+		cost = 5
+		available = { 586 = { is_owned_by = ROOT is_controlled_by = ROOT } }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_region_s }
+		completion_reward = {
+			586 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+			586 = {  add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_30
-		icon = GFX_goal_unknown
-		x = 25
-		y = 3
-		prerequisite = { focus = KAZ_focus_new_29 }
-		cost = 10
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 96
+		y = 5
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_ext_industry_09 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_31
-		icon = GFX_goal_unknown
-		x = 25
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 140
 		y = 4
-		prerequisite = { focus = KAZ_focus_new_30 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_29 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_31_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_31_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_32
-		icon = GFX_goal_unknown
-		x = 30
+		icon = GFX_goal_generic_army_doctrines
+		x = 63
 		y = 1
 		prerequisite = { focus = KAZ_focus_new_12 }
-		cost = 10
-		available = { }
+		cost = 5
+		available = { OR = { has_war = yes AND = { is_subject_of = SOV SOV = { has_war = yes } } } }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_32_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_32_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			add_war_support = 0.15
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_33
-		icon = GFX_goal_unknown
-		x = 28
+		icon = GFX_goal_generic_army_doctrines
+		x = 61
 		y = 2
 		prerequisite = { focus = KAZ_focus_new_32 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			KAZ_closeout_grant_new_33 = yes
+			custom_effect_tooltip = KAZ_focus_new_33_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_33_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			army_experience = 25
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_34
-		icon = GFX_goal_unknown
-		x = 31
+		icon = GFX_goal_generic_army_doctrines
+		x = 65
 		y = 2
 		prerequisite = { focus = KAZ_focus_new_32 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_34_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_34_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			KAZ_closeout_grant_new_34 = yes
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_35
-		icon = GFX_goal_unknown
-		x = 30
+		icon = GFX_goal_generic_army_doctrines
+		x = 63
 		y = 3
 		prerequisite = { focus = KAZ_focus_new_34 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_35_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_35_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_36
-		icon = GFX_goal_unknown
-		x = 32
+		icon = GFX_goal_generic_army_doctrines
+		x = 65
 		y = 3
 		prerequisite = { focus = KAZ_focus_new_34 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_36_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_36_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			KAZ_closeout_grant_new_36 = yes
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_37
-		icon = GFX_goal_unknown
-		x = 32
+		icon = GFX_goal_generic_army_doctrines
+		x = 65
 		y = 4
 		prerequisite = { focus = KAZ_focus_new_36 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			KAZ_closeout_grant_new_37 = yes
+			custom_effect_tooltip = KAZ_focus_new_37_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_37_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_38
-		icon = GFX_goal_unknown
-		x = 31
-		y = 5
+		icon = GFX_goal_generic_army_doctrines
+		x = 64
+		y = 6
 		prerequisite = { focus = KAZ_focus_new_37 }
 		prerequisite = { focus = KAZ_focus_new_35 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			KAZ_closeout_grant_new_38 = yes
+			custom_effect_tooltip = KAZ_focus_new_38_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_38_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_39
-		icon = GFX_goal_unknown
-		x = 28
+		icon = GFX_goal_generic_army_doctrines
+		x = 61
 		y = 3
 		prerequisite = { focus = KAZ_focus_new_33 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_39_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_39_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			army_experience = 50
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_40
-		icon = GFX_goal_unknown
-		x = 37
-		y = 1
-		prerequisite = { focus = KAZ_focus_new_12 }
-		cost = 10
-		available = { }
-		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 113
+		y = 2
+		prerequisite = { focus = KAZ_region_n }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_40_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_40_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_41
-		icon = GFX_goal_unknown
-		x = 35
-		y = 2
-		prerequisite = { focus = KAZ_focus_new_40 }
-		cost = 10
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 112
+		y = 3
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_40 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_41_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_41_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_42
-		icon = GFX_goal_unknown
-		x = 34
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 114
 		y = 3
-		prerequisite = { focus = KAZ_focus_new_41 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_40 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_42_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_42_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_43
-		icon = GFX_goal_unknown
-		x = 36
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 116
 		y = 3
-		prerequisite = { focus = KAZ_focus_new_41 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_40 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_44
-		icon = GFX_goal_unknown
-		x = 35
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 115
 		y = 4
-		prerequisite = { focus = KAZ_focus_new_42 }
-		prerequisite = { focus = KAZ_focus_new_43 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_42 }
+		prerequisite = { focus = KAZ_focus_new_43 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_45
-		icon = GFX_goal_unknown
-		x = 34
-		y = 5
-		prerequisite = { focus = KAZ_focus_new_44 }
-		cost = 10
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 134
+		y = 2
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_region_s }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_45_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_45_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_46
-		icon = GFX_goal_unknown
-		x = 36
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 113
 		y = 5
-		prerequisite = { focus = KAZ_focus_new_44 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_44 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_46_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_46_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_47
-		icon = GFX_goal_unknown
-		x = 35
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 115
 		y = 6
-		prerequisite = { focus = KAZ_focus_new_45 }
-		prerequisite = { focus = KAZ_focus_new_46 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_46 }
+		prerequisite = { focus = KAZ_focus_new_41 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_47_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_47_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_48
-		icon = GFX_goal_unknown
-		x = 34
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 113
 		y = 7
-		prerequisite = { focus = KAZ_focus_new_47 }
 		mutually_exclusive = { focus = KAZ_focus_new_49 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_47 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_48_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_48_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+			add_stability = -0.05
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_49
-		icon = GFX_goal_unknown
-		x = 36
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 117
 		y = 7
-		prerequisite = { focus = KAZ_focus_new_47 }
 		mutually_exclusive = { focus = KAZ_focus_new_48 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_47 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_49_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_49_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_stability = 0.1
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_50
-		icon = GFX_goal_unknown
-		x = 35
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 115
 		y = 8
-		prerequisite = { focus = KAZ_focus_new_48 focus = KAZ_focus_new_49 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		prerequisite = { focus = KAZ_focus_new_48 focus = KAZ_focus_new_49 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_50_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_50_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
 	}
 	focus = {
 		id = KAZ_focus_new_51
-		icon = GFX_goal_unknown
-		x = 39
-		y = 2
-		prerequisite = { focus = KAZ_focus_new_40 }
-		cost = 10
+		icon = GFX_goal_generic_scientific_exchange
+		x = 92
+		y = -6
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			KAZ_closeout_grant_new_51 = yes
+			custom_effect_tooltip = KAZ_focus_new_51_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_51_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_52
-		icon = GFX_goal_unknown
-		x = 39
-		y = 3
+		icon = GFX_goal_generic_scientific_exchange
+		x = 92
+		y = -5
 		prerequisite = { focus = KAZ_focus_new_51 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			KAZ_closeout_grant_new_52 = yes
+			custom_effect_tooltip = KAZ_focus_new_52_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_52_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_53
-		icon = GFX_goal_unknown
-		x = 40
-		y = 4
+		icon = GFX_goal_generic_scientific_exchange
+		x = 94
+		y = -4
 		prerequisite = { focus = KAZ_focus_new_52 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_53_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_53_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_54
-		icon = GFX_goal_unknown
-		x = 38
-		y = 4
-		prerequisite = { focus = KAZ_focus_new_52 }
-		cost = 10
+		icon = GFX_goal_generic_scientific_exchange
+		x = 88
+		y = -5
+		prerequisite = { focus = KAZ_focus_new_51 }
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_54_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_54_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 12 }
 	}
 	focus = {
 		id = KAZ_focus_new_55
-		icon = GFX_goal_unknown
-		x = 39
-		y = 5
-		prerequisite = { focus = KAZ_focus_new_54 }
+		icon = GFX_goal_generic_scientific_exchange
+		x = 96
+		y = -2
 		prerequisite = { focus = KAZ_focus_new_53 }
-		cost = 10
+		prerequisite = { focus = KAZ_ext_science_01 }
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_55_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_55_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+			add_research_slot = 1
+		}
+		ai_will_do = { factor = 24 }
 	}
 	focus = {
 		id = KAZ_focus_new_56
-		icon = GFX_goal_unknown
-		x = 45
+		icon = GFX_goal_generic_secret_weapon
+		x = 76
 		y = 2
 		prerequisite = { focus = KAZ_focus_new_57 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_56_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_56_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_57
-		icon = GFX_goal_unknown
-		x = 45
+		icon = GFX_goal_generic_secret_weapon
+		x = 80
 		y = 1
 		prerequisite = { focus = KAZ_focus_new_12 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_57_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_57_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_58
-		icon = GFX_goal_unknown
-		x = 43
+		icon = GFX_goal_generic_secret_weapon
+		x = 75
 		y = 3
 		prerequisite = { focus = KAZ_focus_new_56 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_58_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_58_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_59
-		icon = GFX_goal_unknown
-		x = 43
+		icon = GFX_goal_generic_secret_weapon
+		x = 75
 		y = 4
 		prerequisite = { focus = KAZ_focus_new_58 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_59_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_59_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_60
-		icon = GFX_goal_unknown
-		x = 47
+		icon = GFX_goal_generic_secret_weapon
+		x = 83
 		y = 2
 		prerequisite = { focus = KAZ_focus_new_57 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_60_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_60_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_61
-		icon = GFX_goal_unknown
-		x = 47
+		icon = GFX_goal_generic_secret_weapon
+		x = 83
 		y = 3
 		prerequisite = { focus = KAZ_focus_new_60 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_61_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_61_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_62
-		icon = GFX_goal_unknown
-		x = 47
+		icon = GFX_goal_generic_secret_weapon
+		x = 82
 		y = 4
 		prerequisite = { focus = KAZ_focus_new_61 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_62_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_62_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+			add_research_slot = 1
+		}
+		ai_will_do = {
+			factor = 4
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_63
-		icon = GFX_goal_unknown
-		x = 45
+		icon = GFX_goal_generic_secret_weapon
+		x = 77
 		y = 3
 		prerequisite = { focus = KAZ_focus_new_56 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_focus_new_63_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_focus_new_63_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
 	}
 	focus = {
 		id = KAZ_focus_new_64
-		icon = GFX_goal_unknown
-		x = 45
+		icon = GFX_goal_generic_secret_weapon
+		x = 77
 		y = 4
 		prerequisite = { focus = KAZ_focus_new_63 }
-		cost = 10
+		cost = 5
 		available = { }
 		bypass = { }
-		completion_reward = { }
-		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_ext_political_01
+		icon = GFX_goal_generic_political_pressure
+		x = 98
+		y = -5
+		prerequisite = { focus = KAZ_focus_new_2 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_01_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_01_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_02
+		icon = GFX_goal_generic_political_pressure
+		x = 98
+		y = -4
+		prerequisite = { focus = KAZ_ext_political_01 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_02_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_02_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_03
+		icon = GFX_goal_generic_political_pressure
+		x = 100
+		y = -4
+		prerequisite = { focus = KAZ_focus_new_2 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_03_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_03_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_04
+		icon = GFX_goal_generic_political_pressure
+		x = 108
+		y = -6
+		prerequisite = { focus = KAZ_focus_new_11 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_04_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_04_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_05
+		icon = GFX_goal_generic_political_pressure
+		x = 104
+		y = -4
+		prerequisite = { focus = KAZ_focus_new_5 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_05_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_05_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_06
+		icon = GFX_goal_generic_political_pressure
+		x = 104
+		y = -3
+		prerequisite = { focus = KAZ_ext_political_05 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_06_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_06_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_07
+		icon = GFX_goal_generic_political_pressure
+		x = 98
+		y = -3
+		prerequisite = { focus = KAZ_ext_political_02 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_07_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_07_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_08
+		icon = GFX_goal_generic_political_pressure
+		x = 106
+		y = -5
+		prerequisite = { focus = KAZ_focus_new_7 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_08_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_08_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_09
+		icon = GFX_goal_generic_political_pressure
+		x = 106
+		y = -4
+		prerequisite = { focus = KAZ_ext_political_08 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_09_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_09_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_10
+		icon = GFX_goal_generic_political_pressure
+		x = 100
+		y = -3
+		prerequisite = { focus = KAZ_ext_political_03 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_political_10_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_10_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+			add_stability = 0.05
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_11
+		icon = GFX_goal_generic_political_pressure
+		x = 102
+		y = -3
+		prerequisite = { focus = KAZ_focus_new_6 }
+		prerequisite = { focus = KAZ_ext_political_09 }
+		cost = 5
+		completion_reward = {
+			KAZ_closeout_grant_political_11 = yes
+			custom_effect_tooltip = KAZ_ext_political_11_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_11_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_political_12
+		icon = GFX_goal_generic_political_pressure
+		x = 102
+		y = -1
+		prerequisite = { focus = KAZ_ext_political_07 }
+		prerequisite = { focus = KAZ_ext_political_10 }
+		prerequisite = { focus = KAZ_ext_political_06 }
+		prerequisite = { focus = KAZ_ext_political_11 }
+		prerequisite = { focus = KAZ_ext_political_04 }
+		cost = 5
+		completion_reward = {
+			KAZ_closeout_grant_political_12 = yes
+			custom_effect_tooltip = KAZ_ext_political_12_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_political_12_delta } }
+			hidden_effect = { KAZ_refresh_political = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_recovery_01
+		icon = GFX_goal_generic_political_pressure
+		x = 114
+		y = -5
+		prerequisite = { focus = KAZ_focus_new_10 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_recovery_01_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_recovery_01_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+			add_political_power = 50
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = KAZ_ext_recovery_02
+		icon = GFX_goal_generic_political_pressure
+		x = 114
+		y = -4
+		prerequisite = { focus = KAZ_ext_recovery_01 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_recovery_02_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_recovery_02_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+		}
+		ai_will_do = { factor = 30 }
+	}
+	focus = {
+		id = KAZ_ext_recovery_03
+		icon = GFX_goal_generic_political_pressure
+		x = 112
+		y = -3
+		prerequisite = { focus = KAZ_ext_recovery_02 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_recovery_03_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_recovery_03_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_recovery_04
+		icon = GFX_goal_generic_political_pressure
+		x = 116
+		y = -3
+		prerequisite = { focus = KAZ_ext_recovery_02 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_recovery_04_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_recovery_04_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_recovery_05
+		icon = GFX_goal_generic_political_pressure
+		x = 112
+		y = -2
+		prerequisite = { focus = KAZ_ext_recovery_03 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_recovery_05_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_recovery_05_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_recovery_06
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 116
+		y = -2
+		prerequisite = { focus = KAZ_ext_recovery_04 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_recovery_06_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_recovery_06_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_recovery_07
+		icon = GFX_goal_generic_political_pressure
+		x = 114
+		y = -1
+		prerequisite = { focus = KAZ_ext_recovery_05 }
+		prerequisite = { focus = KAZ_ext_recovery_06 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_recovery_07_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_recovery_07_delta } }
+			hidden_effect = { KAZ_refresh_recovery = yes }
+		}
+		ai_will_do = { factor = 6 }
+	}
+	focus = {
+		id = KAZ_ext_industry_01
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 104
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_14 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_01_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_01_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_02
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 98
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_15 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_02_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_02_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_03
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 93
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_18 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_03_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_03_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_04
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 119
+		y = 2
+		cost = 5
+		prerequisite = { focus = KAZ_region_n }
+		available = { 583 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = {
+			KAZ_mine_iron_develop = yes
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_05
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 118
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_ext_industry_04 }
+		available = { 583 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_05_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_05_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			583 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_06
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 93
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_ext_industry_03 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_06_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_06_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_07
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 91
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_21 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_07_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_07_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_08
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 89
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_21 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_08_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_08_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_09
+		icon = GFX_goal_generic_political_pressure
+		x = 98
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_ext_industry_02 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_09_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_09_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_10
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 99
+		y = 6
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_16 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_10_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_10_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_11
+		icon = GFX_goal_generic_army_doctrines
+		x = 99
+		y = 7
+		cost = 5
+		prerequisite = { focus = KAZ_ext_industry_10 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_11_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_11_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_12
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 103
+		y = 5
+		cost = 5
+		prerequisite = { focus = KAZ_ext_industry_01 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_12_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_12_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_13
+		icon = GFX_goal_generic_political_pressure
+		x = 101
+		y = 6
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_16 }
+		completion_reward = {
+			if = { limit = { any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT has_resources_amount = { resource = steel amount > 0 } } } random_owned_controlled_state = { limit = { is_core_of = ROOT has_resources_amount = { resource = steel amount > 0 } } add_resource = { type = steel amount = 24 } } } else = { random_owned_controlled_state = { limit = { is_core_of = ROOT } add_resource = { type = steel amount = 24 } } }
+			if = { limit = { any_owned_state = { is_controlled_by = ROOT is_core_of = ROOT has_resources_amount = { resource = chromium amount > 0 } } } random_owned_controlled_state = { limit = { is_core_of = ROOT has_resources_amount = { resource = chromium amount > 0 } } add_resource = { type = chromium amount = 24 } } } else = { random_owned_controlled_state = { limit = { is_core_of = ROOT } add_resource = { type = chromium amount = 24 } } }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_industry_14
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 101
+		y = 8
+		cost = 5
+		prerequisite = { focus = KAZ_ext_industry_11 }
+		prerequisite = { focus = KAZ_ext_industry_13 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_industry_14_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_industry_14_delta } }
+			hidden_effect = { KAZ_refresh_industry = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_transport_01
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 89
+		y = 5
+		cost = 5
+		prerequisite = { focus = KAZ_ext_industry_07 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_transport_01_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_transport_01_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_transport_02
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 126
+		y = 2
+		cost = 5
+		prerequisite = { focus = KAZ_region_e }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_transport_02_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_transport_02_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_transport_03
+		icon = GFX_goal_generic_air_doctrine
+		x = 142
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_ext_transport_05 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_transport_03_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_transport_03_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_transport_04
+		icon = GFX_goal_generic_political_pressure
+		x = 96
+		y = 6
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_30 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 3 }
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_transport_05
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 142
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_29 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT }  add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_transport_06
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 119
+		y = 5
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_26 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_transport_06_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_transport_06_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_transport_07
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 124
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_ext_transport_02 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_transport_07_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_transport_07_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_transport_08
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 96
+		y = 7
+		cost = 5
+		prerequisite = { focus = KAZ_ext_transport_04 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_transport_09
+		icon = GFX_goal_generic_air_doctrine
+		x = 124
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_ext_transport_07 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_transport_09_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_transport_09_delta } }
+			hidden_effect = { KAZ_refresh_transport = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT }  add_building_construction = { type = air_base level = 4 instant_build = yes } }
+		}
+		ai_will_do = { factor = 8 }
+	}
+	focus = {
+		id = KAZ_ext_military_01
+		icon = GFX_goal_generic_army_doctrines
+		x = 59
+		y = 3
+		prerequisite = { focus = KAZ_focus_new_33 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_01_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_01_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			army_experience = 25
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_02
+		icon = GFX_goal_generic_army_doctrines
+		x = 61
+		y = 4
+		prerequisite = { focus = KAZ_focus_new_39 }
+		prerequisite = { focus = KAZ_ext_military_01 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_02_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_02_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			army_experience = 50
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_03
+		icon = GFX_goal_generic_political_pressure
+		x = 59
+		y = 6
+		prerequisite = { focus = KAZ_ext_military_01 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_03_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_03_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_04
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 70
+		y = 3
+		prerequisite = { focus = KAZ_focus_new_34 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_04_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_04_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_05
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 71
+		y = 4
+		prerequisite = { focus = KAZ_ext_military_04 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_05_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_05_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_06
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 69
+		y = 4
+		prerequisite = { focus = KAZ_ext_military_04 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_06_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_06_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_07
+		icon = GFX_goal_generic_political_pressure
+		x = 69
+		y = 7
+		prerequisite = { focus = KAZ_focus_new_38 }
+		prerequisite = { focus = KAZ_ext_military_03 }
+		prerequisite = { focus = KAZ_ext_military_06 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_07_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_07_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			KAZ_closeout_grant_military_07 = yes
+			add_stability = 0.1
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_08
+		icon = GFX_goal_generic_air_doctrine
+		x = 67
+		y = 3
+		prerequisite = { focus = KAZ_focus_new_34 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_08_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_08_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT }  add_building_construction = { type = anti_air_building level = 4 instant_build = yes } }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_09
+		icon = GFX_goal_generic_army_doctrines
+		x = 67
+		y = 5
+		prerequisite = { focus = KAZ_ext_military_08 }
+		prerequisite = { focus = KAZ_ext_military_06 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_09_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_09_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_10
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 71
+		y = 5
+		prerequisite = { focus = KAZ_ext_military_05 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_10_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_10_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT }  add_building_construction = { type = supply_node level = 1 instant_build = yes } }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_11
+		icon = GFX_goal_generic_army_doctrines
+		x = 61
+		y = 5
+		prerequisite = { focus = KAZ_ext_military_02 }
+		cost = 5
+		completion_reward = {
+			KAZ_closeout_grant_military_11 = yes
+			custom_effect_tooltip = KAZ_ext_military_11_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_11_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_military_12
+		icon = GFX_goal_generic_political_pressure
+		x = 64
+		y = 8
+		prerequisite = { focus = KAZ_ext_military_07 }
+		prerequisite = { focus = KAZ_ext_military_11 }
+		prerequisite = { focus = KAZ_ext_military_09 }
+		prerequisite = { focus = KAZ_ext_military_10 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_military_12_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_military_12_delta } }
+			hidden_effect = { KAZ_refresh_military = yes }
+			add_war_support = 0.1
+		}
+		ai_will_do = {
+			factor = 3
+			modifier = { factor = 10 OR = { has_war = yes overlord = { has_war = yes } } }
+		}
+	}
+	focus = {
+		id = KAZ_ext_agriculture_01
+		icon = GFX_goal_generic_political_pressure
+		x = 138
+		y = 2
+		cost = 5
+		prerequisite = { focus = KAZ_region_s }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_01_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_01_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_02
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 110
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_41 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_02_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_02_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_03
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 110
+		y = 5
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_02 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_03_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_03_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_04
+		icon = GFX_goal_generic_political_pressure
+		x = 138
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_01 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_04_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_04_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_05
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 134
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_45 }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_06
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 113
+		y = 9
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_50 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_06_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_06_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_07
+		icon = GFX_goal_generic_political_pressure
+		x = 117
+		y = 9
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_50 }
+		completion_reward = {
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_08
+		icon = GFX_goal_generic_political_pressure
+		x = 138
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_04 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_08_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_08_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_09
+		icon = GFX_goal_generic_political_pressure
+		x = 115
+		y = 10
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_06 }
+		prerequisite = { focus = KAZ_ext_agriculture_07 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_09_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_09_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_10
+		icon = GFX_goal_generic_political_pressure
+		x = 136
+		y = 5
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_05 }
+		prerequisite = { focus = KAZ_ext_agriculture_08 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_10_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_10_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_11
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 136
+		y = 6
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_10 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_11_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_11_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_agriculture_12
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 132
+		y = 5
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_05 }
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_agriculture_12_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_agriculture_12_delta } }
+			hidden_effect = { KAZ_refresh_agriculture = yes }
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ext_science_01
+		icon = GFX_goal_generic_political_pressure
+		x = 92
+		y = -4
+		prerequisite = { focus = KAZ_focus_new_52 }
+		cost = 5
+		completion_reward = {
+			KAZ_closeout_grant_science_01 = yes
+			custom_effect_tooltip = KAZ_ext_science_01_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_01_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_02
+		icon = GFX_goal_generic_political_pressure
+		x = 92
+		y = -2
+		prerequisite = { focus = KAZ_ext_science_01 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_02_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_02_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_03
+		icon = GFX_goal_generic_political_pressure
+		x = 86
+		y = -5
+		prerequisite = { focus = KAZ_focus_new_51 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_03_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_03_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_04
+		icon = GFX_goal_generic_political_pressure
+		x = 86
+		y = -4
+		prerequisite = { focus = KAZ_ext_science_03 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_04_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_04_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_05
+		icon = GFX_goal_generic_political_pressure
+		x = 88
+		y = -4
+		prerequisite = { focus = KAZ_focus_new_54 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_05_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_05_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+			add_stability = 0.05
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_06
+		icon = GFX_goal_generic_political_pressure
+		x = 88
+		y = -3
+		prerequisite = { focus = KAZ_ext_science_05 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_06_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_06_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+			add_stability = 0.03
+			add_war_support = 0.05
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_07
+		icon = GFX_goal_generic_political_pressure
+		x = 86
+		y = -3
+		prerequisite = { focus = KAZ_ext_science_04 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_07_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_07_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_08
+		icon = GFX_goal_generic_political_pressure
+		x = 94
+		y = -3
+		prerequisite = { focus = KAZ_focus_new_53 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_08_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_08_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_09
+		icon = GFX_goal_generic_political_pressure
+		x = 90
+		y = -4
+		prerequisite = { focus = KAZ_focus_new_54 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_09_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_09_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_10
+		icon = GFX_goal_generic_political_pressure
+		x = 94
+		y = -2
+		prerequisite = { focus = KAZ_ext_science_08 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_10_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_10_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+		}
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_ext_science_11
+		icon = GFX_goal_generic_political_pressure
+		x = 90
+		y = -1
+		prerequisite = { focus = KAZ_focus_new_55 }
+		prerequisite = { focus = KAZ_ext_science_02 }
+		prerequisite = { focus = KAZ_ext_science_06 }
+		prerequisite = { focus = KAZ_ext_science_07 }
+		prerequisite = { focus = KAZ_ext_science_09 }
+		prerequisite = { focus = KAZ_ext_science_10 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_science_11_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_science_11_delta } }
+			hidden_effect = { KAZ_refresh_science = yes }
+			add_research_slot = 1
+		}
+		ai_will_do = { factor = 24 }
+	}
+	focus = {
+		id = KAZ_ext_space_01
+		icon = GFX_goal_generic_political_pressure
+		x = 76
+		y = 5
+		prerequisite = { focus = KAZ_focus_new_59 }
+		prerequisite = { focus = KAZ_focus_new_64 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_space_01_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_space_01_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_ext_space_02
+		icon = GFX_goal_generic_political_pressure
+		x = 74
+		y = 6
+		prerequisite = { focus = KAZ_focus_new_58 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_space_02_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_space_02_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_ext_space_03
+		icon = GFX_goal_generic_political_pressure
+		x = 79
+		y = 4
+		prerequisite = { focus = KAZ_focus_new_63 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_space_03_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_space_03_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_ext_space_04
+		icon = GFX_goal_generic_air_doctrine
+		x = 84
+		y = 4
+		prerequisite = { focus = KAZ_focus_new_61 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_space_04_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_space_04_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_ext_space_05
+		icon = GFX_goal_generic_air_doctrine
+		x = 83
+		y = 5
+		prerequisite = { focus = KAZ_ext_space_04 }
+		prerequisite = { focus = KAZ_focus_new_62 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_space_05_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_space_05_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_ext_space_06
+		icon = GFX_goal_generic_political_pressure
+		x = 83
+		y = 6
+		prerequisite = { focus = KAZ_ext_space_05 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_space_06_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_space_06_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_ext_space_07
+		icon = GFX_goal_generic_political_pressure
+		x = 78
+		y = 6
+		prerequisite = { focus = KAZ_ext_space_03 }
+		cost = 5
+		completion_reward = {
+			random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_stability = 0.05
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_ext_space_08
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 76
+		y = 8
+		prerequisite = { focus = KAZ_ext_space_01 }
+		prerequisite = { focus = KAZ_ext_space_02 }
+		prerequisite = { focus = KAZ_ext_space_06 }
+		prerequisite = { focus = KAZ_ext_space_07 }
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = KAZ_ext_space_08_append
+			effect_tooltip = { add_dynamic_modifier = { modifier = KAZ_ext_space_08_delta } }
+			hidden_effect = { KAZ_refresh_space = yes }
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = { factor = 4 date > 1945.1.1 }
+		}
+	}
+	focus = {
+		id = KAZ_region_w
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 91
+		y = 1
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_12 }
+		available = { 406 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { 406 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_c
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 100
+		y = 1
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_12 }
+		available = { 881 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { 881 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_n
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 114
+		y = 1
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_12 }
+		available = { 590 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { 590 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_e
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 126
+		y = 1
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_12 }
+		available = { 589 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { 589 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_s
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 138
+		y = 1
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_12 }
+		available = { 586 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { 586 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_caspian_fish
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 89
+		y = 6
+		cost = 5
+		prerequisite = { focus = KAZ_ext_transport_01 }
+		available = { 406 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { 406 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_balkhash_fish
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 102
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_14 }
+		completion_reward = { random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_ust_zinc
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 124
+		y = 2
+		cost = 5
+		prerequisite = { focus = KAZ_region_e }
+		completion_reward = { random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_ust_hydro
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 126
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_ext_transport_02 }
+		available = { 589 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { custom_effect_tooltip = KAZ_hydro_conditional_tt
+            if = {
+                limit = { 589 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+                589 = {
+                    add_extra_state_shared_building_slots = 2
+                    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                    if = {
+                        limit = { has_building = { type = dam level > 0 } }
+                        add_extra_state_shared_building_slots = 4
+                        add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+                    }
+                    else = { add_building_construction = { type = dam level = 1 instant_build = yes } }
+                    
+                    add_dynamic_modifier = { modifier = KAZ_east_hydro_1 }
+                }
+            } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_bukhtarma
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 126
+		y = 4
+		cost = 5
+		prerequisite = { focus = KAZ_region_ust_hydro }
+		available = { 589 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { custom_effect_tooltip = KAZ_hydro_conditional_tt
+            if = {
+                limit = { 589 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+                589 = {
+                    add_extra_state_shared_building_slots = 3
+                    add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                    if = {
+                        limit = { has_building = { type = dam level > 0 } }
+                        add_extra_state_shared_building_slots = 4
+                        add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+                    }
+                    else = { add_building_construction = { type = dam level = 1 instant_build = yes } }
+                    remove_dynamic_modifier = { modifier = KAZ_east_hydro_1 }
+                    add_dynamic_modifier = { modifier = KAZ_east_hydro_2 }
+                }
+            } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_aral_fish
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 130
+		y = 5
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_05 }
+		available = { 404 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { 404 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_region_cotton
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 134
+		y = 5
+		cost = 5
+		prerequisite = { focus = KAZ_ext_agriculture_05 }
+		available = { 586 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { 586 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+		ai_will_do = { factor = 12 }
+	}
+	focus = {
+		id = KAZ_geology_institute
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 108
+		y = 1
+		cost = 5
+		prerequisite = { focus = KAZ_focus_new_12 }
+		available = {  }
+		completion_reward = { add_dynamic_modifier = { modifier = KAZ_geology_stage1 } }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_mining_engineers
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 108
+		y = 2
+		cost = 5
+		prerequisite = { focus = KAZ_geology_institute }
+		available = {  }
+		completion_reward = { remove_dynamic_modifier = { modifier = KAZ_geology_stage1 } add_dynamic_modifier = { modifier = KAZ_geology_stage2 } }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_geological_survey
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 108
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_mining_engineers }
+		available = {  }
+		completion_reward = { remove_dynamic_modifier = { modifier = KAZ_geology_stage2 } add_dynamic_modifier = { modifier = KAZ_geology_stage3 } }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_request_soviet_geologists
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 106
+		y = 2
+		cost = 5
+		prerequisite = { focus = KAZ_geology_institute }
+		available = { is_subject_of = SOV OR = { has_autonomy_state = autonomy_union_direct has_autonomy_state = autonomy_union_republic has_autonomy_state = autonomy_union_league } }
+		completion_reward = { KAZ_request_geologists = yes }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_ekibastuz_coal
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 128
+		y = 2
+		cost = 5
+		prerequisite = { focus = KAZ_region_e }
+		available = { 882 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { KAZ_mine_ekib_develop = yes }
+		ai_will_do = { factor = 10 }
+	}
+	focus = {
+		id = KAZ_iron_complex
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 120
+		y = 3
+		cost = 5
+		prerequisite = { focus = KAZ_ext_industry_04 }
+		available = { 583 = { is_owned_by = ROOT is_controlled_by = ROOT } }
+		completion_reward = { KAZ_mine_iron2_develop = yes }
+		ai_will_do = { factor = 10 }
 	}
 }

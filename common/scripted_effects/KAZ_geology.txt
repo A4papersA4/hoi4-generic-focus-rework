@@ -1,0 +1,116 @@
+KAZ_mine_emba_develop = {
+ if = { limit = { 406 = { is_owned_by = ROOT is_controlled_by = ROOT } NOT = { has_country_flag = KAZ_mine_emba } }
+ random_list = {
+ 20 = { modifier = { factor = 0.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = oil amount = 24 state = 406 } }
+ 40 = { add_resource = { type = oil amount = 32 state = 406 } }
+ 25 = { modifier = { factor = 1.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = oil amount = 48 state = 406 } }
+ 10 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 2 KAZ_has_soviet_geologists = yes } add_resource = { type = oil amount = 64 state = 406 } }
+ 5 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 3 KAZ_has_soviet_geologists = yes } add_resource = { type = oil amount = 96 state = 406 } }
+}
+ 406 = { add_dynamic_modifier = { modifier = KAZ_mining_emba scope = KAZ } }
+ hidden_effect = { set_country_flag = KAZ_mine_emba }
+ }
+}
+KAZ_mine_west_develop = {
+ if = { limit = { 587 = { is_owned_by = ROOT is_controlled_by = ROOT } NOT = { has_country_flag = KAZ_mine_west } }
+ random_list = {
+ 20 = { modifier = { factor = 0.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = oil amount = 16 state = 587 } }
+ 40 = { add_resource = { type = oil amount = 24 state = 587 } }
+ 25 = { modifier = { factor = 1.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = oil amount = 32 state = 587 } }
+ 10 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 2 KAZ_has_soviet_geologists = yes } add_resource = { type = oil amount = 48 state = 587 } }
+ 5 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 3 KAZ_has_soviet_geologists = yes } add_resource = { type = oil amount = 80 state = 587 } }
+}
+ 587 = { add_dynamic_modifier = { modifier = KAZ_mining_west scope = KAZ } }
+ hidden_effect = { set_country_flag = KAZ_mine_west }
+ }
+}
+KAZ_mine_chrome_develop = {
+ if = { limit = { 402 = { is_owned_by = ROOT is_controlled_by = ROOT } NOT = { has_country_flag = KAZ_mine_chrome } }
+ random_list = {
+ 20 = { modifier = { factor = 0.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = chromium amount = 36 state = 402 } }
+ 40 = { add_resource = { type = chromium amount = 48 state = 402 } }
+ 25 = { modifier = { factor = 1.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = chromium amount = 64 state = 402 } }
+ 10 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 2 KAZ_has_soviet_geologists = yes } add_resource = { type = chromium amount = 96 state = 402 } }
+ 5 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 3 KAZ_has_soviet_geologists = yes } add_resource = { type = chromium amount = 144 state = 402 } }
+}
+ 402 = { add_dynamic_modifier = { modifier = KAZ_mining_chrome scope = KAZ } }
+ hidden_effect = { set_country_flag = KAZ_mine_chrome }
+ }
+}
+KAZ_mine_iron_develop = {
+ if = { limit = { 583 = { is_owned_by = ROOT is_controlled_by = ROOT } NOT = { has_country_flag = KAZ_mine_iron } }
+ random_list = {
+ 20 = { modifier = { factor = 0.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = steel amount = 32 state = 583 } }
+ 40 = { add_resource = { type = steel amount = 48 state = 583 } }
+ 25 = { modifier = { factor = 1.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = steel amount = 64 state = 583 } }
+ 10 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 2 KAZ_has_soviet_geologists = yes } add_resource = { type = steel amount = 96 state = 583 } }
+ 5 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 3 KAZ_has_soviet_geologists = yes } add_resource = { type = steel amount = 128 state = 583 } }
+}
+ 583 = { add_dynamic_modifier = { modifier = KAZ_mining_iron scope = KAZ } }
+ hidden_effect = { set_country_flag = KAZ_mine_iron }
+ }
+}
+KAZ_mine_coal_develop = {
+ if = { limit = { 881 = { is_owned_by = ROOT is_controlled_by = ROOT } NOT = { has_country_flag = KAZ_mine_coal } }
+ random_list = {
+ 20 = { modifier = { factor = 0.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = coal amount = 32 state = 881 } }
+ 40 = { add_resource = { type = coal amount = 48 state = 881 } }
+ 25 = { modifier = { factor = 1.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = coal amount = 72 state = 881 } }
+ 10 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 2 KAZ_has_soviet_geologists = yes } add_resource = { type = coal amount = 96 state = 881 } }
+ 5 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 3 KAZ_has_soviet_geologists = yes } add_resource = { type = coal amount = 144 state = 881 } }
+}
+ 881 = { add_dynamic_modifier = { modifier = KAZ_mining_coal scope = KAZ } }
+ hidden_effect = { set_country_flag = KAZ_mine_coal }
+ }
+}
+KAZ_mine_ekib_develop = {
+ if = { limit = { 882 = { is_owned_by = ROOT is_controlled_by = ROOT } NOT = { has_country_flag = KAZ_mine_ekib } }
+ random_list = {
+ 20 = { modifier = { factor = 0.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = coal amount = 24 state = 882 } }
+ 40 = { add_resource = { type = coal amount = 40 state = 882 } }
+ 25 = { modifier = { factor = 1.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = coal amount = 64 state = 882 } }
+ 10 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 2 KAZ_has_soviet_geologists = yes } add_resource = { type = coal amount = 96 state = 882 } }
+ 5 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 3 KAZ_has_soviet_geologists = yes } add_resource = { type = coal amount = 160 state = 882 } }
+}
+ 882 = { add_dynamic_modifier = { modifier = KAZ_mining_ekib scope = KAZ } }
+ hidden_effect = { set_country_flag = KAZ_mine_ekib }
+ }
+}
+KAZ_mine_iron2_develop = {
+ if = { limit = { 583 = { is_owned_by = ROOT is_controlled_by = ROOT } NOT = { has_country_flag = KAZ_mine_iron2 } }
+ random_list = {
+ 20 = { modifier = { factor = 0.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = steel amount = 24 state = 583 } }
+ 40 = { add_resource = { type = steel amount = 32 state = 583 } }
+ 25 = { modifier = { factor = 1.5 has_completed_focus = KAZ_geological_survey } add_resource = { type = steel amount = 48 state = 583 } }
+ 10 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 2 KAZ_has_soviet_geologists = yes } add_resource = { type = steel amount = 64 state = 583 } }
+ 5 = { modifier = { factor = 2 has_completed_focus = KAZ_geological_survey } modifier = { factor = 3 KAZ_has_soviet_geologists = yes } add_resource = { type = steel amount = 96 state = 583 } }
+}
+ 583 = { remove_dynamic_modifier = { modifier = KAZ_mining_iron scope = KAZ } add_dynamic_modifier = { modifier = KAZ_mining_iron2 scope = KAZ } }
+ hidden_effect = { set_country_flag = KAZ_mine_iron2 }
+ }
+}
+KAZ_request_geologists = {
+ if = { limit = { KAZ_can_receive_soviet_geologists = yes NOT = { has_country_flag = KAZ_geologists_pending } NOT = { has_country_flag = KAZ_geologists_cooldown } }
+  custom_effect_tooltip = KAZ_geologists_request_tt
+  hidden_effect = { set_country_flag = KAZ_geologists_pending SOV = { country_event = { id = kaz_geology.1 days = 3 } } }
+ }
+}
+
+KAZ_grant_soviet_geologists = {
+    clr_country_flag = KAZ_geologists_pending
+    clr_country_flag = KAZ_geologists_retry_allowed
+    set_country_flag = KAZ_soviet_geologists
+    if = {
+        limit = { NOT = { has_idea = KAZ_soviet_geologists_idea } }
+        add_ideas = KAZ_soviet_geologists_idea
+    }
+}
+
+KAZ_cancel_geologists_request = {
+    clr_country_flag = KAZ_geologists_pending
+    if = {
+        limit = { KAZ_has_soviet_geologists = no }
+        set_country_flag = KAZ_geologists_retry_allowed
+        country_event = { id = kaz_geology.4 }
+    }
+}

@@ -1,0 +1,21 @@
+KAZ_has_soviet_geologists = {
+	OR = {
+		has_country_flag = KAZ_soviet_geologists
+		has_idea = KAZ_soviet_geologists_idea
+	}
+}
+
+KAZ_can_receive_soviet_geologists = {
+	is_subject_of = SOV
+	OR = {
+		has_autonomy_state = autonomy_union_direct
+		has_autonomy_state = autonomy_union_republic
+		has_autonomy_state = autonomy_union_league
+	}
+	KAZ_has_soviet_geologists = no
+}
+
+KAZ_has_valid_geologists_request = {
+	has_country_flag = KAZ_geologists_pending
+	KAZ_can_receive_soviet_geologists = yes
+}
