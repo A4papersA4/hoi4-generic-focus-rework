@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 $RepoRoot = Split-Path -Parent $PSScriptRoot
 $GameRoot = 'E:\SteamLibrary\steamapps\common\Hearts of Iron IV'
-$UserGameRoot = 'C:\Users\Administrator\Documents\Paradox Interactive\Hearts of Iron IV'
-$DeployRoot = Join-Path $UserGameRoot 'mod\common_country_change'
+$UserGameRoot = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Paradox Interactive\Hearts of Iron IV'
+$SteamStageRoot = Join-Path $UserGameRoot 'ccc-steam-staging\common_country_change'
 $PayloadDirectories = @('common', 'events', 'gfx', 'history', 'interface', 'localisation')
 $PayloadFiles = @('descriptor.mod', 'thumbnail.png')
 $ScratchExtensions = @('.bak', '.orig', '.tmp', '.old', '.log', '.rej', '.swp', '.py', '.ps1', '.pyc')

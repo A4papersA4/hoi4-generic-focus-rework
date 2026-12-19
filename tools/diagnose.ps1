@@ -7,7 +7,6 @@ $log = Get-Item -LiteralPath $LogPath
 $report = New-ReportPath 'diagnose'
 $scripts = @{}
 $symbols = @{}
-$deployStatus = @{}
 $pathPattern = [regex]'(?i)(?<![\w./\\-])(?:common|events|history|interface|localisation)[\\/][^:"''\r\n]+?\.(?:txt|gui|gfx|asset|yml)\b'
 $linePattern = [regex]'(?i)(?:near\s+)?line\s*:?\s*(\d+)'
 foreach ($entry in Get-PayloadEntries $RepoRoot) {
@@ -29,7 +28,7 @@ $unresolved = 0
 $number = 0
 $output = New-Object 'System.Collections.Generic.List[string]'
 $output.Add("日志 $($log.FullName) | 修改时间 $($log.LastWriteTime) | 起始偏移 $AfterLine")
-$output.Add('路径命中表示仓库存在同名文件。运行版本和归因需结合部署状态与日志时间核对。')
+$output.Add('路径命中表示当前工作树存在同名文件。若文件在本次启动后变动，行号可能偏移。')
 $stream = [IO.File]::Open($log.FullName, 'Open', 'Read', 'ReadWrite,Delete')
 try {
     $reader = New-Object IO.StreamReader($stream, $Utf8, $true)
@@ -44,15 +43,7 @@ try {
                 $sourceLine = 0
                 $lineMatch = $linePattern.Match($message)
                 if ($lineMatch.Success) { [void][int]::TryParse($lineMatch.Groups[1].Value, [ref]$sourceLine) }
-                if (!$deployStatus.ContainsKey($path)) {
-                    $deployed = Join-Path $DeployRoot $path
-                    $deployStatus[$path] = '部署文件缺失'
-                    if (Test-Path -LiteralPath $deployed -PathType Leaf) {
-                        $deployStatus[$path] = if ((Get-FileHash -LiteralPath $deployed).Hash -eq
-                            (Get-FileHash -LiteralPath (Join-Path $RepoRoot $path)).Hash) { '当前部署 SHA256 一致' } else { '当前部署 SHA256 不一致' }
-                    }
-                }
-                $hints.Add(('{0}:{1} [{2}]' -f $path, $sourceLine, $deployStatus[$path]))
+                $hints.Add(('{0}:{1}' -f $path, $sourceLine))
                 if ($sourceLine -ge 1 -and $sourceLine -le $scripts[$path].Count) {
                     $hints.Add('    ' + $scripts[$path][$sourceLine - 1].Trim())
                 }

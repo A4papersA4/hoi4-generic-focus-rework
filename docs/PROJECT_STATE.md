@@ -64,3 +64,9 @@
 按文件同步使用 `tools/sync.ps1 -Files $paths`，其中 `$paths` 为仓库相对路径数组。预演先加 `-WhatIf`。工具同时扫描工作树及拼合后的实际部署内容，报告全量诊断，所选文件相关错误阻断发布。已存在的选定文件先存入 `previous`，逐文件原子替换，新增文件随回滚移出目标。同步日志列出备份事务路径。
 
 报告保存在 `__logs`。部署清单包含 `common`、`events`、`gfx`、`history`、`interface`、`localisation`、`descriptor.mod` 与 `thumbnail.png`，包含工作树中新建的运行文件。实际发布需要写入 MOD 目录及其父目录，并在 HOI4 用户目录下创建 `ccc-sync-backups`。旧部署保存在该目录的事务子目录 `previous` 中。若进程被强制终止或系统中断，按事务日志核对目标、`previous` 和 `stage` 后恢复。
+
+## 本机单一开发源
+
+- 启动器数据库与游戏用户目录的启用项均指向仓库。运行中的 HOI4 1.20.2.1 读取了工作树独有的简体中文标记，包括对 KAZ_focus_start 的复测，证据存于本次备份目录的 live-probe.log 和 exact-key-probe.log。临时本地化修改均已恢复。历史界面未显示 TEST 的具体原因未能复现。
+- PatchEngine 和 HOI4 MOD Editor 工作区使用工作树。tools/validate.ps1 检查工作树，tools/diagnose.ps1 按工作树定位。旧目录保留。Steam 使用显式 -SteamStage 生成独立暂存，保留原 Workshop ID。
+- PatchEngine 在隔离样本通过预演、写入、SHA256 核对和重复预演。Steam 暂存的 303 个文件已独立比对 SHA256，隔离样本也通过了注入失败的回滚测试。完整静态检查仍有 39 个错误、948 个警告，所以本次显式允许生成带诊断的暂存。未上传 Workshop。

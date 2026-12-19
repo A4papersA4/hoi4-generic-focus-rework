@@ -1,8 +1,17 @@
 ﻿[CmdletBinding(SupportsShouldProcess, ConfirmImpact = 'High')]
-param([switch]$Prune, [switch]$WarningsAsErrors, [string]$TestDeployment, [string[]]$Files)
+param([switch]$SteamStage, [switch]$AllowValidationErrors, [switch]$Prune, [switch]$WarningsAsErrors, [string]$TestDeployment, [string[]]$Files)
 
 . (Join-Path $PSScriptRoot 'common.ps1')
-$destination = $DeployRoot
+if ($AllowValidationErrors -and (!$SteamStage -or $WarningsAsErrors)) {
+    throw '-AllowValidationErrors 仅适用于 Steam 暂存，且不能与 -WarningsAsErrors 同用。'
+}
+if (!$SteamStage -and !$TestDeployment) {
+    if ($Prune -or $Files.Count -or $WarningsAsErrors) { throw '日常开发直接使用工作树。请用 validate.ps1 检查，或明确指定 -SteamStage 准备发布。' }
+    Write-Host 'HOI4 直接读取 Git 工作树。Steam 发布暂存请明确指定 -SteamStage。'
+    return
+}
+if ($SteamStage -and $TestDeployment) { throw '-SteamStage 与 -TestDeployment 必须分别使用。' }
+$destination = $SteamStageRoot
 $backupRoot = Join-Path $UserGameRoot 'ccc-sync-backups'
 if ($TestDeployment) {
     if ($TestDeployment -notmatch '^test-[a-zA-Z0-9-]+$') { throw '测试目录名称必须匹配 test-*，且只使用 ASCII 字母、数字和连字符。' }
@@ -83,7 +92,8 @@ $validator = Join-Path $PSScriptRoot 'validate.ps1'
 & $validator -ScopeFiles $Files -WarningsAsErrors:$WarningsAsErrors
 if ($LASTEXITCODE -ne 0) {
     Record "静态检查失败，退出码 $LASTEXITCODE。"
-    exit 1
+    if (!$AllowValidationErrors -or $LASTEXITCODE -ne 1) { exit 1 }
+    Write-Warning 'Steam 暂存保留上述静态诊断。请在上传前审核完整报告。'
 }
 if ($extra.Count -and !$Prune) {
     Record '存在仅目标文件，已停止。'
@@ -103,6 +113,7 @@ $newMoved = $false
 $attempted = New-Object 'System.Collections.Generic.List[string]'
 try {
     [void][IO.Directory]::CreateDirectory($stage)
+    [void][IO.Directory]::CreateDirectory((Split-Path -Parent $destination))
     Record "事务目录 $operation"
     foreach ($entry in $entries) {
         $copy = Join-Path $stage $entry.Name
@@ -112,7 +123,7 @@ try {
     Assert-Manifest $source (Get-TreeManifest $stage) '暂存'
     if ($Files.Count) {
         & $validator -PayloadRoot $stage -ScopeFiles $Files -WarningsAsErrors:$WarningsAsErrors
-        if ($LASTEXITCODE -ne 0) { throw '暂存部署的静态检查未通过。' }
+        if ($LASTEXITCODE -ne 0 -and (!$AllowValidationErrors -or $LASTEXITCODE -ne 1)) { throw '暂存部署的静态检查未通过。' }
         $currentSource = @(Get-PayloadEntries $RepoRoot | Where-Object { $selected.ContainsKey($_.Name) })
         Assert-Manifest $selectedSource (Get-Manifest $currentSource) '所选源文件在预检后发生变化'
     } else {

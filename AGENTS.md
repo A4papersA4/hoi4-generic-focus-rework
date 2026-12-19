@@ -11,6 +11,6 @@
 ## 本地开发
 
 - 使用中文交流，先读 [当前状态](docs/PROJECT_STATE.md)、[设计规范](docs/DESIGN_RULES.md) 和相关模块文档，再确认 Git 状态与实际源码。以当前 Git 工作树为唯一源码，修改前辨认已有的未提交内容。
-- 游戏 MOD 部署目录为 `C:\Users\Administrator\Documents\Paradox Interactive\Hearts of Iron IV\mod\common_country_change`，原版目录为 `E:\SteamLibrary\steamapps\common\Hearts of Iron IV`。原版只读，部署单向进行。遵守沙箱权限，不启动本地桥接服务。
-- 修改玩法文件后运行 `tools\sync.ps1`，由它完成静态检查、差异记录、确认、备份、同步、SHA256 校验和异常回滚。先查看预演或同步报告再确认覆盖。仅目标文件须逐项核对后才使用 `-Prune`，旧部署随备份保留。
-- 普通编辑和同步不要求关闭游戏或启动器。实际生效及运行验证按引擎加载行为安排，使用 `tools\diagnose.ps1` 检查新生成的日志。每阶段更新 docs，分别记录静态检查、用户实测和待验证项。
+- 本机 HOI4 外部描述符直接指向 Git 工作树。Codex、PatchEngine 和手动编辑均使用该目录，旧 MOD 目录作为历史副本保留。原版目录为 E:\SteamLibrary\steamapps\common\Hearts of Iron IV，保持只读。
+- 修改后对相关文件运行 tools/validate.ps1。日常开发无需同步。Steam 发布使用 tools/sync.ps1 -SteamStage -WhatIf 预演，确认后生成独立的发布暂存。发布暂存提供备份、校验及异常回滚。
+- 普通编辑无需关闭游戏或启动器。按游戏加载行为安排测试，使用 tools/diagnose.ps1 检查新日志。每阶段更新 docs，分别记录静态检查、用户实测和待验证项。

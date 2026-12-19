@@ -28,15 +28,14 @@
 
 ### 手动安装
 
-1. 克隆到 **名为 `common_country_change` 的目录**。仓库名和 mod 目录名不一样，
-   **必须显式指定目标目录**，否则启动器对不上 `path`：
+1. 克隆仓库或解压 ZIP 到选定目录。以下命令以游戏 MOD 文件夹作为安装位置。
 
    ```
    cd "文档\Paradox Interactive\Hearts of Iron IV\mod"
    git clone https://github.com/A4papersA4/hoi4-generic-focus-rework.git common_country_change
    ```
 
-   或下载 ZIP 解压后，把文件夹**重命名**为 `common_country_change`。
+   也可以在 GitHub 工作目录开发，并把下方描述符的绝对路径指向该目录。
 2. 在 **上一层目录** `mod\` 下放一份 `common_country_change.mod`：
 
    ```
@@ -47,7 +46,13 @@
    ```
 3. 启动器里勾选本 mod，**完整重启游戏**（`common/` 改动不吃 `reload`）。
 
-> 本仓库自带的 `descriptor.mod` 里 `path` 是作者本机路径，换机器后必须改成你自己的。
+外部描述符中的 path 决定内容目录。仓库内的 descriptor.mod 保留 Steam 发布元数据。
+
+### Steam 发布暂存
+
+运行 `tools/sync.ps1 -SteamStage -WhatIf` 查看预演。确认后再次运行并确认，内容会写入 HOI4 用户数据目录下的 `ccc-steam-staging/common_country_change`。用该目录作为 Steam Workshop 上传内容，保留 `descriptor.mod` 中的既有 Workshop ID。日常开发的启用描述符继续使用工作树。
+
+完整静态诊断有错误时会停止。已审核这些错误并需要准备暂存时，可以显式加 `-AllowValidationErrors`。日志仍保留完整诊断，暂存工具不会上传 Workshop。
 
 ## 兼容性
 
