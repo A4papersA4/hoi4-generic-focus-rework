@@ -153,7 +153,7 @@
  UKR_kharkiv_polytechnic:0 "Kharkiv Polytechnic"
  UKR_dnipro_polytechnic:0 "Dnipro Polytechnic"
  UKR_socialist_science:0 "Socialist Science"
- UKR_Malyshev_Plant:0 "Malyshev Plant"
+ # Malyshev Plant name is maintained in the MIO localisation file.
  UKR_south_ukraine_development:0 ""
  UKR_west_ukraine_development:0 ""
  UKR_east_ukraine_development:0 ""

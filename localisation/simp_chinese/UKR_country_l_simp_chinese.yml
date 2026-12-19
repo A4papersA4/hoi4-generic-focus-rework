@@ -164,7 +164,7 @@
  UKR_kharkiv_polytechnic:0 "哈尔科夫工学院"
  UKR_dnipro_polytechnic:0 "第聂伯工学院"
  UKR_socialist_science:0 "社会主义科学"
- UKR_Malyshev_Plant:0 "哈尔科夫马雷舍夫工厂"
+ # Malyshev Plant name is maintained in the MIO localisation file.
  UKR_south_ukraine_development:0 "南乌克兰开发"
  UKR_west_ukraine_development:0 "西乌克兰开发"
  UKR_east_ukraine_development:0 "东乌克兰开发"

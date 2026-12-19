@@ -42,7 +42,7 @@
  TSF_focus:0 "外高加索"
  generic_focus_new_47:0 "占位符"
  KAZ_focus:0 "哈萨克斯坦"
- KAZ_focus_new_text:0 "苏联人民委员会批准把原居乌克兰苏维埃共和国边境地区的波兰族和德裔家庭迁往当时的卡拉干达州"
+ # KAZ migration tooltip is maintained in KAZ_l_simp_chinese.yml.
  generic_jihuajingji:0 "计划经济"
  generic_jihuajingji_desc:0 "计划经济将会被实施"
  UKR_jitihua_idea:0 "集体化"
