@@ -49,7 +49,7 @@ autonomy_state = {
 	}
 
 	can_take_level = { }
-	can_lose_level = { }
+	can_lose_level = { NOT = { union_autonomy_protected = yes } }
 }
 
 autonomy_state = {
@@ -100,7 +100,7 @@ autonomy_state = {
 	}
 
 	can_take_level = { }
-	can_lose_level = { }
+	can_lose_level = { NOT = { union_autonomy_protected = yes } }
 }
 
 autonomy_state = {
@@ -151,5 +151,5 @@ autonomy_state = {
 	}
 
 	can_take_level = { }
-	can_lose_level = { }
+	can_lose_level = { NOT = { union_autonomy_protected = yes } }
 }

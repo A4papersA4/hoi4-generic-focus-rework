@@ -1,0 +1,19 @@
+on_actions = {
+ on_daily = {
+  effect = {
+   if = {
+    limit = { OR = {
+     original_tag = UKR
+     original_tag = BLR
+     original_tag = TSF
+     original_tag = KAZ
+     original_tag = TMS
+     original_tag = UZB
+     original_tag = TAJ
+     original_tag = KYR
+    } }
+    union_autonomy_tick = yes
+   }
+  }
+ }
+}

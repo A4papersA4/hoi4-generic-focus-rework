@@ -1,0 +1,7 @@
+﻿l_english:
+ union_autonomy_management:0 "Union Republic Autonomy Management"
+ union_autonomy_disable:0 "Disable Autonomy Balancing"
+ union_autonomy_enable:0 "Enable Autonomy Balancing"
+ union_autonomy_disable_desc:0 "Disable feedback and level protection without resetting autonomy."
+ union_autonomy_enable_desc:0 "Restore feedback and level protection."
+ union_autonomy_adjustment:0 "Union autonomy balancing"

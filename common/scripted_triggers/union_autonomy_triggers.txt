@@ -1,0 +1,23 @@
+union_autonomy_eligible = {
+	is_subject = yes
+	OVERLORD = { original_tag = SOV }
+	OR = {
+		original_tag = UKR
+		original_tag = BLR
+		original_tag = TSF
+		original_tag = KAZ
+		original_tag = TMS
+		original_tag = UZB
+		original_tag = TAJ
+		original_tag = KYR
+	}
+	OR = {
+		has_autonomy_state = autonomy_union_direct
+		has_autonomy_state = autonomy_union_republic
+		has_autonomy_state = autonomy_union_league
+	}
+}
+union_autonomy_protected = {
+	union_autonomy_eligible = yes
+	OR = { is_ai = yes NOT = { has_country_flag = union_autonomy_disabled } }
+}

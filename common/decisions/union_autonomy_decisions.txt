@@ -1,0 +1,16 @@
+union_autonomy_management = {
+ union_autonomy_disable = {
+  cost = 0
+  visible = { is_ai = no union_autonomy_eligible = yes NOT = { has_country_flag = union_autonomy_disabled } }
+  available = { is_ai = no union_autonomy_eligible = yes }
+  ai_will_do = { factor = 0 }
+  complete_effect = { set_country_flag = union_autonomy_disabled union_autonomy_clear = yes }
+ }
+ union_autonomy_enable = {
+  cost = 0
+  visible = { is_ai = no union_autonomy_eligible = yes has_country_flag = union_autonomy_disabled }
+  available = { is_ai = no union_autonomy_eligible = yes }
+  ai_will_do = { factor = 0 }
+  complete_effect = { clr_country_flag = union_autonomy_disabled union_autonomy_clear = yes }
+ }
+}

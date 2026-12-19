@@ -1,0 +1,85 @@
+union_autonomy_clear = {
+ clear_variable = union_autonomy_previous
+ clear_variable = union_autonomy_trend
+ clear_variable = union_autonomy_tier
+ clr_country_flag = union_autonomy_initialized
+}
+union_autonomy_tick = {
+ if = {
+  limit = { is_ai = yes }
+  clr_country_flag = union_autonomy_disabled
+ }
+ if = {
+  limit = { union_autonomy_protected = yes }
+  set_temp_variable = { ua_tier = 1 }
+  set_temp_variable = { ua_low = 0.14 }
+  set_temp_variable = { ua_high = 0.21 }
+  set_temp_variable = { ua_floor = 0.035 }
+  set_temp_variable = { ua_ceiling = 0.315 }
+  if = {
+   limit = { has_autonomy_state = autonomy_union_republic }
+   set_temp_variable = { ua_tier = 2 }
+   set_temp_variable = { ua_low = 0.47 }
+   set_temp_variable = { ua_high = 0.53 }
+   set_temp_variable = { ua_floor = 0.38 }
+   set_temp_variable = { ua_ceiling = 0.62 }
+  }
+  else_if = {
+   limit = { has_autonomy_state = autonomy_union_league }
+   set_temp_variable = { ua_tier = 3 }
+   set_temp_variable = { ua_low = 0.79 }
+   set_temp_variable = { ua_high = 0.86 }
+   set_temp_variable = { ua_floor = 0.685 }
+   set_temp_variable = { ua_ceiling = 0.965 }
+  }
+  if = {
+   limit = { OR = { NOT = { has_country_flag = union_autonomy_initialized } NOT = { check_variable = { union_autonomy_tier = ua_tier } } } }
+   set_variable = { union_autonomy_tier = ua_tier }
+   set_variable = { union_autonomy_previous = autonomy_ratio }
+   set_variable = { union_autonomy_trend = 0 }
+   set_country_flag = union_autonomy_initialized
+  }
+  set_temp_variable = { ua_delta = autonomy_ratio }
+  subtract_from_temp_variable = { ua_delta = union_autonomy_previous }
+  multiply_temp_variable = { ua_delta = 0.2 }
+  multiply_variable = { union_autonomy_trend = 0.8 }
+  add_to_variable = { union_autonomy_trend = ua_delta }
+  set_temp_variable = { ua_adjust = union_autonomy_trend }
+  multiply_temp_variable = { ua_adjust = -1 }
+  set_temp_variable = { ua_error = 0 }
+  if = {
+   limit = { check_variable = { autonomy_ratio < ua_low } }
+   set_temp_variable = { ua_error = ua_low }
+   subtract_from_temp_variable = { ua_error = autonomy_ratio }
+  }
+  else_if = {
+   limit = { check_variable = { autonomy_ratio > ua_high } }
+   set_temp_variable = { ua_error = ua_high }
+   subtract_from_temp_variable = { ua_error = autonomy_ratio }
+  }
+  multiply_temp_variable = { ua_error = 0.1 }
+  add_to_temp_variable = { ua_adjust = ua_error }
+  clamp_temp_variable = { var = ua_adjust min = -0.01 max = 0.01 }
+  set_temp_variable = { ua_next = autonomy_ratio }
+  add_to_temp_variable = { ua_next = ua_adjust }
+  if = {
+   limit = { check_variable = { ua_next < ua_floor } }
+   set_temp_variable = { ua_adjust = ua_floor }
+   subtract_from_temp_variable = { ua_adjust = autonomy_ratio }
+  }
+  else_if = {
+   limit = { check_variable = { ua_next > ua_ceiling } }
+   set_temp_variable = { ua_adjust = ua_ceiling }
+   subtract_from_temp_variable = { ua_adjust = autonomy_ratio }
+  }
+  if = {
+   limit = { NOT = { check_variable = { ua_adjust = 0 } } }
+   add_autonomy_ratio = { value = var:ua_adjust localization = union_autonomy_adjustment }
+  }
+  set_variable = { union_autonomy_previous = autonomy_ratio }
+ }
+ else = {
+  if = { limit = { has_country_flag = union_autonomy_initialized } union_autonomy_clear = yes }
+  if = { limit = { NOT = { union_autonomy_eligible = yes } } clr_country_flag = union_autonomy_disabled }
+ }
+}

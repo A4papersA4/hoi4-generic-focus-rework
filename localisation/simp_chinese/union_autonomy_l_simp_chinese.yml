@@ -1,0 +1,7 @@
+﻿l_simp_chinese:
+ union_autonomy_management:0 "加盟共和国自治管理"
+ union_autonomy_disable:0 "停用自治度平衡机制"
+ union_autonomy_enable:0 "恢复自治度平衡机制"
+ union_autonomy_disable_desc:0 "停止动态补偿与等级保护，不重置当前自治度。"
+ union_autonomy_enable_desc:0 "重新启用动态补偿与等级保护。"
+ union_autonomy_adjustment:0 "加盟共和国自治度平衡"

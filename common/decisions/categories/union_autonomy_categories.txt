@@ -1,0 +1,5 @@
+union_autonomy_management = {
+ icon = generic_political_actions
+ allowed = { OR = { original_tag = UKR original_tag = BLR original_tag = TSF original_tag = KAZ original_tag = TMS original_tag = UZB original_tag = TAJ original_tag = KYR } }
+ visible = { is_ai = no union_autonomy_eligible = yes }
+}
