@@ -1,64 +1,23 @@
 union_talent_allocate_test_instance = {
     if = {
         limit = {
-            NOT = { has_global_flag = union_talent_pool_0001_used }
+            NOT = { has_country_flag = union_talent_dynamic_test_received }
+            OR = {
+                NOT = { has_global_flag = union_talent_pool_0001_used }
+                NOT = { has_global_flag = union_talent_pool_0002_used }
+            }
         }
-        recruit_character = union_talent_pool_0001
+        generate_character = {
+            token_base = utc_v39_dynamic_test
+            name = "union_talent_dynamic_test_person"
+            portraits = { civilian = { large = GFX_portrait_UKR_nikita_khrushchev } }
+            advisor = { slot = political_advisor cost = 0 traits = { captain_of_industry } available = { union_talent_is_member = yes } can_be_fired = yes ai_will_do = { factor = 0 } }
+        }
         if = {
-            limit = { has_character = union_talent_pool_0001 }
-            union_talent_pool_0001 = {
-                set_character_name = { name = union_talent_dynamic_test_person }
-                set_portraits = {
-                    civilian = { large = GFX_portrait_UKR_nikita_khrushchev }
-                }
-            }
-            add_advisor_role = {
-                character = union_talent_pool_0001
-                advisor = {
-                    slot = political_advisor
-                    cost = 0
-                    can_be_fired = yes
-                    idea_token = union_talent_pool_0001
-                    traits = { captain_of_industry }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
+            limit = { NOT = { has_global_flag = union_talent_pool_0001_used } }
             set_global_flag = union_talent_pool_0001_used
-            set_country_flag = union_talent_dynamic_test_received
         }
-    }
-    else_if = {
-        limit = {
-            NOT = { has_global_flag = union_talent_pool_0002_used }
-        }
-        recruit_character = union_talent_pool_0002
-        if = {
-            limit = { has_character = union_talent_pool_0002 }
-            union_talent_pool_0002 = {
-                set_character_name = { name = union_talent_dynamic_test_person }
-                set_portraits = {
-                    civilian = { large = GFX_portrait_UKR_nikita_khrushchev }
-                }
-            }
-            add_advisor_role = {
-                character = union_talent_pool_0002
-                advisor = {
-                    slot = political_advisor
-                    cost = 0
-                    can_be_fired = yes
-                    idea_token = union_talent_pool_0002
-                    traits = { captain_of_industry }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = union_talent_pool_0002_used
-            set_country_flag = union_talent_dynamic_test_received
-        }
+        else = { set_global_flag = union_talent_pool_0002_used }
+        set_country_flag = union_talent_dynamic_test_received
     }
 }

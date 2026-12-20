@@ -5,16 +5,21 @@ union_talent_test_category = {
         fire_only_once = no
         available = {
             union_talent_is_member = yes
-            has_character = union_talent_test_advisor
+            has_country_flag = utc_v39_test_ukr_created
             KAZ = {
                 exists = yes
                 union_talent_is_member = yes
-                NOT = { has_character = union_talent_test_advisor_kaz }
+                NOT = { has_country_flag = utc_v39_test_kaz_created }
             }
         }
         complete_effect = {
             KAZ = {
-                recruit_character = union_talent_test_advisor_kaz
+                generate_character = {
+                    token_base = utc_v39_test_kaz
+                    name = "union_talent_test_advisor"
+                    advisor = { slot = political_advisor cost = 0 traits = { captain_of_industry } available = { union_talent_is_member = yes } ai_will_do = { factor = 0 } }
+                }
+                set_country_flag = utc_v39_test_kaz_created
             }
         }
         ai_will_do = { factor = 0 }

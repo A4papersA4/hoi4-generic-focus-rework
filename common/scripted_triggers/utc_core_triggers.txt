@@ -24,39 +24,159 @@ utc_has_capacity = { # expanded registry v2
         NOT = { has_global_flag = utc_slot_022_used }
         NOT = { has_global_flag = utc_slot_023_used }
         NOT = { has_global_flag = utc_slot_024_used }
+        NOT = { has_global_flag = utc_slot_025_used }
+        NOT = { has_global_flag = utc_slot_026_used }
+        NOT = { has_global_flag = utc_slot_027_used }
+        NOT = { has_global_flag = utc_slot_028_used }
+        NOT = { has_global_flag = utc_slot_029_used }
+        NOT = { has_global_flag = utc_slot_030_used }
+        NOT = { has_global_flag = utc_slot_031_used }
+        NOT = { has_global_flag = utc_slot_032_used }
+        NOT = { has_global_flag = utc_slot_033_used }
+        NOT = { has_global_flag = utc_slot_034_used }
+        NOT = { has_global_flag = utc_slot_035_used }
+        NOT = { has_global_flag = utc_slot_036_used }
+        NOT = { has_global_flag = utc_slot_037_used }
+        NOT = { has_global_flag = utc_slot_038_used }
+        NOT = { has_global_flag = utc_slot_039_used }
+        NOT = { has_global_flag = utc_slot_040_used }
+        NOT = { has_global_flag = utc_slot_041_used }
+        NOT = { has_global_flag = utc_slot_042_used }
+        NOT = { has_global_flag = utc_slot_043_used }
+        NOT = { has_global_flag = utc_slot_044_used }
+        NOT = { has_global_flag = utc_slot_045_used }
+        NOT = { has_global_flag = utc_slot_046_used }
+        NOT = { has_global_flag = utc_slot_047_used }
+        NOT = { has_global_flag = utc_slot_048_used }
+        NOT = { has_global_flag = utc_slot_049_used }
+        NOT = { has_global_flag = utc_slot_050_used }
+        NOT = { has_global_flag = utc_slot_051_used }
+        NOT = { has_global_flag = utc_slot_052_used }
+        NOT = { has_global_flag = utc_slot_053_used }
+        NOT = { has_global_flag = utc_slot_054_used }
+        NOT = { has_global_flag = utc_slot_055_used }
+        NOT = { has_global_flag = utc_slot_056_used }
+        NOT = { has_global_flag = utc_slot_057_used }
+        NOT = { has_global_flag = utc_slot_058_used }
+        NOT = { has_global_flag = utc_slot_059_used }
+        NOT = { has_global_flag = utc_slot_060_used }
+        NOT = { has_global_flag = utc_slot_061_used }
+        NOT = { has_global_flag = utc_slot_062_used }
+        NOT = { has_global_flag = utc_slot_063_used }
+        NOT = { has_global_flag = utc_slot_064_used }
+        NOT = { has_global_flag = utc_slot_065_used }
+        NOT = { has_global_flag = utc_slot_066_used }
+        NOT = { has_global_flag = utc_slot_067_used }
+        NOT = { has_global_flag = utc_slot_068_used }
+        NOT = { has_global_flag = utc_slot_069_used }
+        NOT = { has_global_flag = utc_slot_070_used }
+        NOT = { has_global_flag = utc_slot_071_used }
+        NOT = { has_global_flag = utc_slot_072_used }
+        NOT = { has_global_flag = utc_slot_073_used }
+        NOT = { has_global_flag = utc_slot_074_used }
+        NOT = { has_global_flag = utc_slot_075_used }
+        NOT = { has_global_flag = utc_slot_076_used }
+        NOT = { has_global_flag = utc_slot_077_used }
+        NOT = { has_global_flag = utc_slot_078_used }
+        NOT = { has_global_flag = utc_slot_079_used }
+        NOT = { has_global_flag = utc_slot_080_used }
+        NOT = { has_global_flag = utc_slot_081_used }
+        NOT = { has_global_flag = utc_slot_082_used }
+        NOT = { has_global_flag = utc_slot_083_used }
+        NOT = { has_global_flag = utc_slot_084_used }
+        NOT = { has_global_flag = utc_slot_085_used }
+        NOT = { has_global_flag = utc_slot_086_used }
+        NOT = { has_global_flag = utc_slot_087_used }
+        NOT = { has_global_flag = utc_slot_088_used }
+        NOT = { has_global_flag = utc_slot_089_used }
+        NOT = { has_global_flag = utc_slot_090_used }
+        NOT = { has_global_flag = utc_slot_091_used }
+        NOT = { has_global_flag = utc_slot_092_used }
+        NOT = { has_global_flag = utc_slot_093_used }
+        NOT = { has_global_flag = utc_slot_094_used }
+        NOT = { has_global_flag = utc_slot_095_used }
+        NOT = { has_global_flag = utc_slot_096_used }
+        NOT = { has_global_flag = utc_slot_097_used }
+        NOT = { has_global_flag = utc_slot_098_used }
+        NOT = { has_global_flag = utc_slot_099_used }
+        NOT = { has_global_flag = utc_slot_100_used }
+        NOT = { has_global_flag = utc_slot_101_used }
+        NOT = { has_global_flag = utc_slot_102_used }
+        NOT = { has_global_flag = utc_slot_103_used }
+        NOT = { has_global_flag = utc_slot_104_used }
+        NOT = { has_global_flag = utc_slot_105_used }
+        NOT = { has_global_flag = utc_slot_106_used }
+        NOT = { has_global_flag = utc_slot_107_used }
+        NOT = { has_global_flag = utc_slot_108_used }
+        NOT = { has_global_flag = utc_slot_109_used }
+        NOT = { has_global_flag = utc_slot_110_used }
+        NOT = { has_global_flag = utc_slot_111_used }
+        NOT = { has_global_flag = utc_slot_112_used }
+        NOT = { has_global_flag = utc_slot_113_used }
+        NOT = { has_global_flag = utc_slot_114_used }
+        NOT = { has_global_flag = utc_slot_115_used }
+        NOT = { has_global_flag = utc_slot_116_used }
+        NOT = { has_global_flag = utc_slot_117_used }
+        NOT = { has_global_flag = utc_slot_118_used }
+        NOT = { has_global_flag = utc_slot_119_used }
+        NOT = { has_global_flag = utc_slot_120_used }
+        NOT = { has_global_flag = utc_slot_121_used }
+        NOT = { has_global_flag = utc_slot_122_used }
+        NOT = { has_global_flag = utc_slot_123_used }
+        NOT = { has_global_flag = utc_slot_124_used }
+        NOT = { has_global_flag = utc_slot_125_used }
+        NOT = { has_global_flag = utc_slot_126_used }
+        NOT = { has_global_flag = utc_slot_127_used }
+        NOT = { has_global_flag = utc_slot_128_used }
+        NOT = { has_global_flag = utc_slot_129_used }
+        NOT = { has_global_flag = utc_slot_130_used }
+        NOT = { has_global_flag = utc_slot_131_used }
+        NOT = { has_global_flag = utc_slot_132_used }
+        NOT = { has_global_flag = utc_slot_133_used }
+        NOT = { has_global_flag = utc_slot_134_used }
+        NOT = { has_global_flag = utc_slot_135_used }
+        NOT = { has_global_flag = utc_slot_136_used }
+        NOT = { has_global_flag = utc_slot_137_used }
+        NOT = { has_global_flag = utc_slot_138_used }
+        NOT = { has_global_flag = utc_slot_139_used }
+        NOT = { has_global_flag = utc_slot_140_used }
+        NOT = { has_global_flag = utc_slot_141_used }
+        NOT = { has_global_flag = utc_slot_142_used }
+        NOT = { has_global_flag = utc_slot_143_used }
+        NOT = { has_global_flag = utc_slot_144_used }
     }
 }
 utc_can_khrushchev = {
     union_talent_is_member = yes
     NOT = { has_country_flag = utc_received_khrushchev }
-    utc_registered_khrushchev = yes
-    NOT = { has_character = UKR_nikita_krushchyov }
+    utc_registered_khrushchev = yes utc_v33_source_khrushchev = yes OR = { is_ai = no utc_v33_ai_allowed = yes }
+    NOT = { utc_v39_hosts_khrushchev = yes }
 }
 utc_can_mikoyan = {
     union_talent_is_member = yes
     NOT = { has_country_flag = utc_received_mikoyan }
-    utc_registered_mikoyan = yes
-    NOT = { has_character = TSF_anastas_mikoyan }
+    utc_registered_mikoyan = yes utc_v33_source_mikoyan = yes OR = { is_ai = no utc_v33_ai_allowed = yes }
+    NOT = { utc_v39_hosts_mikoyan = yes }
 }
 utc_can_eliava = {
     union_talent_is_member = yes
     NOT = { has_country_flag = utc_received_eliava }
-    utc_registered_eliava = yes
-    NOT = { has_character = TSF_shalva_eliava }
+    utc_registered_eliava = yes utc_v33_source_eliava = yes OR = { is_ai = no utc_v33_ai_allowed = yes }
+    NOT = { utc_v39_hosts_eliava = yes }
 }
 
-utc_can_tsf_lavrentiy_beria = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_lavrentiy_beria } utc_registered_tsf_lavrentiy_beria = yes NOT = { has_character = TSF_lavrentiy_beria } }
-utc_can_tsf_filipp_makharadze = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_filipp_makharadze } utc_registered_tsf_filipp_makharadze = yes NOT = { has_character = TSF_filipp_makharadze } }
-utc_can_tsf_mikhail_tskhakaya = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_mikhail_tskhakaya } utc_registered_tsf_mikhail_tskhakaya = yes NOT = { has_character = TSF_mikhail_tskhakaya } }
-utc_can_tsf_abel_yenukidze = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_abel_yenukidze } utc_registered_tsf_abel_yenukidze = yes NOT = { has_character = TSF_abel_yenukidze } }
-utc_can_tsf_agasi_khanjian = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_agasi_khanjian } utc_registered_tsf_agasi_khanjian = yes NOT = { has_character = TSF_agasi_khanjian } }
-utc_can_tsf_yeghishe_charents = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_yeghishe_charents } utc_registered_tsf_yeghishe_charents = yes NOT = { has_character = TSF_yeghishe_charents } }
-utc_can_tsf_avetik_isahakyan = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_avetik_isahakyan } utc_registered_tsf_avetik_isahakyan = yes NOT = { has_character = TSF_avetik_isahakyan } }
-utc_can_tsf_martiros_saryan = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_martiros_saryan } utc_registered_tsf_martiros_saryan = yes NOT = { has_character = TSF_martiros_saryan } }
-utc_can_ukr_pavel_postyshev = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_pavel_postyshev } utc_registered_ukr_pavel_postyshev = yes NOT = { has_character = UKR_pavel_postyshev } }
-utc_can_ukr_demian_korotchenko = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_demian_korotchenko } utc_registered_ukr_demian_korotchenko = yes NOT = { has_character = UKR_demian_korotchenko } }
-utc_can_ukr_ivan_dubovyi = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_ivan_dubovyi } utc_registered_ukr_ivan_dubovyi = yes NOT = { has_character = UKR_ivan_dubovyi } }
-utc_can_ukr_vasyl_poroiko = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_vasyl_poroiko } utc_registered_ukr_vasyl_poroiko = yes NOT = { has_character = UKR_vasyl_poroiko } }
-utc_can_ukr_oleksandr_serdiuk = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_oleksandr_serdiuk } utc_registered_ukr_oleksandr_serdiuk = yes NOT = { has_character = UKR_oleksandr_serdiuk } }
-utc_can_ukr_stepan_ivashchenko = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_stepan_ivashchenko } utc_registered_ukr_stepan_ivashchenko = yes NOT = { has_character = UKR_stepan_ivashchenko } }
-utc_can_ukr_ivan_kondratiev = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_ivan_kondratiev } utc_registered_ukr_ivan_kondratiev = yes NOT = { has_character = UKR_ivan_kondratiev } }
+utc_can_tsf_lavrentiy_beria = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_lavrentiy_beria } utc_registered_tsf_lavrentiy_beria = yes utc_v33_source_tsf_lavrentiy_beria = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_tsf_lavrentiy_beria = yes } }
+utc_can_tsf_filipp_makharadze = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_filipp_makharadze } utc_registered_tsf_filipp_makharadze = yes utc_v33_source_tsf_filipp_makharadze = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_tsf_filipp_makharadze = yes } }
+utc_can_tsf_mikhail_tskhakaya = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_mikhail_tskhakaya } utc_registered_tsf_mikhail_tskhakaya = yes utc_v33_source_tsf_mikhail_tskhakaya = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_tsf_mikhail_tskhakaya = yes } }
+utc_can_tsf_abel_yenukidze = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_abel_yenukidze } utc_registered_tsf_abel_yenukidze = yes utc_v33_source_tsf_abel_yenukidze = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_tsf_abel_yenukidze = yes } }
+utc_can_tsf_agasi_khanjian = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_agasi_khanjian } utc_registered_tsf_agasi_khanjian = yes utc_v33_source_tsf_agasi_khanjian = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_tsf_agasi_khanjian = yes } }
+utc_can_tsf_yeghishe_charents = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_yeghishe_charents } utc_registered_tsf_yeghishe_charents = yes utc_v33_source_tsf_yeghishe_charents = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_tsf_yeghishe_charents = yes } }
+utc_can_tsf_avetik_isahakyan = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_avetik_isahakyan } utc_registered_tsf_avetik_isahakyan = yes utc_v33_source_tsf_avetik_isahakyan = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_tsf_avetik_isahakyan = yes } }
+utc_can_tsf_martiros_saryan = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_tsf_martiros_saryan } utc_registered_tsf_martiros_saryan = yes utc_v33_source_tsf_martiros_saryan = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_tsf_martiros_saryan = yes } }
+utc_can_ukr_pavel_postyshev = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_pavel_postyshev } utc_registered_ukr_pavel_postyshev = yes utc_v33_source_ukr_pavel_postyshev = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_ukr_pavel_postyshev = yes } }
+utc_can_ukr_demian_korotchenko = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_demian_korotchenko } utc_registered_ukr_demian_korotchenko = yes utc_v33_source_ukr_demian_korotchenko = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_ukr_demian_korotchenko = yes } }
+utc_can_ukr_ivan_dubovyi = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_ivan_dubovyi } utc_registered_ukr_ivan_dubovyi = yes utc_v33_source_ukr_ivan_dubovyi = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_ukr_ivan_dubovyi = yes } }
+utc_can_ukr_vasyl_poroiko = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_vasyl_poroiko } utc_registered_ukr_vasyl_poroiko = yes utc_v33_source_ukr_vasyl_poroiko = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_ukr_vasyl_poroiko = yes } }
+utc_can_ukr_oleksandr_serdiuk = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_oleksandr_serdiuk } utc_registered_ukr_oleksandr_serdiuk = yes utc_v33_source_ukr_oleksandr_serdiuk = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_ukr_oleksandr_serdiuk = yes } }
+utc_can_ukr_stepan_ivashchenko = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_stepan_ivashchenko } utc_registered_ukr_stepan_ivashchenko = yes utc_v33_source_ukr_stepan_ivashchenko = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_ukr_stepan_ivashchenko = yes } }
+utc_can_ukr_ivan_kondratiev = { union_talent_is_member = yes NOT = { has_country_flag = utc_received_ukr_ivan_kondratiev } utc_registered_ukr_ivan_kondratiev = yes utc_v33_source_ukr_ivan_kondratiev = yes OR = { is_ai = no utc_v33_ai_allowed = yes } NOT = { utc_v39_hosts_ukr_ivan_kondratiev = yes } }

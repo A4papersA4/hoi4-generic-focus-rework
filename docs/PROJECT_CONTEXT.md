@@ -10,3 +10,6 @@
 - 加盟自治等级：`autonomy_union_direct`、`autonomy_union_republic`、`autonomy_union_league`。初始成员：SOV、UKR、BLR、TSF、KAZ、TMS、UZB、TAJ、KYR。
 
 阅读顺序：本文件 → DESIGN_DECISIONS → DEVELOPMENT_STATUS → TEST_RESULTS → KNOWN_ISSUES；协作规则见根目录 AGENTS.md。
+
+## 最新交接入口（2026-12-20）
+先读根目录 AGENTS.md 和 PROJECT_STATE.md，再读 DEVELOPMENT_STATUS.md、相关模块文档、TEST_RESULTS.md 与 KNOWN_ISSUES.md。_design 内旧路径及旧任务记录不得覆盖当前工作树信息。

@@ -1,0 +1,3 @@
+﻿l_simp_chinese:
+ utc_v310_discovery_probe:0 "扫描联盟人才（测试）"
+ utc_v310_discovery_probe_desc:0 "扫描苏联及属国顾问，结果写入 game.log。不扣政治点。"

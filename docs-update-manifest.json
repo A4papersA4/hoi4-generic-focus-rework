@@ -1,0 +1,38 @@
+{
+  "AGENTS.md": {
+    "original_sha256": "635063b7ce710ae669a10746eb79cfc48e0cc2c694d8b551ff0f3ad101dd5da7",
+    "new_sha256": "295e068cf639cb460d7e4b4918c7eb52697650fa68a6f9b3fefa8d71fc16e87f"
+  },
+  "docs/PROJECT_STATE.md": {
+    "original_sha256": "097c1ef6ad3275ee5aad507d164c1ebd938872354f6e8d9c605a19b0801f1d63",
+    "new_sha256": "a2b02612f7f0074946c850ab730da733ceab2e6e574986a3d9414313078ecd42"
+  },
+  "docs/DEVELOPMENT_STATUS.md": {
+    "original_sha256": "037e6cf401b57e483951505fb6294f42c38ca8402092d6b620c2879ef902948a",
+    "new_sha256": "baea0880aac995b28431cf8dd52844a2209d379d926af1430b768890208371bd"
+  },
+  "docs/TEST_RESULTS.md": {
+    "original_sha256": "07a5861702e45979be5deac240f4f49f0ac4da04c45bee84eaef4ed271b9c334",
+    "new_sha256": "4613ff50c1c7f5117e794961ea686882338c644c55f3f147f25216ebb387829c"
+  },
+  "docs/KNOWN_ISSUES.md": {
+    "original_sha256": "cec9d0669fa7426a91fc9fdc58b5e752f673f1c6fdef907b0929c0d195731f17",
+    "new_sha256": "422879501e121b418ca60f67456b8a4d21db49a14261c42877161eff013047ed"
+  },
+  "docs/DESIGN_DECISIONS.md": {
+    "original_sha256": "bc6eaef085ad4339ad713f5face02a17c61fad18e3169be5243a7db7174bb171",
+    "new_sha256": "8b21356751c987e747429f31681856f0682645324f5c9dcb7f387ef82caf7e1b"
+  },
+  "docs/PROJECT_CONTEXT.md": {
+    "original_sha256": "10d12a668c96d917f1c8ea50117f854e5fa2f6c0352a83bcdc918081d990ca3b",
+    "new_sha256": "be145799e97ca33884ce0a518069ba29746dce784d21295d9dac8085245491a2"
+  },
+  "_design/_state.md": {
+    "original_sha256": "75507a4f162b86e2c51828dffd875e37d47087444427a91ccfaba58b07fccc44",
+    "new_sha256": "8bfd6d3b969b8bff03015f00067746c2cb5021e2583add64502083985e3d6d92"
+  },
+  "docs/UNION_TALENT.md": {
+    "original_sha256": null,
+    "new_sha256": "648f98428ba43d2ee450a2563b5db872aa71ca55e540f33d120e4b11d4873127"
+  }
+}

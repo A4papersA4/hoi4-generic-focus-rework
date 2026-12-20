@@ -4,10 +4,15 @@ union_talent_test_category = {
         fire_only_once = no
         cost = 0
         available = {
-            NOT = { has_character = union_talent_test_advisor }
+            NOT = { has_country_flag = utc_v39_test_ukr_created }
         }
         complete_effect = {
-            recruit_character = union_talent_test_advisor
+            generate_character = {
+                token_base = utc_v39_test_ukr
+                name = "union_talent_test_advisor"
+                advisor = { slot = political_advisor cost = 0 traits = { captain_of_industry } available = { union_talent_is_member = yes } ai_will_do = { factor = 0 } }
+            }
+            set_country_flag = utc_v39_test_ukr_created
         }
         ai_will_do = { factor = 0 }
     }
@@ -17,15 +22,20 @@ union_talent_test_category = {
         visible = { tag = UKR }
         available = {
             union_talent_is_member = yes
-            has_character = union_talent_test_advisor
+            has_country_flag = utc_v39_test_ukr_created
             SOV = {
                 union_talent_is_member = yes
-                NOT = { has_character = union_talent_test_advisor_sov }
+                NOT = { has_country_flag = utc_v39_test_sov_created }
             }
         }
         complete_effect = {
             SOV = {
-                recruit_character = union_talent_test_advisor_sov
+                generate_character = {
+                    token_base = utc_v39_test_sov
+                    name = "union_talent_test_advisor"
+                    advisor = { slot = political_advisor cost = 0 traits = { captain_of_industry } available = { union_talent_is_member = yes } ai_will_do = { factor = 0 } }
+                }
+                set_country_flag = utc_v39_test_sov_created
             }
         }
         ai_will_do = { factor = 0 }

@@ -1,0 +1,886 @@
+# UTC V3.8.1: derived eligibility; ownership retained.
+utc_v38_refresh_lifecycle = {
+    utc_refresh_permissions_indexed = yes
+    if = {
+        limit = { utc_v39_entitled_khrushchev = yes NOT = { has_country_flag = utc_v39_generated_khrushchev } }
+        utc_v39_generate_khrushchev = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_khrushchev union_talent_is_member = yes utc_registered_khrushchev = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_khrushchev }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_khrushchev
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { popular_figurehead }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_khrushchev
+        clr_country_flag = utc_v38_suspended_khrushchev
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_khrushchev }
+        clr_country_flag = utc_v38_active_khrushchev
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_khrushchev }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_khrushchev }
+                deactivate_advisor = KAZ_utc_v391_khrushchev
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_khrushchev has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_khrushchev
+    }
+    else = {
+        clr_country_flag = utc_v38_active_khrushchev
+        clr_country_flag = utc_v38_suspended_khrushchev
+    }
+    if = {
+        limit = { utc_v39_entitled_mikoyan = yes NOT = { has_country_flag = utc_v39_generated_mikoyan } }
+        utc_v39_generate_mikoyan = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_mikoyan union_talent_is_member = yes utc_registered_mikoyan = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_mikoyan }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_mikoyan
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { financial_expert }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_mikoyan
+        clr_country_flag = utc_v38_suspended_mikoyan
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_mikoyan }
+        clr_country_flag = utc_v38_active_mikoyan
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_mikoyan }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_mikoyan }
+                deactivate_advisor = KAZ_utc_v391_mikoyan
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_mikoyan has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_mikoyan
+    }
+    else = {
+        clr_country_flag = utc_v38_active_mikoyan
+        clr_country_flag = utc_v38_suspended_mikoyan
+    }
+    if = {
+        limit = { utc_v39_entitled_tsf_lavrentiy_beria = yes NOT = { has_country_flag = utc_v39_generated_tsf_lavrentiy_beria } }
+        utc_v39_generate_tsf_lavrentiy_beria = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_tsf_lavrentiy_beria union_talent_is_member = yes utc_registered_tsf_lavrentiy_beria = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_tsf_lavrentiy_beria }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_tsf_lavrentiy_beria
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { prince_of_terror }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_tsf_lavrentiy_beria
+        clr_country_flag = utc_v38_suspended_tsf_lavrentiy_beria
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_tsf_lavrentiy_beria }
+        clr_country_flag = utc_v38_active_tsf_lavrentiy_beria
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_lavrentiy_beria }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_tsf_lavrentiy_beria }
+                deactivate_advisor = KAZ_utc_v391_tsf_lavrentiy_beria
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_tsf_lavrentiy_beria has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_tsf_lavrentiy_beria
+    }
+    else = {
+        clr_country_flag = utc_v38_active_tsf_lavrentiy_beria
+        clr_country_flag = utc_v38_suspended_tsf_lavrentiy_beria
+    }
+    if = {
+        limit = { utc_v39_entitled_tsf_filipp_makharadze = yes NOT = { has_country_flag = utc_v39_generated_tsf_filipp_makharadze } }
+        utc_v39_generate_tsf_filipp_makharadze = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_tsf_filipp_makharadze union_talent_is_member = yes utc_registered_tsf_filipp_makharadze = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_tsf_filipp_makharadze }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_tsf_filipp_makharadze
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { silent_workhorse }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_tsf_filipp_makharadze
+        clr_country_flag = utc_v38_suspended_tsf_filipp_makharadze
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_tsf_filipp_makharadze }
+        clr_country_flag = utc_v38_active_tsf_filipp_makharadze
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_filipp_makharadze }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_tsf_filipp_makharadze }
+                deactivate_advisor = KAZ_utc_v391_tsf_filipp_makharadze
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_tsf_filipp_makharadze has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_tsf_filipp_makharadze
+    }
+    else = {
+        clr_country_flag = utc_v38_active_tsf_filipp_makharadze
+        clr_country_flag = utc_v38_suspended_tsf_filipp_makharadze
+    }
+    if = {
+        limit = { utc_v39_entitled_tsf_mikhail_tskhakaya = yes NOT = { has_country_flag = utc_v39_generated_tsf_mikhail_tskhakaya } }
+        utc_v39_generate_tsf_mikhail_tskhakaya = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_tsf_mikhail_tskhakaya union_talent_is_member = yes utc_registered_tsf_mikhail_tskhakaya = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_tsf_mikhail_tskhakaya }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_tsf_mikhail_tskhakaya
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { ideological_crusader }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_tsf_mikhail_tskhakaya
+        clr_country_flag = utc_v38_suspended_tsf_mikhail_tskhakaya
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_tsf_mikhail_tskhakaya }
+        clr_country_flag = utc_v38_active_tsf_mikhail_tskhakaya
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_mikhail_tskhakaya }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_tsf_mikhail_tskhakaya }
+                deactivate_advisor = KAZ_utc_v391_tsf_mikhail_tskhakaya
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_tsf_mikhail_tskhakaya has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_tsf_mikhail_tskhakaya
+    }
+    else = {
+        clr_country_flag = utc_v38_active_tsf_mikhail_tskhakaya
+        clr_country_flag = utc_v38_suspended_tsf_mikhail_tskhakaya
+    }
+    if = {
+        limit = { utc_v39_entitled_tsf_abel_yenukidze = yes NOT = { has_country_flag = utc_v39_generated_tsf_abel_yenukidze } }
+        utc_v39_generate_tsf_abel_yenukidze = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_tsf_abel_yenukidze union_talent_is_member = yes utc_registered_tsf_abel_yenukidze = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_tsf_abel_yenukidze }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_tsf_abel_yenukidze
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { silent_workhorse }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_tsf_abel_yenukidze
+        clr_country_flag = utc_v38_suspended_tsf_abel_yenukidze
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_tsf_abel_yenukidze }
+        clr_country_flag = utc_v38_active_tsf_abel_yenukidze
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_abel_yenukidze }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_tsf_abel_yenukidze }
+                deactivate_advisor = KAZ_utc_v391_tsf_abel_yenukidze
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_tsf_abel_yenukidze has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_tsf_abel_yenukidze
+    }
+    else = {
+        clr_country_flag = utc_v38_active_tsf_abel_yenukidze
+        clr_country_flag = utc_v38_suspended_tsf_abel_yenukidze
+    }
+    if = {
+        limit = { utc_v39_entitled_tsf_agasi_khanjian = yes NOT = { has_country_flag = utc_v39_generated_tsf_agasi_khanjian } }
+        utc_v39_generate_tsf_agasi_khanjian = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_tsf_agasi_khanjian union_talent_is_member = yes utc_registered_tsf_agasi_khanjian = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_tsf_agasi_khanjian }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_tsf_agasi_khanjian
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { popular_figurehead }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_tsf_agasi_khanjian
+        clr_country_flag = utc_v38_suspended_tsf_agasi_khanjian
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_tsf_agasi_khanjian }
+        clr_country_flag = utc_v38_active_tsf_agasi_khanjian
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_agasi_khanjian }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_tsf_agasi_khanjian }
+                deactivate_advisor = KAZ_utc_v391_tsf_agasi_khanjian
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_tsf_agasi_khanjian has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_tsf_agasi_khanjian
+    }
+    else = {
+        clr_country_flag = utc_v38_active_tsf_agasi_khanjian
+        clr_country_flag = utc_v38_suspended_tsf_agasi_khanjian
+    }
+    if = {
+        limit = { utc_v39_entitled_tsf_yeghishe_charents = yes NOT = { has_country_flag = utc_v39_generated_tsf_yeghishe_charents } }
+        utc_v39_generate_tsf_yeghishe_charents = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_tsf_yeghishe_charents union_talent_is_member = yes utc_registered_tsf_yeghishe_charents = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_tsf_yeghishe_charents }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_tsf_yeghishe_charents
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { popular_figurehead }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_tsf_yeghishe_charents
+        clr_country_flag = utc_v38_suspended_tsf_yeghishe_charents
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_tsf_yeghishe_charents }
+        clr_country_flag = utc_v38_active_tsf_yeghishe_charents
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_yeghishe_charents }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_tsf_yeghishe_charents }
+                deactivate_advisor = KAZ_utc_v391_tsf_yeghishe_charents
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_tsf_yeghishe_charents has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_tsf_yeghishe_charents
+    }
+    else = {
+        clr_country_flag = utc_v38_active_tsf_yeghishe_charents
+        clr_country_flag = utc_v38_suspended_tsf_yeghishe_charents
+    }
+    if = {
+        limit = { utc_v39_entitled_tsf_avetik_isahakyan = yes NOT = { has_country_flag = utc_v39_generated_tsf_avetik_isahakyan } }
+        utc_v39_generate_tsf_avetik_isahakyan = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_tsf_avetik_isahakyan union_talent_is_member = yes utc_registered_tsf_avetik_isahakyan = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_tsf_avetik_isahakyan }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_tsf_avetik_isahakyan
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { popular_figurehead }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_tsf_avetik_isahakyan
+        clr_country_flag = utc_v38_suspended_tsf_avetik_isahakyan
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_tsf_avetik_isahakyan }
+        clr_country_flag = utc_v38_active_tsf_avetik_isahakyan
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_avetik_isahakyan }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_tsf_avetik_isahakyan }
+                deactivate_advisor = KAZ_utc_v391_tsf_avetik_isahakyan
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_tsf_avetik_isahakyan has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_tsf_avetik_isahakyan
+    }
+    else = {
+        clr_country_flag = utc_v38_active_tsf_avetik_isahakyan
+        clr_country_flag = utc_v38_suspended_tsf_avetik_isahakyan
+    }
+    if = {
+        limit = { utc_v39_entitled_tsf_martiros_saryan = yes NOT = { has_country_flag = utc_v39_generated_tsf_martiros_saryan } }
+        utc_v39_generate_tsf_martiros_saryan = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_tsf_martiros_saryan union_talent_is_member = yes utc_registered_tsf_martiros_saryan = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_tsf_martiros_saryan }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_tsf_martiros_saryan
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { popular_figurehead }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_tsf_martiros_saryan
+        clr_country_flag = utc_v38_suspended_tsf_martiros_saryan
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_tsf_martiros_saryan }
+        clr_country_flag = utc_v38_active_tsf_martiros_saryan
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_martiros_saryan }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_tsf_martiros_saryan }
+                deactivate_advisor = KAZ_utc_v391_tsf_martiros_saryan
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_tsf_martiros_saryan has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_tsf_martiros_saryan
+    }
+    else = {
+        clr_country_flag = utc_v38_active_tsf_martiros_saryan
+        clr_country_flag = utc_v38_suspended_tsf_martiros_saryan
+    }
+    if = {
+        limit = { utc_v39_entitled_ukr_pavel_postyshev = yes NOT = { has_country_flag = utc_v39_generated_ukr_pavel_postyshev } }
+        utc_v39_generate_ukr_pavel_postyshev = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_ukr_pavel_postyshev union_talent_is_member = yes utc_registered_ukr_pavel_postyshev = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_ukr_pavel_postyshev }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_ukr_pavel_postyshev
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { UKR_trait_hardliner }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_ukr_pavel_postyshev
+        clr_country_flag = utc_v38_suspended_ukr_pavel_postyshev
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_ukr_pavel_postyshev }
+        clr_country_flag = utc_v38_active_ukr_pavel_postyshev
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_pavel_postyshev }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_ukr_pavel_postyshev }
+                deactivate_advisor = KAZ_utc_v391_ukr_pavel_postyshev
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_ukr_pavel_postyshev has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_ukr_pavel_postyshev
+    }
+    else = {
+        clr_country_flag = utc_v38_active_ukr_pavel_postyshev
+        clr_country_flag = utc_v38_suspended_ukr_pavel_postyshev
+    }
+    if = {
+        limit = { utc_v39_entitled_ukr_demian_korotchenko = yes NOT = { has_country_flag = utc_v39_generated_ukr_demian_korotchenko } }
+        utc_v39_generate_ukr_demian_korotchenko = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_ukr_demian_korotchenko union_talent_is_member = yes utc_registered_ukr_demian_korotchenko = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_ukr_demian_korotchenko }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_ukr_demian_korotchenko
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { UKR_trait_security_chief }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_ukr_demian_korotchenko
+        clr_country_flag = utc_v38_suspended_ukr_demian_korotchenko
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_ukr_demian_korotchenko }
+        clr_country_flag = utc_v38_active_ukr_demian_korotchenko
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_demian_korotchenko }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_ukr_demian_korotchenko }
+                deactivate_advisor = KAZ_utc_v391_ukr_demian_korotchenko
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_ukr_demian_korotchenko has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_ukr_demian_korotchenko
+    }
+    else = {
+        clr_country_flag = utc_v38_active_ukr_demian_korotchenko
+        clr_country_flag = utc_v38_suspended_ukr_demian_korotchenko
+    }
+    if = {
+        limit = { utc_v39_entitled_ukr_ivan_dubovyi = yes NOT = { has_country_flag = utc_v39_generated_ukr_ivan_dubovyi } }
+        utc_v39_generate_ukr_ivan_dubovyi = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_ukr_ivan_dubovyi union_talent_is_member = yes utc_registered_ukr_ivan_dubovyi = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_ukr_ivan_dubovyi }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_ukr_ivan_dubovyi
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { UKR_trait_industrializer }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_ukr_ivan_dubovyi
+        clr_country_flag = utc_v38_suspended_ukr_ivan_dubovyi
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_ukr_ivan_dubovyi }
+        clr_country_flag = utc_v38_active_ukr_ivan_dubovyi
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_ivan_dubovyi }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_ukr_ivan_dubovyi }
+                deactivate_advisor = KAZ_utc_v391_ukr_ivan_dubovyi
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_ukr_ivan_dubovyi has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_ukr_ivan_dubovyi
+    }
+    else = {
+        clr_country_flag = utc_v38_active_ukr_ivan_dubovyi
+        clr_country_flag = utc_v38_suspended_ukr_ivan_dubovyi
+    }
+    if = {
+        limit = { utc_v39_entitled_ukr_vasyl_poroiko = yes NOT = { has_country_flag = utc_v39_generated_ukr_vasyl_poroiko } }
+        utc_v39_generate_ukr_vasyl_poroiko = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_ukr_vasyl_poroiko union_talent_is_member = yes utc_registered_ukr_vasyl_poroiko = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_ukr_vasyl_poroiko }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_ukr_vasyl_poroiko
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { UKR_trait_mic_boss }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_ukr_vasyl_poroiko
+        clr_country_flag = utc_v38_suspended_ukr_vasyl_poroiko
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_ukr_vasyl_poroiko }
+        clr_country_flag = utc_v38_active_ukr_vasyl_poroiko
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_vasyl_poroiko }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_ukr_vasyl_poroiko }
+                deactivate_advisor = KAZ_utc_v391_ukr_vasyl_poroiko
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_ukr_vasyl_poroiko has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_ukr_vasyl_poroiko
+    }
+    else = {
+        clr_country_flag = utc_v38_active_ukr_vasyl_poroiko
+        clr_country_flag = utc_v38_suspended_ukr_vasyl_poroiko
+    }
+    if = {
+        limit = { utc_v39_entitled_ukr_oleksandr_serdiuk = yes NOT = { has_country_flag = utc_v39_generated_ukr_oleksandr_serdiuk } }
+        utc_v39_generate_ukr_oleksandr_serdiuk = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_ukr_oleksandr_serdiuk union_talent_is_member = yes utc_registered_ukr_oleksandr_serdiuk = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_ukr_oleksandr_serdiuk }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_ukr_oleksandr_serdiuk
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { UKR_trait_kolkhoz_boss }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_ukr_oleksandr_serdiuk
+        clr_country_flag = utc_v38_suspended_ukr_oleksandr_serdiuk
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_ukr_oleksandr_serdiuk }
+        clr_country_flag = utc_v38_active_ukr_oleksandr_serdiuk
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_oleksandr_serdiuk }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_ukr_oleksandr_serdiuk }
+                deactivate_advisor = KAZ_utc_v391_ukr_oleksandr_serdiuk
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_ukr_oleksandr_serdiuk has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_ukr_oleksandr_serdiuk
+    }
+    else = {
+        clr_country_flag = utc_v38_active_ukr_oleksandr_serdiuk
+        clr_country_flag = utc_v38_suspended_ukr_oleksandr_serdiuk
+    }
+    if = {
+        limit = { utc_v39_entitled_ukr_stepan_ivashchenko = yes NOT = { has_country_flag = utc_v39_generated_ukr_stepan_ivashchenko } }
+        utc_v39_generate_ukr_stepan_ivashchenko = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_ukr_stepan_ivashchenko union_talent_is_member = yes utc_registered_ukr_stepan_ivashchenko = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_ukr_stepan_ivashchenko }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_ukr_stepan_ivashchenko
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { UKR_trait_agrarian_chief }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_ukr_stepan_ivashchenko
+        clr_country_flag = utc_v38_suspended_ukr_stepan_ivashchenko
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_ukr_stepan_ivashchenko }
+        clr_country_flag = utc_v38_active_ukr_stepan_ivashchenko
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_stepan_ivashchenko }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_ukr_stepan_ivashchenko }
+                deactivate_advisor = KAZ_utc_v391_ukr_stepan_ivashchenko
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_ukr_stepan_ivashchenko has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_ukr_stepan_ivashchenko
+    }
+    else = {
+        clr_country_flag = utc_v38_active_ukr_stepan_ivashchenko
+        clr_country_flag = utc_v38_suspended_ukr_stepan_ivashchenko
+    }
+    if = {
+        limit = { utc_v39_entitled_ukr_ivan_kondratiev = yes NOT = { has_country_flag = utc_v39_generated_ukr_ivan_kondratiev } }
+        utc_v39_generate_ukr_ivan_kondratiev = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_ukr_ivan_kondratiev union_talent_is_member = yes utc_registered_ukr_ivan_kondratiev = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_ukr_ivan_kondratiev }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_ukr_ivan_kondratiev
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { UKR_trait_planner }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_ukr_ivan_kondratiev
+        clr_country_flag = utc_v38_suspended_ukr_ivan_kondratiev
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_ukr_ivan_kondratiev }
+        clr_country_flag = utc_v38_active_ukr_ivan_kondratiev
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_ivan_kondratiev }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_ukr_ivan_kondratiev }
+                deactivate_advisor = KAZ_utc_v391_ukr_ivan_kondratiev
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_ukr_ivan_kondratiev has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_ukr_ivan_kondratiev
+    }
+    else = {
+        clr_country_flag = utc_v38_active_ukr_ivan_kondratiev
+        clr_country_flag = utc_v38_suspended_ukr_ivan_kondratiev
+    }
+    if = {
+        limit = { utc_v39_entitled_eliava = yes NOT = { has_country_flag = utc_v39_generated_eliava } }
+        utc_v39_generate_eliava = yes
+    }
+    if = {
+        limit = { has_country_flag = utc_received_eliava union_talent_is_member = yes utc_registered_eliava = yes }
+        if = {
+            limit = { has_country_flag = utc_v38_suspended_eliava }
+            every_character = {
+                limit = {
+                    has_character_flag = utc_v39_role_eliava
+                    NOT = { has_advisor_role = political_advisor }
+                }
+                add_advisor_role = {
+                    advisor = {
+                        slot = political_advisor
+                        cost = 100
+                        traits = { captain_of_industry }
+                        can_be_fired = yes
+                    }
+                    activate = no
+                }
+            }
+        }
+        set_country_flag = utc_v38_active_eliava
+        clr_country_flag = utc_v38_suspended_eliava
+    }
+    else_if = {
+        limit = { has_country_flag = utc_received_eliava }
+        clr_country_flag = utc_v38_active_eliava
+        if = {
+            limit = { tag = KAZ has_character = KAZ_utc_v391_eliava }
+            if = {
+                limit = { has_idea = KAZ_utc_v391_eliava }
+                deactivate_advisor = KAZ_utc_v391_eliava
+            }
+        }
+        else = {
+            every_character = {
+                limit = { has_character_flag = utc_v39_role_eliava has_advisor_role = political_advisor }
+                remove_advisor_role = { slot = political_advisor }
+            }
+        }
+        set_country_flag = utc_v38_suspended_eliava
+    }
+    else = {
+        clr_country_flag = utc_v38_active_eliava
+        clr_country_flag = utc_v38_suspended_eliava
+    }
+}

@@ -1,0 +1,308 @@
+characters = {
+    KAZ_utc_v391_khrushchev = {
+        name = utc_person_khrushchev
+        portraits = { army = { small = GFX_portrait_UKR_nikita_khrushchev } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_khrushchev
+            cost = 100
+            traits = { popular_figurehead }
+            visible = { has_country_flag = utc_received_khrushchev }
+            available = { has_country_flag = utc_v38_active_khrushchev }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_mikoyan = {
+        name = utc_person_mikoyan
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_mikoyan
+            cost = 100
+            traits = { financial_expert }
+            visible = { has_country_flag = utc_received_mikoyan }
+            available = { has_country_flag = utc_v38_active_mikoyan }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_eliava = {
+        name = utc_person_eliava
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_eliava
+            cost = 100
+            traits = { captain_of_industry }
+            visible = { has_country_flag = utc_received_eliava }
+            available = { has_country_flag = utc_v38_active_eliava }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_tsf_lavrentiy_beria = {
+        name = utc_person_tsf_lavrentiy_beria
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_tsf_lavrentiy_beria
+            cost = 100
+            traits = { prince_of_terror }
+            visible = { has_country_flag = utc_received_tsf_lavrentiy_beria }
+            available = { has_country_flag = utc_v38_active_tsf_lavrentiy_beria }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_tsf_filipp_makharadze = {
+        name = utc_person_tsf_filipp_makharadze
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_tsf_filipp_makharadze
+            cost = 100
+            traits = { silent_workhorse }
+            visible = { has_country_flag = utc_received_tsf_filipp_makharadze }
+            available = { has_country_flag = utc_v38_active_tsf_filipp_makharadze }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_tsf_mikhail_tskhakaya = {
+        name = utc_person_tsf_mikhail_tskhakaya
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_tsf_mikhail_tskhakaya
+            cost = 100
+            traits = { ideological_crusader }
+            visible = { has_country_flag = utc_received_tsf_mikhail_tskhakaya }
+            available = { has_country_flag = utc_v38_active_tsf_mikhail_tskhakaya }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_tsf_abel_yenukidze = {
+        name = utc_person_tsf_abel_yenukidze
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_tsf_abel_yenukidze
+            cost = 100
+            traits = { silent_workhorse }
+            visible = { has_country_flag = utc_received_tsf_abel_yenukidze }
+            available = { has_country_flag = utc_v38_active_tsf_abel_yenukidze }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_tsf_agasi_khanjian = {
+        name = utc_person_tsf_agasi_khanjian
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_tsf_agasi_khanjian
+            cost = 100
+            traits = { popular_figurehead }
+            visible = { has_country_flag = utc_received_tsf_agasi_khanjian }
+            available = { has_country_flag = utc_v38_active_tsf_agasi_khanjian }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_tsf_yeghishe_charents = {
+        name = utc_person_tsf_yeghishe_charents
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_tsf_yeghishe_charents
+            cost = 100
+            traits = { popular_figurehead }
+            visible = { has_country_flag = utc_received_tsf_yeghishe_charents }
+            available = { has_country_flag = utc_v38_active_tsf_yeghishe_charents }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_tsf_avetik_isahakyan = {
+        name = utc_person_tsf_avetik_isahakyan
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_tsf_avetik_isahakyan
+            cost = 100
+            traits = { popular_figurehead }
+            visible = { has_country_flag = utc_received_tsf_avetik_isahakyan }
+            available = { has_country_flag = utc_v38_active_tsf_avetik_isahakyan }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_tsf_martiros_saryan = {
+        name = utc_person_tsf_martiros_saryan
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_tsf_martiros_saryan
+            cost = 100
+            traits = { popular_figurehead }
+            visible = { has_country_flag = utc_received_tsf_martiros_saryan }
+            available = { has_country_flag = utc_v38_active_tsf_martiros_saryan }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_ukr_pavel_postyshev = {
+        name = utc_person_ukr_pavel_postyshev
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_ukr_pavel_postyshev
+            cost = 100
+            traits = { UKR_trait_hardliner }
+            visible = { has_country_flag = utc_received_ukr_pavel_postyshev }
+            available = { has_country_flag = utc_v38_active_ukr_pavel_postyshev }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_ukr_demian_korotchenko = {
+        name = utc_person_ukr_demian_korotchenko
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_ukr_demian_korotchenko
+            cost = 100
+            traits = { UKR_trait_security_chief }
+            visible = { has_country_flag = utc_received_ukr_demian_korotchenko }
+            available = { has_country_flag = utc_v38_active_ukr_demian_korotchenko }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_ukr_ivan_dubovyi = {
+        name = utc_person_ukr_ivan_dubovyi
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_ukr_ivan_dubovyi
+            cost = 100
+            traits = { UKR_trait_industrializer }
+            visible = { has_country_flag = utc_received_ukr_ivan_dubovyi }
+            available = { has_country_flag = utc_v38_active_ukr_ivan_dubovyi }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_ukr_vasyl_poroiko = {
+        name = utc_person_ukr_vasyl_poroiko
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_ukr_vasyl_poroiko
+            cost = 100
+            traits = { UKR_trait_mic_boss }
+            visible = { has_country_flag = utc_received_ukr_vasyl_poroiko }
+            available = { has_country_flag = utc_v38_active_ukr_vasyl_poroiko }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_ukr_oleksandr_serdiuk = {
+        name = utc_person_ukr_oleksandr_serdiuk
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_ukr_oleksandr_serdiuk
+            cost = 100
+            traits = { UKR_trait_kolkhoz_boss }
+            visible = { has_country_flag = utc_received_ukr_oleksandr_serdiuk }
+            available = { has_country_flag = utc_v38_active_ukr_oleksandr_serdiuk }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_ukr_stepan_ivashchenko = {
+        name = utc_person_ukr_stepan_ivashchenko
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_ukr_stepan_ivashchenko
+            cost = 100
+            traits = { UKR_trait_agrarian_chief }
+            visible = { has_country_flag = utc_received_ukr_stepan_ivashchenko }
+            available = { has_country_flag = utc_v38_active_ukr_stepan_ivashchenko }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+    KAZ_utc_v391_ukr_ivan_kondratiev = {
+        name = utc_person_ukr_ivan_kondratiev
+        portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+        advisor = {
+            slot = political_advisor
+            idea_token = KAZ_utc_v391_ukr_ivan_kondratiev
+            cost = 100
+            traits = { UKR_trait_planner }
+            visible = { has_country_flag = utc_received_ukr_ivan_kondratiev }
+            available = { has_country_flag = utc_v38_active_ukr_ivan_kondratiev }
+            ai_will_do = {
+                factor = 1
+                modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                modifier = { factor = 0 has_political_power < 250 }
+            }
+        }
+    }
+}

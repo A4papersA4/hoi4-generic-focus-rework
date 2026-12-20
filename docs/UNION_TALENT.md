@@ -1,0 +1,38 @@
+# 人才共同体：开发与维护
+
+2026-12-20，V3.9 工作树候选。引擎测试和回收限制见 [UTC V3.9 修复报告](UTC_V39_REPAIR_REPORT.md)。
+
+## 模块结构
+- `utc_registry.txt`：原人物实时注册查询。
+- `utc_core_triggers.txt`、`utc_v33_policy.txt`：资格与来源政策。
+- `utc_core_allocate.txt`、`utc_indexed_permissions.txt`：分配与权限维护。
+- `utc_v32_api_effects.txt`、`utc_v36_api.txt`：招募入口。
+- `utc_core_decisions.txt`：玩家及 AI 决议。
+- `union_talent_triggers.txt`、`union_talent_membership.txt`：成员资格。
+
+## 验收
+使用临时存档检查招募、独立任命、费用、保护、AI 授权、退出重入、读档及容量耗尽。当前无完整实机结果。
+
+## V3.9 开发接口
+
+仅限已注册的18名人物。调用作用域为申请国。
+
+## 分类招募
+
+`utc_api_recruit_economy = yes`，资格查询 `utc_api_can_economy = yes`。
+
+合法分类：random, politics, economy, administration, agriculture, culture, finance, industry, military_industry, party, planning, security。价格沿用25/40/60政治点数。分类参数必须由开发者使用合法值。
+
+## 指定人物
+
+`utc_api_recruit_person_khrushchev = yes`，资格查询 `utc_api_can_person_khrushchev = yes`。
+
+仅玩家，100政治点数，检查成员、容量、暂停和人物资格。合法人物：tsf_lavrentiy_beria, tsf_filipp_makharadze, tsf_mikhail_tskhakaya, tsf_abel_yenukidze, tsf_agasi_khanjian, tsf_yeghishe_charents, tsf_avetik_isahakyan, tsf_martiros_saryan, ukr_pavel_postyshev, ukr_demian_korotchenko, ukr_ivan_dubovyi, ukr_vasyl_poroiko, ukr_oleksandr_serdiuk, ukr_stepan_ivashchenko, ukr_ivan_kondratiev, khrushchev, mikoyan, eliava。
+
+## 权重
+
+综合随机同大类每人乘0.95；综合及大类随机同小类每人乘0.8；保留旧同特质惩罚和小国经济权重。专精模式绕过多样性惩罚。尚非完整Buff签名索引。
+
+## 限制
+
+144槽，不回收；审批、关系与品质权重未完成。游戏内未验证。禁止直接调用底层分配器绕过资格和价格检查。

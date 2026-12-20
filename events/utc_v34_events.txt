@@ -1,0 +1,2 @@
+add_namespace = utc_v34
+country_event = { id = utc_v34.1 title = utc_v34_export_title desc = utc_v34_export_desc is_triggered_only = yes option = { name = utc_v33_result_ok } }

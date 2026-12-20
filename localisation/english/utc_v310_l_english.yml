@@ -1,0 +1,3 @@
+﻿l_english:
+ utc_v310_discovery_probe:0 "Scan alliance advisors (test)"
+ utc_v310_discovery_probe_desc:0 "Read-only scan of Soviet and subject advisors. Results are written to game.log. No political power cost."

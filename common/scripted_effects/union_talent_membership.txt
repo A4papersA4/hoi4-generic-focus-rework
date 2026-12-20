@@ -6,16 +6,12 @@ union_talent_refresh_membership = {
     else = {
         clr_country_flag = union_talent_member
         if = {
-            limit = {
-                has_idea = union_talent_test_advisor_sov
-            }
-            remove_ideas = union_talent_test_advisor_sov
+            limit = { tag = SOV has_character = union_talent_test_advisor_sov }
+            retire_character = union_talent_test_advisor_sov
         }
         if = {
-            limit = {
-                has_idea = union_talent_test_advisor_kaz
-            }
-            remove_ideas = union_talent_test_advisor_kaz
+            limit = { tag = KAZ has_character = union_talent_test_advisor_kaz }
+            retire_character = union_talent_test_advisor_kaz
         }
     }
 }

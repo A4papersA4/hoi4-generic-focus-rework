@@ -1,0 +1,15 @@
+utc_v391_finish_request = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_v391_transaction_done } }
+        if = { limit = { NOT = { union_talent_is_member = yes } } log = "UTC391 FAIL member [This.GetTag]" if = { limit = { is_ai = no } country_event = { id = utc_v391.31 } } }
+        else_if = { limit = { has_country_flag = utc_pause_recruit } log = "UTC391 FAIL pause [This.GetTag]" if = { limit = { is_ai = no } country_event = { id = utc_v391.32 } } }
+        else_if = { limit = { NOT = { utc_has_capacity = yes } } log = "UTC391 FAIL capacity [This.GetTag]" if = { limit = { is_ai = no } country_event = { id = utc_v391.33 } } }
+        else_if = { limit = { NOT = { utc_v39_can_pay = yes } } log = "UTC391 FAIL budget [This.GetTag]" if = { limit = { is_ai = no } country_event = { id = utc_v391.34 } } }
+        else_if = { limit = { NOT = { has_country_flag = utc_v391_candidate_selected } } log = "UTC391 FAIL candidate [This.GetTag]" if = { limit = { is_ai = no } country_event = { id = utc_v391.35 } } }
+        else_if = { limit = { always = yes } log = "UTC391 FAIL register [This.GetTag]" if = { limit = { is_ai = no } country_event = { id = utc_v391.36 } } }
+    }
+    clr_country_flag = utc_v391_manual
+    clr_country_flag = utc_v391_transaction_done
+    clr_country_flag = utc_v391_candidate_selected
+    clear_variable = utc_v39_price
+}

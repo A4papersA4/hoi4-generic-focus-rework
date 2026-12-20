@@ -1,0 +1,342 @@
+utc_v39_notify_khrushchev = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_khrushchev = yes
+                NOT = { has_country_flag = utc_protect_khrushchev }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_mikoyan = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_mikoyan = yes
+                NOT = { has_country_flag = utc_protect_mikoyan }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_eliava = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_eliava = yes
+                NOT = { has_country_flag = utc_protect_eliava }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_tsf_lavrentiy_beria = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_tsf_lavrentiy_beria = yes
+                NOT = { has_country_flag = utc_protect_tsf_lavrentiy_beria }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_tsf_filipp_makharadze = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_tsf_filipp_makharadze = yes
+                NOT = { has_country_flag = utc_protect_tsf_filipp_makharadze }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_tsf_mikhail_tskhakaya = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_tsf_mikhail_tskhakaya = yes
+                NOT = { has_country_flag = utc_protect_tsf_mikhail_tskhakaya }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_tsf_abel_yenukidze = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_tsf_abel_yenukidze = yes
+                NOT = { has_country_flag = utc_protect_tsf_abel_yenukidze }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_tsf_agasi_khanjian = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_tsf_agasi_khanjian = yes
+                NOT = { has_country_flag = utc_protect_tsf_agasi_khanjian }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_tsf_yeghishe_charents = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_tsf_yeghishe_charents = yes
+                NOT = { has_country_flag = utc_protect_tsf_yeghishe_charents }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_tsf_avetik_isahakyan = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_tsf_avetik_isahakyan = yes
+                NOT = { has_country_flag = utc_protect_tsf_avetik_isahakyan }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_tsf_martiros_saryan = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_tsf_martiros_saryan = yes
+                NOT = { has_country_flag = utc_protect_tsf_martiros_saryan }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_ukr_pavel_postyshev = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_ukr_pavel_postyshev = yes
+                NOT = { has_country_flag = utc_protect_ukr_pavel_postyshev }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_ukr_demian_korotchenko = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_ukr_demian_korotchenko = yes
+                NOT = { has_country_flag = utc_protect_ukr_demian_korotchenko }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_ukr_ivan_dubovyi = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_ukr_ivan_dubovyi = yes
+                NOT = { has_country_flag = utc_protect_ukr_ivan_dubovyi }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_ukr_vasyl_poroiko = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_ukr_vasyl_poroiko = yes
+                NOT = { has_country_flag = utc_protect_ukr_vasyl_poroiko }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_ukr_oleksandr_serdiuk = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_ukr_oleksandr_serdiuk = yes
+                NOT = { has_country_flag = utc_protect_ukr_oleksandr_serdiuk }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_ukr_stepan_ivashchenko = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_ukr_stepan_ivashchenko = yes
+                NOT = { has_country_flag = utc_protect_ukr_stepan_ivashchenko }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}
+utc_v39_notify_ukr_ivan_kondratiev = {
+    if = {
+        limit = { NOT = { has_country_flag = utc_suppress_export_notices } }
+        save_event_target_as = utc_v39_applicant
+        every_country = {
+            limit = {
+                exists = yes
+                is_ai = no
+                union_talent_is_member = yes
+                utc_v39_hosts_ukr_ivan_kondratiev = yes
+                NOT = { has_country_flag = utc_protect_ukr_ivan_kondratiev }
+                NOT = { has_country_flag = utc_mute_exports }
+                NOT = { has_war_with = event_target:utc_v39_applicant }
+                OR = { event_target:utc_v39_applicant = { is_ai = no } has_country_flag = utc_allow_ai_export }
+            }
+            country_event = { id = utc_v34.1 }
+        }
+    }
+}

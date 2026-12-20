@@ -14,3 +14,8 @@
 - 本机 HOI4 外部描述符直接指向 Git 工作树。Codex、PatchEngine 和手动编辑均使用该目录，旧 MOD 目录作为历史副本保留。原版目录为 E:\SteamLibrary\steamapps\common\Hearts of Iron IV，保持只读。
 - 修改后对相关文件运行 tools/validate.ps1。日常开发无需同步。Steam 发布使用 tools/sync.ps1 -SteamStage -WhatIf 预演，确认后生成独立的发布暂存。发布暂存提供备份、校验及异常回滚。
 - 普通编辑无需关闭游戏或启动器。按游戏加载行为安排测试，使用 tools/diagnose.ps1 检查新日志。每阶段更新 docs，分别记录静态检查、用户实测和待验证项。
+
+## 每轮交付闭环（2026-12-20）
+- 开工读取 docs/PROJECT_STATE.md、DEVELOPMENT_STATUS.md、DESIGN_RULES.md、KNOWN_ISSUES.md、TEST_RESULTS.md 及相关模块文档；旧 _design 交接卡仅供历史参考。
+- 每次代码交付同时维护状态、测试、风险及接口文档；未提交补丁标为候选，收到用户结果后再更新安装状态。不得把静态检查当实机验收。
+- 文档和代码同批交付，优先一次确认；若工具不支持 Markdown 写入，单独提供带路径及原文件校验的文档更新包。禁止自动推送。

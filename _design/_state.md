@@ -142,3 +142,6 @@
   定义各一份，事件 id 唯一（同类假阳性见 `LR-0083`）。
 - **重复 id 总检**：focus 0 重复、scripted_effect 0 重复、idea 键 0 重复、
   本地化同语言跨文件 0 重复键。
+
+## 2026-12-20 状态迁移
+本卡上方为历史记录。当前开发源及任务以 [PROJECT_STATE.md](../docs/PROJECT_STATE.md) 和 [DEVELOPMENT_STATUS.md](../docs/DEVELOPMENT_STATUS.md) 为准；不再使用旧 MOD 目录作为写入目标。

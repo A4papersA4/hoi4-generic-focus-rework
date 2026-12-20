@@ -1,1379 +1,2296 @@
-# UTC V3: parameterized allocation; stable V2 IDs and flags.
-utc_allocate_shared_portrait = {
+# UTC V3.9. Global capacity is independent of the generated country-local characters.
+utc_v39_reserve_slot = {
     if = {
         limit = { NOT = { has_global_flag = utc_slot_001_used } }
-        recruit_character = utc_slot_001
-        if = {
-            limit = { has_character = utc_slot_001 }
-            utc_slot_001 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_001
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_001
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_001_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_001_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_001_used
+        set_country_flag = utc_v39_owns_utc_slot_001
+        set_variable = { utc_v39_person_utc_slot_001 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_002_used } }
-        recruit_character = utc_slot_002
-        if = {
-            limit = { has_character = utc_slot_002 }
-            utc_slot_002 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_002
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_002
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_002_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_002_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_002_used
+        set_country_flag = utc_v39_owns_utc_slot_002
+        set_variable = { utc_v39_person_utc_slot_002 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_003_used } }
-        recruit_character = utc_slot_003
-        if = {
-            limit = { has_character = utc_slot_003 }
-            utc_slot_003 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_003
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_003
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_003_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_003_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_003_used
+        set_country_flag = utc_v39_owns_utc_slot_003
+        set_variable = { utc_v39_person_utc_slot_003 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_004_used } }
-        recruit_character = utc_slot_004
-        if = {
-            limit = { has_character = utc_slot_004 }
-            utc_slot_004 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_004
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_004
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_004_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_004_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_004_used
+        set_country_flag = utc_v39_owns_utc_slot_004
+        set_variable = { utc_v39_person_utc_slot_004 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_005_used } }
-        recruit_character = utc_slot_005
-        if = {
-            limit = { has_character = utc_slot_005 }
-            utc_slot_005 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_005
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_005
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_005_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_005_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_005_used
+        set_country_flag = utc_v39_owns_utc_slot_005
+        set_variable = { utc_v39_person_utc_slot_005 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_006_used } }
-        recruit_character = utc_slot_006
-        if = {
-            limit = { has_character = utc_slot_006 }
-            utc_slot_006 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_006
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_006
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_006_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_006_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_006_used
+        set_country_flag = utc_v39_owns_utc_slot_006
+        set_variable = { utc_v39_person_utc_slot_006 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_007_used } }
-        recruit_character = utc_slot_007
-        if = {
-            limit = { has_character = utc_slot_007 }
-            utc_slot_007 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_007
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_007
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_007_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_007_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_007_used
+        set_country_flag = utc_v39_owns_utc_slot_007
+        set_variable = { utc_v39_person_utc_slot_007 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_008_used } }
-        recruit_character = utc_slot_008
-        if = {
-            limit = { has_character = utc_slot_008 }
-            utc_slot_008 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_008
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_008
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_008_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_008_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_008_used
+        set_country_flag = utc_v39_owns_utc_slot_008
+        set_variable = { utc_v39_person_utc_slot_008 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_009_used } }
-        recruit_character = utc_slot_009
-        if = {
-            limit = { has_character = utc_slot_009 }
-            utc_slot_009 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_009
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_009
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_009_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_009_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_009_used
+        set_country_flag = utc_v39_owns_utc_slot_009
+        set_variable = { utc_v39_person_utc_slot_009 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_010_used } }
-        recruit_character = utc_slot_010
-        if = {
-            limit = { has_character = utc_slot_010 }
-            utc_slot_010 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_010
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_010
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_010_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_010_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_010_used
+        set_country_flag = utc_v39_owns_utc_slot_010
+        set_variable = { utc_v39_person_utc_slot_010 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_011_used } }
-        recruit_character = utc_slot_011
-        if = {
-            limit = { has_character = utc_slot_011 }
-            utc_slot_011 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_011
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_011
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_011_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_011_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_011_used
+        set_country_flag = utc_v39_owns_utc_slot_011
+        set_variable = { utc_v39_person_utc_slot_011 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_012_used } }
-        recruit_character = utc_slot_012
-        if = {
-            limit = { has_character = utc_slot_012 }
-            utc_slot_012 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_012
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_012
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_012_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_012_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_012_used
+        set_country_flag = utc_v39_owns_utc_slot_012
+        set_variable = { utc_v39_person_utc_slot_012 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_013_used } }
-        recruit_character = utc_slot_013
-        if = {
-            limit = { has_character = utc_slot_013 }
-            utc_slot_013 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_013
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_013
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_013_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_013_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_013_used
+        set_country_flag = utc_v39_owns_utc_slot_013
+        set_variable = { utc_v39_person_utc_slot_013 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_014_used } }
-        recruit_character = utc_slot_014
-        if = {
-            limit = { has_character = utc_slot_014 }
-            utc_slot_014 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_014
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_014
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_014_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_014_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_014_used
+        set_country_flag = utc_v39_owns_utc_slot_014
+        set_variable = { utc_v39_person_utc_slot_014 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_015_used } }
-        recruit_character = utc_slot_015
-        if = {
-            limit = { has_character = utc_slot_015 }
-            utc_slot_015 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_015
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_015
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_015_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_015_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_015_used
+        set_country_flag = utc_v39_owns_utc_slot_015
+        set_variable = { utc_v39_person_utc_slot_015 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_016_used } }
-        recruit_character = utc_slot_016
-        if = {
-            limit = { has_character = utc_slot_016 }
-            utc_slot_016 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_016
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_016
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_016_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_016_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_016_used
+        set_country_flag = utc_v39_owns_utc_slot_016
+        set_variable = { utc_v39_person_utc_slot_016 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_017_used } }
-        recruit_character = utc_slot_017
-        if = {
-            limit = { has_character = utc_slot_017 }
-            utc_slot_017 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_017
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_017
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_017_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_017_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_017_used
+        set_country_flag = utc_v39_owns_utc_slot_017
+        set_variable = { utc_v39_person_utc_slot_017 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_018_used } }
-        recruit_character = utc_slot_018
-        if = {
-            limit = { has_character = utc_slot_018 }
-            utc_slot_018 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_018
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_018
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_018_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_018_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_018_used
+        set_country_flag = utc_v39_owns_utc_slot_018
+        set_variable = { utc_v39_person_utc_slot_018 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_019_used } }
-        recruit_character = utc_slot_019
-        if = {
-            limit = { has_character = utc_slot_019 }
-            utc_slot_019 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_019
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_019
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_019_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_019_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_019_used
+        set_country_flag = utc_v39_owns_utc_slot_019
+        set_variable = { utc_v39_person_utc_slot_019 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_020_used } }
-        recruit_character = utc_slot_020
-        if = {
-            limit = { has_character = utc_slot_020 }
-            utc_slot_020 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_020
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_020
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_020_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_020_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_020_used
+        set_country_flag = utc_v39_owns_utc_slot_020
+        set_variable = { utc_v39_person_utc_slot_020 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_021_used } }
-        recruit_character = utc_slot_021
-        if = {
-            limit = { has_character = utc_slot_021 }
-            utc_slot_021 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_021
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_021
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_021_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_021_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_021_used
+        set_country_flag = utc_v39_owns_utc_slot_021
+        set_variable = { utc_v39_person_utc_slot_021 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_022_used } }
-        recruit_character = utc_slot_022
-        if = {
-            limit = { has_character = utc_slot_022 }
-            utc_slot_022 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_022
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_022
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_022_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_022_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_022_used
+        set_country_flag = utc_v39_owns_utc_slot_022
+        set_variable = { utc_v39_person_utc_slot_022 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_023_used } }
-        recruit_character = utc_slot_023
-        if = {
-            limit = { has_character = utc_slot_023 }
-            utc_slot_023 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_023
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_023
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_023_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_023_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_023_used
+        set_country_flag = utc_v39_owns_utc_slot_023
+        set_variable = { utc_v39_person_utc_slot_023 = utc_v39_person_index }
     }
     else_if = {
         limit = { NOT = { has_global_flag = utc_slot_024_used } }
-        recruit_character = utc_slot_024
-        if = {
-            limit = { has_character = utc_slot_024 }
-            utc_slot_024 = {
-                set_character_name = { name = $NAME$ }
-                set_portraits = { civilian = { large = $PORTRAIT$ } }
-            }
-            add_advisor_role = {
-                character = utc_slot_024
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_024
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_024_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_024_$PERSON$
-            add_political_power = -$PRICE$
-        }
+        set_global_flag = utc_slot_024_used
+        set_country_flag = utc_v39_owns_utc_slot_024
+        set_variable = { utc_v39_person_utc_slot_024 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_025_used } }
+        set_global_flag = utc_slot_025_used
+        set_country_flag = utc_v39_owns_utc_slot_025
+        set_variable = { utc_v39_person_utc_slot_025 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_026_used } }
+        set_global_flag = utc_slot_026_used
+        set_country_flag = utc_v39_owns_utc_slot_026
+        set_variable = { utc_v39_person_utc_slot_026 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_027_used } }
+        set_global_flag = utc_slot_027_used
+        set_country_flag = utc_v39_owns_utc_slot_027
+        set_variable = { utc_v39_person_utc_slot_027 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_028_used } }
+        set_global_flag = utc_slot_028_used
+        set_country_flag = utc_v39_owns_utc_slot_028
+        set_variable = { utc_v39_person_utc_slot_028 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_029_used } }
+        set_global_flag = utc_slot_029_used
+        set_country_flag = utc_v39_owns_utc_slot_029
+        set_variable = { utc_v39_person_utc_slot_029 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_030_used } }
+        set_global_flag = utc_slot_030_used
+        set_country_flag = utc_v39_owns_utc_slot_030
+        set_variable = { utc_v39_person_utc_slot_030 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_031_used } }
+        set_global_flag = utc_slot_031_used
+        set_country_flag = utc_v39_owns_utc_slot_031
+        set_variable = { utc_v39_person_utc_slot_031 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_032_used } }
+        set_global_flag = utc_slot_032_used
+        set_country_flag = utc_v39_owns_utc_slot_032
+        set_variable = { utc_v39_person_utc_slot_032 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_033_used } }
+        set_global_flag = utc_slot_033_used
+        set_country_flag = utc_v39_owns_utc_slot_033
+        set_variable = { utc_v39_person_utc_slot_033 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_034_used } }
+        set_global_flag = utc_slot_034_used
+        set_country_flag = utc_v39_owns_utc_slot_034
+        set_variable = { utc_v39_person_utc_slot_034 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_035_used } }
+        set_global_flag = utc_slot_035_used
+        set_country_flag = utc_v39_owns_utc_slot_035
+        set_variable = { utc_v39_person_utc_slot_035 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_036_used } }
+        set_global_flag = utc_slot_036_used
+        set_country_flag = utc_v39_owns_utc_slot_036
+        set_variable = { utc_v39_person_utc_slot_036 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_037_used } }
+        set_global_flag = utc_slot_037_used
+        set_country_flag = utc_v39_owns_utc_slot_037
+        set_variable = { utc_v39_person_utc_slot_037 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_038_used } }
+        set_global_flag = utc_slot_038_used
+        set_country_flag = utc_v39_owns_utc_slot_038
+        set_variable = { utc_v39_person_utc_slot_038 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_039_used } }
+        set_global_flag = utc_slot_039_used
+        set_country_flag = utc_v39_owns_utc_slot_039
+        set_variable = { utc_v39_person_utc_slot_039 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_040_used } }
+        set_global_flag = utc_slot_040_used
+        set_country_flag = utc_v39_owns_utc_slot_040
+        set_variable = { utc_v39_person_utc_slot_040 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_041_used } }
+        set_global_flag = utc_slot_041_used
+        set_country_flag = utc_v39_owns_utc_slot_041
+        set_variable = { utc_v39_person_utc_slot_041 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_042_used } }
+        set_global_flag = utc_slot_042_used
+        set_country_flag = utc_v39_owns_utc_slot_042
+        set_variable = { utc_v39_person_utc_slot_042 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_043_used } }
+        set_global_flag = utc_slot_043_used
+        set_country_flag = utc_v39_owns_utc_slot_043
+        set_variable = { utc_v39_person_utc_slot_043 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_044_used } }
+        set_global_flag = utc_slot_044_used
+        set_country_flag = utc_v39_owns_utc_slot_044
+        set_variable = { utc_v39_person_utc_slot_044 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_045_used } }
+        set_global_flag = utc_slot_045_used
+        set_country_flag = utc_v39_owns_utc_slot_045
+        set_variable = { utc_v39_person_utc_slot_045 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_046_used } }
+        set_global_flag = utc_slot_046_used
+        set_country_flag = utc_v39_owns_utc_slot_046
+        set_variable = { utc_v39_person_utc_slot_046 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_047_used } }
+        set_global_flag = utc_slot_047_used
+        set_country_flag = utc_v39_owns_utc_slot_047
+        set_variable = { utc_v39_person_utc_slot_047 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_048_used } }
+        set_global_flag = utc_slot_048_used
+        set_country_flag = utc_v39_owns_utc_slot_048
+        set_variable = { utc_v39_person_utc_slot_048 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_049_used } }
+        set_global_flag = utc_slot_049_used
+        set_country_flag = utc_v39_owns_utc_slot_049
+        set_variable = { utc_v39_person_utc_slot_049 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_050_used } }
+        set_global_flag = utc_slot_050_used
+        set_country_flag = utc_v39_owns_utc_slot_050
+        set_variable = { utc_v39_person_utc_slot_050 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_051_used } }
+        set_global_flag = utc_slot_051_used
+        set_country_flag = utc_v39_owns_utc_slot_051
+        set_variable = { utc_v39_person_utc_slot_051 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_052_used } }
+        set_global_flag = utc_slot_052_used
+        set_country_flag = utc_v39_owns_utc_slot_052
+        set_variable = { utc_v39_person_utc_slot_052 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_053_used } }
+        set_global_flag = utc_slot_053_used
+        set_country_flag = utc_v39_owns_utc_slot_053
+        set_variable = { utc_v39_person_utc_slot_053 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_054_used } }
+        set_global_flag = utc_slot_054_used
+        set_country_flag = utc_v39_owns_utc_slot_054
+        set_variable = { utc_v39_person_utc_slot_054 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_055_used } }
+        set_global_flag = utc_slot_055_used
+        set_country_flag = utc_v39_owns_utc_slot_055
+        set_variable = { utc_v39_person_utc_slot_055 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_056_used } }
+        set_global_flag = utc_slot_056_used
+        set_country_flag = utc_v39_owns_utc_slot_056
+        set_variable = { utc_v39_person_utc_slot_056 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_057_used } }
+        set_global_flag = utc_slot_057_used
+        set_country_flag = utc_v39_owns_utc_slot_057
+        set_variable = { utc_v39_person_utc_slot_057 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_058_used } }
+        set_global_flag = utc_slot_058_used
+        set_country_flag = utc_v39_owns_utc_slot_058
+        set_variable = { utc_v39_person_utc_slot_058 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_059_used } }
+        set_global_flag = utc_slot_059_used
+        set_country_flag = utc_v39_owns_utc_slot_059
+        set_variable = { utc_v39_person_utc_slot_059 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_060_used } }
+        set_global_flag = utc_slot_060_used
+        set_country_flag = utc_v39_owns_utc_slot_060
+        set_variable = { utc_v39_person_utc_slot_060 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_061_used } }
+        set_global_flag = utc_slot_061_used
+        set_country_flag = utc_v39_owns_utc_slot_061
+        set_variable = { utc_v39_person_utc_slot_061 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_062_used } }
+        set_global_flag = utc_slot_062_used
+        set_country_flag = utc_v39_owns_utc_slot_062
+        set_variable = { utc_v39_person_utc_slot_062 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_063_used } }
+        set_global_flag = utc_slot_063_used
+        set_country_flag = utc_v39_owns_utc_slot_063
+        set_variable = { utc_v39_person_utc_slot_063 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_064_used } }
+        set_global_flag = utc_slot_064_used
+        set_country_flag = utc_v39_owns_utc_slot_064
+        set_variable = { utc_v39_person_utc_slot_064 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_065_used } }
+        set_global_flag = utc_slot_065_used
+        set_country_flag = utc_v39_owns_utc_slot_065
+        set_variable = { utc_v39_person_utc_slot_065 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_066_used } }
+        set_global_flag = utc_slot_066_used
+        set_country_flag = utc_v39_owns_utc_slot_066
+        set_variable = { utc_v39_person_utc_slot_066 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_067_used } }
+        set_global_flag = utc_slot_067_used
+        set_country_flag = utc_v39_owns_utc_slot_067
+        set_variable = { utc_v39_person_utc_slot_067 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_068_used } }
+        set_global_flag = utc_slot_068_used
+        set_country_flag = utc_v39_owns_utc_slot_068
+        set_variable = { utc_v39_person_utc_slot_068 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_069_used } }
+        set_global_flag = utc_slot_069_used
+        set_country_flag = utc_v39_owns_utc_slot_069
+        set_variable = { utc_v39_person_utc_slot_069 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_070_used } }
+        set_global_flag = utc_slot_070_used
+        set_country_flag = utc_v39_owns_utc_slot_070
+        set_variable = { utc_v39_person_utc_slot_070 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_071_used } }
+        set_global_flag = utc_slot_071_used
+        set_country_flag = utc_v39_owns_utc_slot_071
+        set_variable = { utc_v39_person_utc_slot_071 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_072_used } }
+        set_global_flag = utc_slot_072_used
+        set_country_flag = utc_v39_owns_utc_slot_072
+        set_variable = { utc_v39_person_utc_slot_072 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_073_used } }
+        set_global_flag = utc_slot_073_used
+        set_country_flag = utc_v39_owns_utc_slot_073
+        set_variable = { utc_v39_person_utc_slot_073 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_074_used } }
+        set_global_flag = utc_slot_074_used
+        set_country_flag = utc_v39_owns_utc_slot_074
+        set_variable = { utc_v39_person_utc_slot_074 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_075_used } }
+        set_global_flag = utc_slot_075_used
+        set_country_flag = utc_v39_owns_utc_slot_075
+        set_variable = { utc_v39_person_utc_slot_075 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_076_used } }
+        set_global_flag = utc_slot_076_used
+        set_country_flag = utc_v39_owns_utc_slot_076
+        set_variable = { utc_v39_person_utc_slot_076 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_077_used } }
+        set_global_flag = utc_slot_077_used
+        set_country_flag = utc_v39_owns_utc_slot_077
+        set_variable = { utc_v39_person_utc_slot_077 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_078_used } }
+        set_global_flag = utc_slot_078_used
+        set_country_flag = utc_v39_owns_utc_slot_078
+        set_variable = { utc_v39_person_utc_slot_078 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_079_used } }
+        set_global_flag = utc_slot_079_used
+        set_country_flag = utc_v39_owns_utc_slot_079
+        set_variable = { utc_v39_person_utc_slot_079 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_080_used } }
+        set_global_flag = utc_slot_080_used
+        set_country_flag = utc_v39_owns_utc_slot_080
+        set_variable = { utc_v39_person_utc_slot_080 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_081_used } }
+        set_global_flag = utc_slot_081_used
+        set_country_flag = utc_v39_owns_utc_slot_081
+        set_variable = { utc_v39_person_utc_slot_081 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_082_used } }
+        set_global_flag = utc_slot_082_used
+        set_country_flag = utc_v39_owns_utc_slot_082
+        set_variable = { utc_v39_person_utc_slot_082 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_083_used } }
+        set_global_flag = utc_slot_083_used
+        set_country_flag = utc_v39_owns_utc_slot_083
+        set_variable = { utc_v39_person_utc_slot_083 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_084_used } }
+        set_global_flag = utc_slot_084_used
+        set_country_flag = utc_v39_owns_utc_slot_084
+        set_variable = { utc_v39_person_utc_slot_084 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_085_used } }
+        set_global_flag = utc_slot_085_used
+        set_country_flag = utc_v39_owns_utc_slot_085
+        set_variable = { utc_v39_person_utc_slot_085 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_086_used } }
+        set_global_flag = utc_slot_086_used
+        set_country_flag = utc_v39_owns_utc_slot_086
+        set_variable = { utc_v39_person_utc_slot_086 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_087_used } }
+        set_global_flag = utc_slot_087_used
+        set_country_flag = utc_v39_owns_utc_slot_087
+        set_variable = { utc_v39_person_utc_slot_087 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_088_used } }
+        set_global_flag = utc_slot_088_used
+        set_country_flag = utc_v39_owns_utc_slot_088
+        set_variable = { utc_v39_person_utc_slot_088 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_089_used } }
+        set_global_flag = utc_slot_089_used
+        set_country_flag = utc_v39_owns_utc_slot_089
+        set_variable = { utc_v39_person_utc_slot_089 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_090_used } }
+        set_global_flag = utc_slot_090_used
+        set_country_flag = utc_v39_owns_utc_slot_090
+        set_variable = { utc_v39_person_utc_slot_090 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_091_used } }
+        set_global_flag = utc_slot_091_used
+        set_country_flag = utc_v39_owns_utc_slot_091
+        set_variable = { utc_v39_person_utc_slot_091 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_092_used } }
+        set_global_flag = utc_slot_092_used
+        set_country_flag = utc_v39_owns_utc_slot_092
+        set_variable = { utc_v39_person_utc_slot_092 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_093_used } }
+        set_global_flag = utc_slot_093_used
+        set_country_flag = utc_v39_owns_utc_slot_093
+        set_variable = { utc_v39_person_utc_slot_093 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_094_used } }
+        set_global_flag = utc_slot_094_used
+        set_country_flag = utc_v39_owns_utc_slot_094
+        set_variable = { utc_v39_person_utc_slot_094 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_095_used } }
+        set_global_flag = utc_slot_095_used
+        set_country_flag = utc_v39_owns_utc_slot_095
+        set_variable = { utc_v39_person_utc_slot_095 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_096_used } }
+        set_global_flag = utc_slot_096_used
+        set_country_flag = utc_v39_owns_utc_slot_096
+        set_variable = { utc_v39_person_utc_slot_096 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_097_used } }
+        set_global_flag = utc_slot_097_used
+        set_country_flag = utc_v39_owns_utc_slot_097
+        set_variable = { utc_v39_person_utc_slot_097 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_098_used } }
+        set_global_flag = utc_slot_098_used
+        set_country_flag = utc_v39_owns_utc_slot_098
+        set_variable = { utc_v39_person_utc_slot_098 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_099_used } }
+        set_global_flag = utc_slot_099_used
+        set_country_flag = utc_v39_owns_utc_slot_099
+        set_variable = { utc_v39_person_utc_slot_099 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_100_used } }
+        set_global_flag = utc_slot_100_used
+        set_country_flag = utc_v39_owns_utc_slot_100
+        set_variable = { utc_v39_person_utc_slot_100 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_101_used } }
+        set_global_flag = utc_slot_101_used
+        set_country_flag = utc_v39_owns_utc_slot_101
+        set_variable = { utc_v39_person_utc_slot_101 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_102_used } }
+        set_global_flag = utc_slot_102_used
+        set_country_flag = utc_v39_owns_utc_slot_102
+        set_variable = { utc_v39_person_utc_slot_102 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_103_used } }
+        set_global_flag = utc_slot_103_used
+        set_country_flag = utc_v39_owns_utc_slot_103
+        set_variable = { utc_v39_person_utc_slot_103 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_104_used } }
+        set_global_flag = utc_slot_104_used
+        set_country_flag = utc_v39_owns_utc_slot_104
+        set_variable = { utc_v39_person_utc_slot_104 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_105_used } }
+        set_global_flag = utc_slot_105_used
+        set_country_flag = utc_v39_owns_utc_slot_105
+        set_variable = { utc_v39_person_utc_slot_105 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_106_used } }
+        set_global_flag = utc_slot_106_used
+        set_country_flag = utc_v39_owns_utc_slot_106
+        set_variable = { utc_v39_person_utc_slot_106 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_107_used } }
+        set_global_flag = utc_slot_107_used
+        set_country_flag = utc_v39_owns_utc_slot_107
+        set_variable = { utc_v39_person_utc_slot_107 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_108_used } }
+        set_global_flag = utc_slot_108_used
+        set_country_flag = utc_v39_owns_utc_slot_108
+        set_variable = { utc_v39_person_utc_slot_108 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_109_used } }
+        set_global_flag = utc_slot_109_used
+        set_country_flag = utc_v39_owns_utc_slot_109
+        set_variable = { utc_v39_person_utc_slot_109 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_110_used } }
+        set_global_flag = utc_slot_110_used
+        set_country_flag = utc_v39_owns_utc_slot_110
+        set_variable = { utc_v39_person_utc_slot_110 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_111_used } }
+        set_global_flag = utc_slot_111_used
+        set_country_flag = utc_v39_owns_utc_slot_111
+        set_variable = { utc_v39_person_utc_slot_111 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_112_used } }
+        set_global_flag = utc_slot_112_used
+        set_country_flag = utc_v39_owns_utc_slot_112
+        set_variable = { utc_v39_person_utc_slot_112 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_113_used } }
+        set_global_flag = utc_slot_113_used
+        set_country_flag = utc_v39_owns_utc_slot_113
+        set_variable = { utc_v39_person_utc_slot_113 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_114_used } }
+        set_global_flag = utc_slot_114_used
+        set_country_flag = utc_v39_owns_utc_slot_114
+        set_variable = { utc_v39_person_utc_slot_114 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_115_used } }
+        set_global_flag = utc_slot_115_used
+        set_country_flag = utc_v39_owns_utc_slot_115
+        set_variable = { utc_v39_person_utc_slot_115 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_116_used } }
+        set_global_flag = utc_slot_116_used
+        set_country_flag = utc_v39_owns_utc_slot_116
+        set_variable = { utc_v39_person_utc_slot_116 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_117_used } }
+        set_global_flag = utc_slot_117_used
+        set_country_flag = utc_v39_owns_utc_slot_117
+        set_variable = { utc_v39_person_utc_slot_117 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_118_used } }
+        set_global_flag = utc_slot_118_used
+        set_country_flag = utc_v39_owns_utc_slot_118
+        set_variable = { utc_v39_person_utc_slot_118 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_119_used } }
+        set_global_flag = utc_slot_119_used
+        set_country_flag = utc_v39_owns_utc_slot_119
+        set_variable = { utc_v39_person_utc_slot_119 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_120_used } }
+        set_global_flag = utc_slot_120_used
+        set_country_flag = utc_v39_owns_utc_slot_120
+        set_variable = { utc_v39_person_utc_slot_120 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_121_used } }
+        set_global_flag = utc_slot_121_used
+        set_country_flag = utc_v39_owns_utc_slot_121
+        set_variable = { utc_v39_person_utc_slot_121 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_122_used } }
+        set_global_flag = utc_slot_122_used
+        set_country_flag = utc_v39_owns_utc_slot_122
+        set_variable = { utc_v39_person_utc_slot_122 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_123_used } }
+        set_global_flag = utc_slot_123_used
+        set_country_flag = utc_v39_owns_utc_slot_123
+        set_variable = { utc_v39_person_utc_slot_123 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_124_used } }
+        set_global_flag = utc_slot_124_used
+        set_country_flag = utc_v39_owns_utc_slot_124
+        set_variable = { utc_v39_person_utc_slot_124 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_125_used } }
+        set_global_flag = utc_slot_125_used
+        set_country_flag = utc_v39_owns_utc_slot_125
+        set_variable = { utc_v39_person_utc_slot_125 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_126_used } }
+        set_global_flag = utc_slot_126_used
+        set_country_flag = utc_v39_owns_utc_slot_126
+        set_variable = { utc_v39_person_utc_slot_126 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_127_used } }
+        set_global_flag = utc_slot_127_used
+        set_country_flag = utc_v39_owns_utc_slot_127
+        set_variable = { utc_v39_person_utc_slot_127 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_128_used } }
+        set_global_flag = utc_slot_128_used
+        set_country_flag = utc_v39_owns_utc_slot_128
+        set_variable = { utc_v39_person_utc_slot_128 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_129_used } }
+        set_global_flag = utc_slot_129_used
+        set_country_flag = utc_v39_owns_utc_slot_129
+        set_variable = { utc_v39_person_utc_slot_129 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_130_used } }
+        set_global_flag = utc_slot_130_used
+        set_country_flag = utc_v39_owns_utc_slot_130
+        set_variable = { utc_v39_person_utc_slot_130 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_131_used } }
+        set_global_flag = utc_slot_131_used
+        set_country_flag = utc_v39_owns_utc_slot_131
+        set_variable = { utc_v39_person_utc_slot_131 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_132_used } }
+        set_global_flag = utc_slot_132_used
+        set_country_flag = utc_v39_owns_utc_slot_132
+        set_variable = { utc_v39_person_utc_slot_132 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_133_used } }
+        set_global_flag = utc_slot_133_used
+        set_country_flag = utc_v39_owns_utc_slot_133
+        set_variable = { utc_v39_person_utc_slot_133 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_134_used } }
+        set_global_flag = utc_slot_134_used
+        set_country_flag = utc_v39_owns_utc_slot_134
+        set_variable = { utc_v39_person_utc_slot_134 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_135_used } }
+        set_global_flag = utc_slot_135_used
+        set_country_flag = utc_v39_owns_utc_slot_135
+        set_variable = { utc_v39_person_utc_slot_135 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_136_used } }
+        set_global_flag = utc_slot_136_used
+        set_country_flag = utc_v39_owns_utc_slot_136
+        set_variable = { utc_v39_person_utc_slot_136 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_137_used } }
+        set_global_flag = utc_slot_137_used
+        set_country_flag = utc_v39_owns_utc_slot_137
+        set_variable = { utc_v39_person_utc_slot_137 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_138_used } }
+        set_global_flag = utc_slot_138_used
+        set_country_flag = utc_v39_owns_utc_slot_138
+        set_variable = { utc_v39_person_utc_slot_138 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_139_used } }
+        set_global_flag = utc_slot_139_used
+        set_country_flag = utc_v39_owns_utc_slot_139
+        set_variable = { utc_v39_person_utc_slot_139 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_140_used } }
+        set_global_flag = utc_slot_140_used
+        set_country_flag = utc_v39_owns_utc_slot_140
+        set_variable = { utc_v39_person_utc_slot_140 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_141_used } }
+        set_global_flag = utc_slot_141_used
+        set_country_flag = utc_v39_owns_utc_slot_141
+        set_variable = { utc_v39_person_utc_slot_141 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_142_used } }
+        set_global_flag = utc_slot_142_used
+        set_country_flag = utc_v39_owns_utc_slot_142
+        set_variable = { utc_v39_person_utc_slot_142 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_143_used } }
+        set_global_flag = utc_slot_143_used
+        set_country_flag = utc_v39_owns_utc_slot_143
+        set_variable = { utc_v39_person_utc_slot_143 = utc_v39_person_index }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_144_used } }
+        set_global_flag = utc_slot_144_used
+        set_country_flag = utc_v39_owns_utc_slot_144
+        set_variable = { utc_v39_person_utc_slot_144 = utc_v39_person_index }
     }
 }
-utc_allocate_shared_plain = {
+
+utc_v39_charge = {
+    if = { limit = { check_variable = { utc_v39_price = 25 } } add_political_power = -25 }
+    else_if = { limit = { check_variable = { utc_v39_price = 40 } } add_political_power = -40 }
+    else_if = { limit = { check_variable = { utc_v39_price = 60 } } add_political_power = -60 }
+    else_if = { limit = { check_variable = { utc_v39_price = 100 } } add_political_power = -100 }
+}
+
+utc_v39_generate_khrushchev = {
     if = {
-        limit = { NOT = { has_global_flag = utc_slot_001_used } }
-        recruit_character = utc_slot_001
-        if = {
-            limit = { has_character = utc_slot_001 }
-            utc_slot_001 = {
-                set_character_name = { name = $NAME$ }
+        limit = { tag = KAZ has_character = KAZ_utc_v391_khrushchev }
+        KAZ_utc_v391_khrushchev = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_khrushchev
             }
-            add_advisor_role = {
-                character = utc_slot_001
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_001
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_001_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_001_$PERSON$
-            add_political_power = -$PRICE$
         }
     }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_002_used } }
-        recruit_character = utc_slot_002
-        if = {
-            limit = { has_character = utc_slot_002 }
-            utc_slot_002 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_002
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_002
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
+    else = {
+        log = "UTC391 GENERATE khrushchev [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_khrushchev
+            name = "utc_person_khrushchev"
+            portraits = { civilian = { large = GFX_portrait_UKR_nikita_khrushchev } army = { small = GFX_portrait_UKR_nikita_khrushchev } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { popular_figurehead }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_khrushchev = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
                 }
-                activate = no
             }
-            set_global_flag = utc_slot_002_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_002_$PERSON$
-            add_political_power = -$PRICE$
         }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_003_used } }
-        recruit_character = utc_slot_003
-        if = {
-            limit = { has_character = utc_slot_003 }
-            utc_slot_003 = {
-                set_character_name = { name = $NAME$ }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
             }
-            add_advisor_role = {
-                character = utc_slot_003
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_003
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_003_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_003_$PERSON$
-            add_political_power = -$PRICE$
+            set_character_name = { name = "utc_person_khrushchev" }
+            set_character_flag = utc_v39_role_khrushchev
         }
+        every_character = { clr_character_flag = utc_v39_existing_character }
     }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_004_used } }
-        recruit_character = utc_slot_004
-        if = {
-            limit = { has_character = utc_slot_004 }
-            utc_slot_004 = {
-                set_character_name = { name = $NAME$ }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_khrushchev KAZ_utc_v391_khrushchev = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_khrushchev has_advisor_role = political_advisor }
             }
-            add_advisor_role = {
-                character = utc_slot_004
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_004
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_004_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_004_$PERSON$
-            add_political_power = -$PRICE$
         }
+        set_country_flag = utc_v39_generated_khrushchev
     }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_005_used } }
-        recruit_character = utc_slot_005
-        if = {
-            limit = { has_character = utc_slot_005 }
-            utc_slot_005 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_005
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_005
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_005_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_005_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_006_used } }
-        recruit_character = utc_slot_006
-        if = {
-            limit = { has_character = utc_slot_006 }
-            utc_slot_006 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_006
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_006
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_006_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_006_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_007_used } }
-        recruit_character = utc_slot_007
-        if = {
-            limit = { has_character = utc_slot_007 }
-            utc_slot_007 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_007
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_007
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_007_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_007_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_008_used } }
-        recruit_character = utc_slot_008
-        if = {
-            limit = { has_character = utc_slot_008 }
-            utc_slot_008 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_008
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_008
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_008_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_008_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_009_used } }
-        recruit_character = utc_slot_009
-        if = {
-            limit = { has_character = utc_slot_009 }
-            utc_slot_009 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_009
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_009
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_009_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_009_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_010_used } }
-        recruit_character = utc_slot_010
-        if = {
-            limit = { has_character = utc_slot_010 }
-            utc_slot_010 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_010
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_010
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_010_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_010_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_011_used } }
-        recruit_character = utc_slot_011
-        if = {
-            limit = { has_character = utc_slot_011 }
-            utc_slot_011 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_011
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_011
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_011_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_011_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_012_used } }
-        recruit_character = utc_slot_012
-        if = {
-            limit = { has_character = utc_slot_012 }
-            utc_slot_012 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_012
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_012
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_012_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_012_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_013_used } }
-        recruit_character = utc_slot_013
-        if = {
-            limit = { has_character = utc_slot_013 }
-            utc_slot_013 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_013
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_013
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_013_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_013_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_014_used } }
-        recruit_character = utc_slot_014
-        if = {
-            limit = { has_character = utc_slot_014 }
-            utc_slot_014 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_014
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_014
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_014_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_014_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_015_used } }
-        recruit_character = utc_slot_015
-        if = {
-            limit = { has_character = utc_slot_015 }
-            utc_slot_015 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_015
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_015
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_015_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_015_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_016_used } }
-        recruit_character = utc_slot_016
-        if = {
-            limit = { has_character = utc_slot_016 }
-            utc_slot_016 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_016
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_016
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_016_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_016_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_017_used } }
-        recruit_character = utc_slot_017
-        if = {
-            limit = { has_character = utc_slot_017 }
-            utc_slot_017 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_017
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_017
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_017_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_017_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_018_used } }
-        recruit_character = utc_slot_018
-        if = {
-            limit = { has_character = utc_slot_018 }
-            utc_slot_018 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_018
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_018
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_018_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_018_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_019_used } }
-        recruit_character = utc_slot_019
-        if = {
-            limit = { has_character = utc_slot_019 }
-            utc_slot_019 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_019
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_019
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_019_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_019_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_020_used } }
-        recruit_character = utc_slot_020
-        if = {
-            limit = { has_character = utc_slot_020 }
-            utc_slot_020 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_020
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_020
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_020_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_020_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_021_used } }
-        recruit_character = utc_slot_021
-        if = {
-            limit = { has_character = utc_slot_021 }
-            utc_slot_021 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_021
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_021
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_021_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_021_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_022_used } }
-        recruit_character = utc_slot_022
-        if = {
-            limit = { has_character = utc_slot_022 }
-            utc_slot_022 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_022
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_022
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_022_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_022_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_023_used } }
-        recruit_character = utc_slot_023
-        if = {
-            limit = { has_character = utc_slot_023 }
-            utc_slot_023 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_023
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_023
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_023_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_023_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
-    else_if = {
-        limit = { NOT = { has_global_flag = utc_slot_024_used } }
-        recruit_character = utc_slot_024
-        if = {
-            limit = { has_character = utc_slot_024 }
-            utc_slot_024 = {
-                set_character_name = { name = $NAME$ }
-            }
-            add_advisor_role = {
-                character = utc_slot_024
-                advisor = {
-                    slot = political_advisor
-                    idea_token = utc_slot_024
-                    cost = 100
-                    traits = { $TRAIT$ }
-                    allowed = { always = yes }
-                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
-                    ai_will_do = { factor = 0 }
-                }
-                activate = no
-            }
-            set_global_flag = utc_slot_024_used
-            set_country_flag = utc_received_$PERSON$
-            set_country_flag = utc_owns_utc_slot_024_$PERSON$
-            add_political_power = -$PRICE$
-        }
-    }
+    if = { limit = { has_country_flag = utc_v39_generated_khrushchev } log = "UTC391 ADVISOR khrushchev [This.GetTag]" }
 }
+
 utc_allocate_khrushchev = {
-    utc_allocate_shared_portrait = { PERSON = khrushchev NAME = utc_person_khrushchev TRAIT = popular_figurehead PRICE = $PRICE$ PORTRAIT = GFX_portrait_UKR_nikita_khrushchev }
+    log = "UTC391 CANDIDATE khrushchev [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_khrushchev = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_khrushchev
+        utc_v39_generate_khrushchev = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_khrushchev }
+            set_temp_variable = { utc_v39_person_index = 1 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_khrushchev
+            set_country_flag = utc_v38_active_khrushchev
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT khrushchev [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.1 } }
+            utc_v39_notify_khrushchev = yes
+        }
+    }
 }
+
+utc_v39_generate_mikoyan = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_mikoyan }
+        KAZ_utc_v391_mikoyan = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_mikoyan
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE mikoyan [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_mikoyan
+            name = "utc_person_mikoyan"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { financial_expert }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_mikoyan = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_mikoyan" }
+            set_character_flag = utc_v39_role_mikoyan
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_mikoyan KAZ_utc_v391_mikoyan = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_mikoyan has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_mikoyan
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_mikoyan } log = "UTC391 ADVISOR mikoyan [This.GetTag]" }
+}
+
 utc_allocate_mikoyan = {
-    utc_allocate_shared_plain = { PERSON = mikoyan NAME = utc_person_mikoyan TRAIT = financial_expert PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE mikoyan [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_mikoyan = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_mikoyan
+        utc_v39_generate_mikoyan = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_mikoyan }
+            set_temp_variable = { utc_v39_person_index = 2 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_mikoyan
+            set_country_flag = utc_v38_active_mikoyan
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT mikoyan [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.2 } }
+            utc_v39_notify_mikoyan = yes
+        }
+    }
 }
+
+utc_v39_generate_eliava = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_eliava }
+        KAZ_utc_v391_eliava = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_eliava
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE eliava [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_eliava
+            name = "utc_person_eliava"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { captain_of_industry }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_eliava = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_eliava" }
+            set_character_flag = utc_v39_role_eliava
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_eliava KAZ_utc_v391_eliava = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_eliava has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_eliava
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_eliava } log = "UTC391 ADVISOR eliava [This.GetTag]" }
+}
+
 utc_allocate_eliava = {
-    utc_allocate_shared_plain = { PERSON = eliava NAME = utc_person_eliava TRAIT = captain_of_industry PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE eliava [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_eliava = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_eliava
+        utc_v39_generate_eliava = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_eliava }
+            set_temp_variable = { utc_v39_person_index = 3 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_eliava
+            set_country_flag = utc_v38_active_eliava
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT eliava [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.3 } }
+            utc_v39_notify_eliava = yes
+        }
+    }
 }
+
+utc_v39_generate_tsf_lavrentiy_beria = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_lavrentiy_beria }
+        KAZ_utc_v391_tsf_lavrentiy_beria = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_tsf_lavrentiy_beria
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE tsf_lavrentiy_beria [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_tsf_lavrentiy_beria
+            name = "utc_person_tsf_lavrentiy_beria"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { prince_of_terror }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_tsf_lavrentiy_beria = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_tsf_lavrentiy_beria" }
+            set_character_flag = utc_v39_role_tsf_lavrentiy_beria
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_tsf_lavrentiy_beria KAZ_utc_v391_tsf_lavrentiy_beria = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_tsf_lavrentiy_beria has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_tsf_lavrentiy_beria
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_tsf_lavrentiy_beria } log = "UTC391 ADVISOR tsf_lavrentiy_beria [This.GetTag]" }
+}
+
 utc_allocate_tsf_lavrentiy_beria = {
-    utc_allocate_shared_plain = { PERSON = tsf_lavrentiy_beria NAME = utc_person_tsf_lavrentiy_beria TRAIT = prince_of_terror PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE tsf_lavrentiy_beria [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_tsf_lavrentiy_beria = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_tsf_lavrentiy_beria
+        utc_v39_generate_tsf_lavrentiy_beria = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_tsf_lavrentiy_beria }
+            set_temp_variable = { utc_v39_person_index = 4 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_tsf_lavrentiy_beria
+            set_country_flag = utc_v38_active_tsf_lavrentiy_beria
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT tsf_lavrentiy_beria [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.4 } }
+            utc_v39_notify_tsf_lavrentiy_beria = yes
+        }
+    }
 }
+
+utc_v39_generate_tsf_filipp_makharadze = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_filipp_makharadze }
+        KAZ_utc_v391_tsf_filipp_makharadze = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_tsf_filipp_makharadze
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE tsf_filipp_makharadze [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_tsf_filipp_makharadze
+            name = "utc_person_tsf_filipp_makharadze"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { silent_workhorse }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_tsf_filipp_makharadze = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_tsf_filipp_makharadze" }
+            set_character_flag = utc_v39_role_tsf_filipp_makharadze
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_tsf_filipp_makharadze KAZ_utc_v391_tsf_filipp_makharadze = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_tsf_filipp_makharadze has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_tsf_filipp_makharadze
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_tsf_filipp_makharadze } log = "UTC391 ADVISOR tsf_filipp_makharadze [This.GetTag]" }
+}
+
 utc_allocate_tsf_filipp_makharadze = {
-    utc_allocate_shared_plain = { PERSON = tsf_filipp_makharadze NAME = utc_person_tsf_filipp_makharadze TRAIT = silent_workhorse PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE tsf_filipp_makharadze [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_tsf_filipp_makharadze = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_tsf_filipp_makharadze
+        utc_v39_generate_tsf_filipp_makharadze = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_tsf_filipp_makharadze }
+            set_temp_variable = { utc_v39_person_index = 5 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_tsf_filipp_makharadze
+            set_country_flag = utc_v38_active_tsf_filipp_makharadze
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT tsf_filipp_makharadze [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.5 } }
+            utc_v39_notify_tsf_filipp_makharadze = yes
+        }
+    }
 }
+
+utc_v39_generate_tsf_mikhail_tskhakaya = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_mikhail_tskhakaya }
+        KAZ_utc_v391_tsf_mikhail_tskhakaya = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_tsf_mikhail_tskhakaya
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE tsf_mikhail_tskhakaya [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_tsf_mikhail_tskhakaya
+            name = "utc_person_tsf_mikhail_tskhakaya"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { ideological_crusader }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_tsf_mikhail_tskhakaya = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_tsf_mikhail_tskhakaya" }
+            set_character_flag = utc_v39_role_tsf_mikhail_tskhakaya
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_tsf_mikhail_tskhakaya KAZ_utc_v391_tsf_mikhail_tskhakaya = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_tsf_mikhail_tskhakaya has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_tsf_mikhail_tskhakaya
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_tsf_mikhail_tskhakaya } log = "UTC391 ADVISOR tsf_mikhail_tskhakaya [This.GetTag]" }
+}
+
 utc_allocate_tsf_mikhail_tskhakaya = {
-    utc_allocate_shared_plain = { PERSON = tsf_mikhail_tskhakaya NAME = utc_person_tsf_mikhail_tskhakaya TRAIT = ideological_crusader PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE tsf_mikhail_tskhakaya [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_tsf_mikhail_tskhakaya = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_tsf_mikhail_tskhakaya
+        utc_v39_generate_tsf_mikhail_tskhakaya = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_tsf_mikhail_tskhakaya }
+            set_temp_variable = { utc_v39_person_index = 6 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_tsf_mikhail_tskhakaya
+            set_country_flag = utc_v38_active_tsf_mikhail_tskhakaya
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT tsf_mikhail_tskhakaya [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.6 } }
+            utc_v39_notify_tsf_mikhail_tskhakaya = yes
+        }
+    }
 }
+
+utc_v39_generate_tsf_abel_yenukidze = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_abel_yenukidze }
+        KAZ_utc_v391_tsf_abel_yenukidze = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_tsf_abel_yenukidze
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE tsf_abel_yenukidze [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_tsf_abel_yenukidze
+            name = "utc_person_tsf_abel_yenukidze"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { silent_workhorse }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_tsf_abel_yenukidze = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_tsf_abel_yenukidze" }
+            set_character_flag = utc_v39_role_tsf_abel_yenukidze
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_tsf_abel_yenukidze KAZ_utc_v391_tsf_abel_yenukidze = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_tsf_abel_yenukidze has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_tsf_abel_yenukidze
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_tsf_abel_yenukidze } log = "UTC391 ADVISOR tsf_abel_yenukidze [This.GetTag]" }
+}
+
 utc_allocate_tsf_abel_yenukidze = {
-    utc_allocate_shared_plain = { PERSON = tsf_abel_yenukidze NAME = utc_person_tsf_abel_yenukidze TRAIT = silent_workhorse PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE tsf_abel_yenukidze [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_tsf_abel_yenukidze = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_tsf_abel_yenukidze
+        utc_v39_generate_tsf_abel_yenukidze = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_tsf_abel_yenukidze }
+            set_temp_variable = { utc_v39_person_index = 7 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_tsf_abel_yenukidze
+            set_country_flag = utc_v38_active_tsf_abel_yenukidze
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT tsf_abel_yenukidze [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.7 } }
+            utc_v39_notify_tsf_abel_yenukidze = yes
+        }
+    }
 }
+
+utc_v39_generate_tsf_agasi_khanjian = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_agasi_khanjian }
+        KAZ_utc_v391_tsf_agasi_khanjian = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_tsf_agasi_khanjian
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE tsf_agasi_khanjian [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_tsf_agasi_khanjian
+            name = "utc_person_tsf_agasi_khanjian"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { popular_figurehead }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_tsf_agasi_khanjian = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_tsf_agasi_khanjian" }
+            set_character_flag = utc_v39_role_tsf_agasi_khanjian
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_tsf_agasi_khanjian KAZ_utc_v391_tsf_agasi_khanjian = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_tsf_agasi_khanjian has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_tsf_agasi_khanjian
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_tsf_agasi_khanjian } log = "UTC391 ADVISOR tsf_agasi_khanjian [This.GetTag]" }
+}
+
 utc_allocate_tsf_agasi_khanjian = {
-    utc_allocate_shared_plain = { PERSON = tsf_agasi_khanjian NAME = utc_person_tsf_agasi_khanjian TRAIT = popular_figurehead PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE tsf_agasi_khanjian [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_tsf_agasi_khanjian = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_tsf_agasi_khanjian
+        utc_v39_generate_tsf_agasi_khanjian = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_tsf_agasi_khanjian }
+            set_temp_variable = { utc_v39_person_index = 8 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_tsf_agasi_khanjian
+            set_country_flag = utc_v38_active_tsf_agasi_khanjian
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT tsf_agasi_khanjian [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.8 } }
+            utc_v39_notify_tsf_agasi_khanjian = yes
+        }
+    }
 }
+
+utc_v39_generate_tsf_yeghishe_charents = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_yeghishe_charents }
+        KAZ_utc_v391_tsf_yeghishe_charents = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_tsf_yeghishe_charents
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE tsf_yeghishe_charents [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_tsf_yeghishe_charents
+            name = "utc_person_tsf_yeghishe_charents"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { popular_figurehead }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_tsf_yeghishe_charents = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_tsf_yeghishe_charents" }
+            set_character_flag = utc_v39_role_tsf_yeghishe_charents
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_tsf_yeghishe_charents KAZ_utc_v391_tsf_yeghishe_charents = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_tsf_yeghishe_charents has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_tsf_yeghishe_charents
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_tsf_yeghishe_charents } log = "UTC391 ADVISOR tsf_yeghishe_charents [This.GetTag]" }
+}
+
 utc_allocate_tsf_yeghishe_charents = {
-    utc_allocate_shared_plain = { PERSON = tsf_yeghishe_charents NAME = utc_person_tsf_yeghishe_charents TRAIT = popular_figurehead PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE tsf_yeghishe_charents [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_tsf_yeghishe_charents = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_tsf_yeghishe_charents
+        utc_v39_generate_tsf_yeghishe_charents = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_tsf_yeghishe_charents }
+            set_temp_variable = { utc_v39_person_index = 9 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_tsf_yeghishe_charents
+            set_country_flag = utc_v38_active_tsf_yeghishe_charents
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT tsf_yeghishe_charents [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.9 } }
+            utc_v39_notify_tsf_yeghishe_charents = yes
+        }
+    }
 }
+
+utc_v39_generate_tsf_avetik_isahakyan = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_avetik_isahakyan }
+        KAZ_utc_v391_tsf_avetik_isahakyan = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_tsf_avetik_isahakyan
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE tsf_avetik_isahakyan [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_tsf_avetik_isahakyan
+            name = "utc_person_tsf_avetik_isahakyan"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { popular_figurehead }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_tsf_avetik_isahakyan = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_tsf_avetik_isahakyan" }
+            set_character_flag = utc_v39_role_tsf_avetik_isahakyan
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_tsf_avetik_isahakyan KAZ_utc_v391_tsf_avetik_isahakyan = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_tsf_avetik_isahakyan has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_tsf_avetik_isahakyan
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_tsf_avetik_isahakyan } log = "UTC391 ADVISOR tsf_avetik_isahakyan [This.GetTag]" }
+}
+
 utc_allocate_tsf_avetik_isahakyan = {
-    utc_allocate_shared_plain = { PERSON = tsf_avetik_isahakyan NAME = utc_person_tsf_avetik_isahakyan TRAIT = popular_figurehead PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE tsf_avetik_isahakyan [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_tsf_avetik_isahakyan = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_tsf_avetik_isahakyan
+        utc_v39_generate_tsf_avetik_isahakyan = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_tsf_avetik_isahakyan }
+            set_temp_variable = { utc_v39_person_index = 10 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_tsf_avetik_isahakyan
+            set_country_flag = utc_v38_active_tsf_avetik_isahakyan
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT tsf_avetik_isahakyan [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.10 } }
+            utc_v39_notify_tsf_avetik_isahakyan = yes
+        }
+    }
 }
+
+utc_v39_generate_tsf_martiros_saryan = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_tsf_martiros_saryan }
+        KAZ_utc_v391_tsf_martiros_saryan = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_tsf_martiros_saryan
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE tsf_martiros_saryan [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_tsf_martiros_saryan
+            name = "utc_person_tsf_martiros_saryan"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { popular_figurehead }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_tsf_martiros_saryan = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_tsf_martiros_saryan" }
+            set_character_flag = utc_v39_role_tsf_martiros_saryan
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_tsf_martiros_saryan KAZ_utc_v391_tsf_martiros_saryan = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_tsf_martiros_saryan has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_tsf_martiros_saryan
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_tsf_martiros_saryan } log = "UTC391 ADVISOR tsf_martiros_saryan [This.GetTag]" }
+}
+
 utc_allocate_tsf_martiros_saryan = {
-    utc_allocate_shared_plain = { PERSON = tsf_martiros_saryan NAME = utc_person_tsf_martiros_saryan TRAIT = popular_figurehead PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE tsf_martiros_saryan [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_tsf_martiros_saryan = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_tsf_martiros_saryan
+        utc_v39_generate_tsf_martiros_saryan = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_tsf_martiros_saryan }
+            set_temp_variable = { utc_v39_person_index = 11 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_tsf_martiros_saryan
+            set_country_flag = utc_v38_active_tsf_martiros_saryan
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT tsf_martiros_saryan [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.11 } }
+            utc_v39_notify_tsf_martiros_saryan = yes
+        }
+    }
 }
+
+utc_v39_generate_ukr_pavel_postyshev = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_pavel_postyshev }
+        KAZ_utc_v391_ukr_pavel_postyshev = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_ukr_pavel_postyshev
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE ukr_pavel_postyshev [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_ukr_pavel_postyshev
+            name = "utc_person_ukr_pavel_postyshev"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { UKR_trait_hardliner }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_ukr_pavel_postyshev = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_ukr_pavel_postyshev" }
+            set_character_flag = utc_v39_role_ukr_pavel_postyshev
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_ukr_pavel_postyshev KAZ_utc_v391_ukr_pavel_postyshev = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_ukr_pavel_postyshev has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_ukr_pavel_postyshev
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_ukr_pavel_postyshev } log = "UTC391 ADVISOR ukr_pavel_postyshev [This.GetTag]" }
+}
+
 utc_allocate_ukr_pavel_postyshev = {
-    utc_allocate_shared_plain = { PERSON = ukr_pavel_postyshev NAME = utc_person_ukr_pavel_postyshev TRAIT = UKR_trait_hardliner PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE ukr_pavel_postyshev [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_ukr_pavel_postyshev = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_ukr_pavel_postyshev
+        utc_v39_generate_ukr_pavel_postyshev = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_ukr_pavel_postyshev }
+            set_temp_variable = { utc_v39_person_index = 12 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_ukr_pavel_postyshev
+            set_country_flag = utc_v38_active_ukr_pavel_postyshev
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT ukr_pavel_postyshev [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.12 } }
+            utc_v39_notify_ukr_pavel_postyshev = yes
+        }
+    }
 }
+
+utc_v39_generate_ukr_demian_korotchenko = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_demian_korotchenko }
+        KAZ_utc_v391_ukr_demian_korotchenko = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_ukr_demian_korotchenko
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE ukr_demian_korotchenko [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_ukr_demian_korotchenko
+            name = "utc_person_ukr_demian_korotchenko"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { UKR_trait_security_chief }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_ukr_demian_korotchenko = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_ukr_demian_korotchenko" }
+            set_character_flag = utc_v39_role_ukr_demian_korotchenko
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_ukr_demian_korotchenko KAZ_utc_v391_ukr_demian_korotchenko = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_ukr_demian_korotchenko has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_ukr_demian_korotchenko
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_ukr_demian_korotchenko } log = "UTC391 ADVISOR ukr_demian_korotchenko [This.GetTag]" }
+}
+
 utc_allocate_ukr_demian_korotchenko = {
-    utc_allocate_shared_plain = { PERSON = ukr_demian_korotchenko NAME = utc_person_ukr_demian_korotchenko TRAIT = UKR_trait_security_chief PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE ukr_demian_korotchenko [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_ukr_demian_korotchenko = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_ukr_demian_korotchenko
+        utc_v39_generate_ukr_demian_korotchenko = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_ukr_demian_korotchenko }
+            set_temp_variable = { utc_v39_person_index = 13 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_ukr_demian_korotchenko
+            set_country_flag = utc_v38_active_ukr_demian_korotchenko
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT ukr_demian_korotchenko [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.13 } }
+            utc_v39_notify_ukr_demian_korotchenko = yes
+        }
+    }
 }
+
+utc_v39_generate_ukr_ivan_dubovyi = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_ivan_dubovyi }
+        KAZ_utc_v391_ukr_ivan_dubovyi = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_ukr_ivan_dubovyi
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE ukr_ivan_dubovyi [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_ukr_ivan_dubovyi
+            name = "utc_person_ukr_ivan_dubovyi"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { UKR_trait_industrializer }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_ukr_ivan_dubovyi = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_ukr_ivan_dubovyi" }
+            set_character_flag = utc_v39_role_ukr_ivan_dubovyi
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_ukr_ivan_dubovyi KAZ_utc_v391_ukr_ivan_dubovyi = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_ukr_ivan_dubovyi has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_ukr_ivan_dubovyi
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_ukr_ivan_dubovyi } log = "UTC391 ADVISOR ukr_ivan_dubovyi [This.GetTag]" }
+}
+
 utc_allocate_ukr_ivan_dubovyi = {
-    utc_allocate_shared_plain = { PERSON = ukr_ivan_dubovyi NAME = utc_person_ukr_ivan_dubovyi TRAIT = UKR_trait_industrializer PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE ukr_ivan_dubovyi [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_ukr_ivan_dubovyi = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_ukr_ivan_dubovyi
+        utc_v39_generate_ukr_ivan_dubovyi = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_ukr_ivan_dubovyi }
+            set_temp_variable = { utc_v39_person_index = 14 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_ukr_ivan_dubovyi
+            set_country_flag = utc_v38_active_ukr_ivan_dubovyi
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT ukr_ivan_dubovyi [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.14 } }
+            utc_v39_notify_ukr_ivan_dubovyi = yes
+        }
+    }
 }
+
+utc_v39_generate_ukr_vasyl_poroiko = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_vasyl_poroiko }
+        KAZ_utc_v391_ukr_vasyl_poroiko = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_ukr_vasyl_poroiko
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE ukr_vasyl_poroiko [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_ukr_vasyl_poroiko
+            name = "utc_person_ukr_vasyl_poroiko"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { UKR_trait_mic_boss }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_ukr_vasyl_poroiko = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_ukr_vasyl_poroiko" }
+            set_character_flag = utc_v39_role_ukr_vasyl_poroiko
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_ukr_vasyl_poroiko KAZ_utc_v391_ukr_vasyl_poroiko = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_ukr_vasyl_poroiko has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_ukr_vasyl_poroiko
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_ukr_vasyl_poroiko } log = "UTC391 ADVISOR ukr_vasyl_poroiko [This.GetTag]" }
+}
+
 utc_allocate_ukr_vasyl_poroiko = {
-    utc_allocate_shared_plain = { PERSON = ukr_vasyl_poroiko NAME = utc_person_ukr_vasyl_poroiko TRAIT = UKR_trait_mic_boss PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE ukr_vasyl_poroiko [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_ukr_vasyl_poroiko = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_ukr_vasyl_poroiko
+        utc_v39_generate_ukr_vasyl_poroiko = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_ukr_vasyl_poroiko }
+            set_temp_variable = { utc_v39_person_index = 15 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_ukr_vasyl_poroiko
+            set_country_flag = utc_v38_active_ukr_vasyl_poroiko
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT ukr_vasyl_poroiko [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.15 } }
+            utc_v39_notify_ukr_vasyl_poroiko = yes
+        }
+    }
 }
+
+utc_v39_generate_ukr_oleksandr_serdiuk = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_oleksandr_serdiuk }
+        KAZ_utc_v391_ukr_oleksandr_serdiuk = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_ukr_oleksandr_serdiuk
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE ukr_oleksandr_serdiuk [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_ukr_oleksandr_serdiuk
+            name = "utc_person_ukr_oleksandr_serdiuk"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { UKR_trait_kolkhoz_boss }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_ukr_oleksandr_serdiuk = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_ukr_oleksandr_serdiuk" }
+            set_character_flag = utc_v39_role_ukr_oleksandr_serdiuk
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_ukr_oleksandr_serdiuk KAZ_utc_v391_ukr_oleksandr_serdiuk = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_ukr_oleksandr_serdiuk has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_ukr_oleksandr_serdiuk
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_ukr_oleksandr_serdiuk } log = "UTC391 ADVISOR ukr_oleksandr_serdiuk [This.GetTag]" }
+}
+
 utc_allocate_ukr_oleksandr_serdiuk = {
-    utc_allocate_shared_plain = { PERSON = ukr_oleksandr_serdiuk NAME = utc_person_ukr_oleksandr_serdiuk TRAIT = UKR_trait_kolkhoz_boss PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE ukr_oleksandr_serdiuk [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_ukr_oleksandr_serdiuk = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_ukr_oleksandr_serdiuk
+        utc_v39_generate_ukr_oleksandr_serdiuk = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_ukr_oleksandr_serdiuk }
+            set_temp_variable = { utc_v39_person_index = 16 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_ukr_oleksandr_serdiuk
+            set_country_flag = utc_v38_active_ukr_oleksandr_serdiuk
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT ukr_oleksandr_serdiuk [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.16 } }
+            utc_v39_notify_ukr_oleksandr_serdiuk = yes
+        }
+    }
 }
+
+utc_v39_generate_ukr_stepan_ivashchenko = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_stepan_ivashchenko }
+        KAZ_utc_v391_ukr_stepan_ivashchenko = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_ukr_stepan_ivashchenko
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE ukr_stepan_ivashchenko [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_ukr_stepan_ivashchenko
+            name = "utc_person_ukr_stepan_ivashchenko"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { UKR_trait_agrarian_chief }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_ukr_stepan_ivashchenko = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_ukr_stepan_ivashchenko" }
+            set_character_flag = utc_v39_role_ukr_stepan_ivashchenko
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_ukr_stepan_ivashchenko KAZ_utc_v391_ukr_stepan_ivashchenko = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_ukr_stepan_ivashchenko has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_ukr_stepan_ivashchenko
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_ukr_stepan_ivashchenko } log = "UTC391 ADVISOR ukr_stepan_ivashchenko [This.GetTag]" }
+}
+
 utc_allocate_ukr_stepan_ivashchenko = {
-    utc_allocate_shared_plain = { PERSON = ukr_stepan_ivashchenko NAME = utc_person_ukr_stepan_ivashchenko TRAIT = UKR_trait_agrarian_chief PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE ukr_stepan_ivashchenko [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_ukr_stepan_ivashchenko = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_ukr_stepan_ivashchenko
+        utc_v39_generate_ukr_stepan_ivashchenko = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_ukr_stepan_ivashchenko }
+            set_temp_variable = { utc_v39_person_index = 17 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_ukr_stepan_ivashchenko
+            set_country_flag = utc_v38_active_ukr_stepan_ivashchenko
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT ukr_stepan_ivashchenko [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.17 } }
+            utc_v39_notify_ukr_stepan_ivashchenko = yes
+        }
+    }
 }
+
+utc_v39_generate_ukr_ivan_kondratiev = {
+    if = {
+        limit = { tag = KAZ has_character = KAZ_utc_v391_ukr_ivan_kondratiev }
+        KAZ_utc_v391_ukr_ivan_kondratiev = {
+            if = {
+                limit = { has_advisor_role = political_advisor }
+                set_character_flag = utc_v39_role_ukr_ivan_kondratiev
+            }
+        }
+    }
+    else = {
+        log = "UTC391 GENERATE ukr_ivan_kondratiev [This.GetTag]"
+        every_character = { set_character_flag = utc_v39_existing_character }
+        generate_character = {
+            token_base = utc_v39_ukr_ivan_kondratiev
+            name = "utc_person_ukr_ivan_kondratiev"
+            portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
+            advisor = {
+                slot = political_advisor
+                cost = 100
+                traits = { UKR_trait_planner }
+                allowed = { always = yes }
+                available = { utc_v39_entitled_ukr_ivan_kondratiev = yes }
+                can_be_fired = yes
+                ai_will_do = {
+                    factor = 1
+                    modifier = { factor = 0 NOT = { has_global_flag = utc_ai_recruit_enabled } }
+                    modifier = { factor = 0 has_political_power < 250 }
+                }
+            }
+        }
+        every_character = {
+            limit = {
+                NOT = { has_character_flag = utc_v39_existing_character }
+                has_advisor_role = political_advisor
+            }
+            set_character_name = { name = "utc_person_ukr_ivan_kondratiev" }
+            set_character_flag = utc_v39_role_ukr_ivan_kondratiev
+        }
+        every_character = { clr_character_flag = utc_v39_existing_character }
+    }
+    if = {
+        limit = {
+            OR = {
+                AND = { tag = KAZ has_character = KAZ_utc_v391_ukr_ivan_kondratiev KAZ_utc_v391_ukr_ivan_kondratiev = { has_advisor_role = political_advisor } }
+                any_character = { has_character_flag = utc_v39_role_ukr_ivan_kondratiev has_advisor_role = political_advisor }
+            }
+        }
+        set_country_flag = utc_v39_generated_ukr_ivan_kondratiev
+    }
+    if = { limit = { has_country_flag = utc_v39_generated_ukr_ivan_kondratiev } log = "UTC391 ADVISOR ukr_ivan_kondratiev [This.GetTag]" }
+}
+
 utc_allocate_ukr_ivan_kondratiev = {
-    utc_allocate_shared_plain = { PERSON = ukr_ivan_kondratiev NAME = utc_person_ukr_ivan_kondratiev TRAIT = UKR_trait_planner PRICE = $PRICE$ }
+    log = "UTC391 CANDIDATE ukr_ivan_kondratiev [This.GetTag]"
+    if = {
+        limit = {
+            utc_can_ukr_ivan_kondratiev = yes
+            utc_has_capacity = yes
+            NOT = { has_country_flag = utc_pause_recruit }
+            utc_v39_can_pay = yes
+        }
+        clr_country_flag = utc_v39_generated_ukr_ivan_kondratiev
+        utc_v39_generate_ukr_ivan_kondratiev = yes
+        if = {
+            limit = { has_country_flag = utc_v39_generated_ukr_ivan_kondratiev }
+            set_temp_variable = { utc_v39_person_index = 18 }
+            utc_v39_reserve_slot = yes
+            set_country_flag = utc_received_ukr_ivan_kondratiev
+            set_country_flag = utc_v38_active_ukr_ivan_kondratiev
+            utc_v39_charge = yes
+            set_country_flag = utc_v391_transaction_done
+            log = "UTC391 COMMIT ukr_ivan_kondratiev [This.GetTag]"
+            if = { limit = { is_ai = no OR = { has_country_flag = utc_v391_manual NOT = { has_country_flag = utc_mute_results } } } country_event = { id = utc_v391.18 } }
+            utc_v39_notify_ukr_ivan_kondratiev = yes
+        }
+    }
 }

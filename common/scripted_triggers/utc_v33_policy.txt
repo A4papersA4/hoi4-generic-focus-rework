@@ -1,0 +1,181 @@
+utc_v33_ai_allowed = { has_global_flag = utc_ai_recruit_enabled is_ai = yes union_talent_is_member = yes NOT = { has_country_flag = utc_pause_recruit } }
+utc_v33_source_khrushchev = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_khrushchev = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_khrushchev }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_mikoyan = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_mikoyan = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_mikoyan }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_eliava = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_eliava = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_eliava }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_tsf_lavrentiy_beria = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_tsf_lavrentiy_beria = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_tsf_lavrentiy_beria }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_tsf_filipp_makharadze = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_tsf_filipp_makharadze = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_tsf_filipp_makharadze }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_tsf_mikhail_tskhakaya = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_tsf_mikhail_tskhakaya = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_tsf_mikhail_tskhakaya }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_tsf_abel_yenukidze = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_tsf_abel_yenukidze = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_tsf_abel_yenukidze }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_tsf_agasi_khanjian = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_tsf_agasi_khanjian = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_tsf_agasi_khanjian }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_tsf_yeghishe_charents = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_tsf_yeghishe_charents = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_tsf_yeghishe_charents }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_tsf_avetik_isahakyan = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_tsf_avetik_isahakyan = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_tsf_avetik_isahakyan }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_tsf_martiros_saryan = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_tsf_martiros_saryan = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_tsf_martiros_saryan }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_ukr_pavel_postyshev = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_ukr_pavel_postyshev = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_ukr_pavel_postyshev }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_ukr_demian_korotchenko = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_ukr_demian_korotchenko = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_ukr_demian_korotchenko }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_ukr_ivan_dubovyi = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_ukr_ivan_dubovyi = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_ukr_ivan_dubovyi }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_ukr_vasyl_poroiko = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_ukr_vasyl_poroiko = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_ukr_vasyl_poroiko }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_ukr_oleksandr_serdiuk = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_ukr_oleksandr_serdiuk = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_ukr_oleksandr_serdiuk }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_ukr_stepan_ivashchenko = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_ukr_stepan_ivashchenko = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_ukr_stepan_ivashchenko }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}
+utc_v33_source_ukr_ivan_kondratiev = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        utc_v39_hosts_ukr_ivan_kondratiev = yes
+        NOT = { has_war_with = PREV }
+        NOT = { has_country_flag = utc_protect_ukr_ivan_kondratiev }
+        OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+    }
+}

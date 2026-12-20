@@ -1,0 +1,25 @@
+add_namespace = utc_v391
+country_event = { id = utc_v391.1 title = utc_v391_success desc = utc_v391_result_khrushchev is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.2 title = utc_v391_success desc = utc_v391_result_mikoyan is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.3 title = utc_v391_success desc = utc_v391_result_eliava is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.4 title = utc_v391_success desc = utc_v391_result_tsf_lavrentiy_beria is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.5 title = utc_v391_success desc = utc_v391_result_tsf_filipp_makharadze is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.6 title = utc_v391_success desc = utc_v391_result_tsf_mikhail_tskhakaya is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.7 title = utc_v391_success desc = utc_v391_result_tsf_abel_yenukidze is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.8 title = utc_v391_success desc = utc_v391_result_tsf_agasi_khanjian is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.9 title = utc_v391_success desc = utc_v391_result_tsf_yeghishe_charents is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.10 title = utc_v391_success desc = utc_v391_result_tsf_avetik_isahakyan is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.11 title = utc_v391_success desc = utc_v391_result_tsf_martiros_saryan is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.12 title = utc_v391_success desc = utc_v391_result_ukr_pavel_postyshev is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.13 title = utc_v391_success desc = utc_v391_result_ukr_demian_korotchenko is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.14 title = utc_v391_success desc = utc_v391_result_ukr_ivan_dubovyi is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.15 title = utc_v391_success desc = utc_v391_result_ukr_vasyl_poroiko is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.16 title = utc_v391_success desc = utc_v391_result_ukr_oleksandr_serdiuk is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.17 title = utc_v391_success desc = utc_v391_result_ukr_stepan_ivashchenko is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.18 title = utc_v391_success desc = utc_v391_result_ukr_ivan_kondratiev is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.31 title = utc_v391_failure desc = utc_v391_fail_member is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.32 title = utc_v391_failure desc = utc_v391_fail_pause is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.33 title = utc_v391_failure desc = utc_v391_fail_capacity is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.34 title = utc_v391_failure desc = utc_v391_fail_budget is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.35 title = utc_v391_failure desc = utc_v391_fail_candidate is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_v391.36 title = utc_v391_failure desc = utc_v391_fail_register is_triggered_only = yes option = { name = utc_v33_result_ok } }

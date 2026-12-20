@@ -2,6 +2,7 @@ characters = {
 
 	UKR_pavel_postyshev = {
 		name = UKR_pavel_postyshev
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = UKR_pavel_postyshev
@@ -26,6 +27,7 @@ characters = {
 
 	UKR_demian_korotchenko = {
 		name = UKR_demian_korotchenko
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = UKR_demian_korotchenko
@@ -50,6 +52,7 @@ characters = {
 
 	UKR_ivan_dubovyi = {
 		name = UKR_ivan_dubovyi
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = UKR_ivan_dubovyi
@@ -62,6 +65,7 @@ characters = {
 
 	UKR_vasyl_poroiko = {
 		name = UKR_vasyl_poroiko
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = UKR_vasyl_poroiko
@@ -74,6 +78,7 @@ characters = {
 
 	UKR_oleksandr_serdiuk = {
 		name = UKR_oleksandr_serdiuk
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = UKR_oleksandr_serdiuk
@@ -86,6 +91,7 @@ characters = {
 
 	UKR_stepan_ivashchenko = {
 		name = UKR_stepan_ivashchenko
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = UKR_stepan_ivashchenko
@@ -98,6 +104,7 @@ characters = {
 
 	UKR_ivan_kondratiev = {
 		name = UKR_ivan_kondratiev
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = UKR_ivan_kondratiev

@@ -1,0 +1,18 @@
+# Manual read-only capability probe. No recruitment or persistent state.
+utc_v310_discover_advisors = {
+    log = "UTC310 DISCOVERY BEGIN requester=[This.GetTag]"
+    every_country = {
+        limit = { exists = yes union_talent_is_member = yes }
+        log = "UTC310 SOURCE [This.GetTag]"
+        every_character = {
+            if = { limit = { has_advisor_role = political_advisor } log = "UTC310 ROLE political_advisor [This.GetName]" }
+            if = { limit = { has_advisor_role = army_chief } log = "UTC310 ROLE army_chief [This.GetName]" }
+            if = { limit = { has_advisor_role = navy_chief } log = "UTC310 ROLE navy_chief [This.GetName]" }
+            if = { limit = { has_advisor_role = air_chief } log = "UTC310 ROLE air_chief [This.GetName]" }
+            if = { limit = { has_advisor_role = high_command } log = "UTC310 ROLE high_command [This.GetName]" }
+            if = { limit = { has_advisor_role = theorist } log = "UTC310 ROLE theorist [This.GetName]" }
+        }
+        log = "UTC310 SOURCE END [This.GetTag]"
+    }
+    log = "UTC310 DISCOVERY END requester=[This.GetTag]"
+}

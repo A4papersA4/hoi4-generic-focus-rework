@@ -1,0 +1,72 @@
+utc_api_can_random = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_tsf_lavrentiy_beria = yes utc_can_tsf_filipp_makharadze = yes utc_can_tsf_mikhail_tskhakaya = yes utc_can_tsf_abel_yenukidze = yes utc_can_tsf_agasi_khanjian = yes utc_can_tsf_yeghishe_charents = yes utc_can_tsf_avetik_isahakyan = yes utc_can_tsf_martiros_saryan = yes utc_can_ukr_pavel_postyshev = yes utc_can_ukr_demian_korotchenko = yes utc_can_ukr_ivan_dubovyi = yes utc_can_ukr_vasyl_poroiko = yes utc_can_ukr_oleksandr_serdiuk = yes utc_can_ukr_stepan_ivashchenko = yes utc_can_ukr_ivan_kondratiev = yes utc_can_khrushchev = yes utc_can_mikoyan = yes utc_can_eliava = yes }
+}
+utc_api_can_politics = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_tsf_lavrentiy_beria = yes utc_can_tsf_filipp_makharadze = yes utc_can_tsf_mikhail_tskhakaya = yes utc_can_tsf_abel_yenukidze = yes utc_can_tsf_agasi_khanjian = yes utc_can_tsf_yeghishe_charents = yes utc_can_tsf_avetik_isahakyan = yes utc_can_tsf_martiros_saryan = yes utc_can_ukr_pavel_postyshev = yes utc_can_ukr_demian_korotchenko = yes utc_can_khrushchev = yes }
+}
+utc_api_can_economy = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_ukr_ivan_dubovyi = yes utc_can_ukr_vasyl_poroiko = yes utc_can_ukr_oleksandr_serdiuk = yes utc_can_ukr_stepan_ivashchenko = yes utc_can_ukr_ivan_kondratiev = yes utc_can_mikoyan = yes utc_can_eliava = yes }
+}
+utc_api_can_administration = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_tsf_abel_yenukidze = yes }
+}
+utc_api_can_agriculture = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_ukr_oleksandr_serdiuk = yes utc_can_ukr_stepan_ivashchenko = yes }
+}
+utc_api_can_culture = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_tsf_yeghishe_charents = yes utc_can_tsf_avetik_isahakyan = yes utc_can_tsf_martiros_saryan = yes }
+}
+utc_api_can_finance = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_mikoyan = yes }
+}
+utc_api_can_industry = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_ukr_ivan_dubovyi = yes utc_can_eliava = yes }
+}
+utc_api_can_military_industry = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_ukr_vasyl_poroiko = yes }
+}
+utc_api_can_party = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_tsf_filipp_makharadze = yes utc_can_tsf_mikhail_tskhakaya = yes utc_can_tsf_agasi_khanjian = yes utc_can_ukr_pavel_postyshev = yes utc_can_khrushchev = yes }
+}
+utc_api_can_planning = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_ukr_ivan_kondratiev = yes }
+}
+utc_api_can_security = {
+union_talent_is_member = yes
+ NOT = { has_country_flag = utc_pause_recruit }
+ utc_has_capacity = yes
+ OR = { utc_can_tsf_lavrentiy_beria = yes utc_can_ukr_demian_korotchenko = yes }
+}

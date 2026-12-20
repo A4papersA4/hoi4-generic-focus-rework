@@ -145,3 +145,13 @@ recruit_character = UKR_Stanislav_Kosior_ukr
 promote_character = UKR_Stanislav_Kosior_ukr
 set_stability = 0.4
 set_war_support = 0.25
+
+# UTC native roster (registered during country history).
+recruit_character = UKR_pavel_postyshev
+recruit_character = UKR_demian_korotchenko
+recruit_character = UKR_ivan_dubovyi
+recruit_character = UKR_vasyl_poroiko
+recruit_character = UKR_oleksandr_serdiuk
+recruit_character = UKR_stepan_ivashchenko
+recruit_character = UKR_ivan_kondratiev
+set_country_flag = utc_v39_native_roster

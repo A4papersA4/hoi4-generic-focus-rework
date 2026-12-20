@@ -1,0 +1,145 @@
+# Use the literal utc_api_recruit_<category> effect for category requests.
+utc_api_recruit_person_khrushchev = {
+    if = {
+        limit = { utc_api_can_person_khrushchev = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_khrushchev = yes
+    }
+}
+utc_api_recruit_person_mikoyan = {
+    if = {
+        limit = { utc_api_can_person_mikoyan = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_mikoyan = yes
+    }
+}
+utc_api_recruit_person_eliava = {
+    if = {
+        limit = { utc_api_can_person_eliava = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_eliava = yes
+    }
+}
+utc_api_recruit_person_tsf_lavrentiy_beria = {
+    if = {
+        limit = { utc_api_can_person_tsf_lavrentiy_beria = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_tsf_lavrentiy_beria = yes
+    }
+}
+utc_api_recruit_person_tsf_filipp_makharadze = {
+    if = {
+        limit = { utc_api_can_person_tsf_filipp_makharadze = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_tsf_filipp_makharadze = yes
+    }
+}
+utc_api_recruit_person_tsf_mikhail_tskhakaya = {
+    if = {
+        limit = { utc_api_can_person_tsf_mikhail_tskhakaya = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_tsf_mikhail_tskhakaya = yes
+    }
+}
+utc_api_recruit_person_tsf_abel_yenukidze = {
+    if = {
+        limit = { utc_api_can_person_tsf_abel_yenukidze = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_tsf_abel_yenukidze = yes
+    }
+}
+utc_api_recruit_person_tsf_agasi_khanjian = {
+    if = {
+        limit = { utc_api_can_person_tsf_agasi_khanjian = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_tsf_agasi_khanjian = yes
+    }
+}
+utc_api_recruit_person_tsf_yeghishe_charents = {
+    if = {
+        limit = { utc_api_can_person_tsf_yeghishe_charents = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_tsf_yeghishe_charents = yes
+    }
+}
+utc_api_recruit_person_tsf_avetik_isahakyan = {
+    if = {
+        limit = { utc_api_can_person_tsf_avetik_isahakyan = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_tsf_avetik_isahakyan = yes
+    }
+}
+utc_api_recruit_person_tsf_martiros_saryan = {
+    if = {
+        limit = { utc_api_can_person_tsf_martiros_saryan = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_tsf_martiros_saryan = yes
+    }
+}
+utc_api_recruit_person_ukr_pavel_postyshev = {
+    if = {
+        limit = { utc_api_can_person_ukr_pavel_postyshev = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_ukr_pavel_postyshev = yes
+    }
+}
+utc_api_recruit_person_ukr_demian_korotchenko = {
+    if = {
+        limit = { utc_api_can_person_ukr_demian_korotchenko = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_ukr_demian_korotchenko = yes
+    }
+}
+utc_api_recruit_person_ukr_ivan_dubovyi = {
+    if = {
+        limit = { utc_api_can_person_ukr_ivan_dubovyi = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_ukr_ivan_dubovyi = yes
+    }
+}
+utc_api_recruit_person_ukr_vasyl_poroiko = {
+    if = {
+        limit = { utc_api_can_person_ukr_vasyl_poroiko = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_ukr_vasyl_poroiko = yes
+    }
+}
+utc_api_recruit_person_ukr_oleksandr_serdiuk = {
+    if = {
+        limit = { utc_api_can_person_ukr_oleksandr_serdiuk = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_ukr_oleksandr_serdiuk = yes
+    }
+}
+utc_api_recruit_person_ukr_stepan_ivashchenko = {
+    if = {
+        limit = { utc_api_can_person_ukr_stepan_ivashchenko = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_ukr_stepan_ivashchenko = yes
+    }
+}
+utc_api_recruit_person_ukr_ivan_kondratiev = {
+    if = {
+        limit = { utc_api_can_person_ukr_ivan_kondratiev = yes }
+        set_variable = { utc_v39_price = 100 }
+        set_country_flag = utc_v391_candidate_selected
+        utc_allocate_ukr_ivan_kondratiev = yes
+    }
+}

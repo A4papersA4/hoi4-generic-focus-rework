@@ -1,0 +1,13 @@
+# Manual only, in a disposable save containing a legacy character.
+utc_v38_probe_retire_001 = {
+    if = {
+        limit = { has_character = utc_slot_001 has_global_flag = utc_slot_001_used }
+        retire_character = utc_slot_001
+        if = {
+            limit = { NOT = { has_character = utc_slot_001 } }
+            log = "UTC_PROBE_001_DETACHED"
+        }
+        else = { log = "UTC_PROBE_001_DETACH_FAILED" }
+    }
+    else = { log = "UTC_PROBE_001_PRECONDITION_FAILED" }
+}

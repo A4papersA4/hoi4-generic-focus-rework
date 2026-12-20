@@ -2,6 +2,7 @@ characters = {
 
 	TSF_lavrentiy_beria = {
 		name = TSF_lavrentiy_beria
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_lavrentiy_beria
@@ -14,6 +15,7 @@ characters = {
 
 	TSF_filipp_makharadze = {
 		name = TSF_filipp_makharadze
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_filipp_makharadze
@@ -26,6 +28,7 @@ characters = {
 
 	TSF_mikhail_tskhakaya = {
 		name = TSF_mikhail_tskhakaya
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_mikhail_tskhakaya
@@ -38,6 +41,7 @@ characters = {
 
 	TSF_shalva_eliava = {
 		name = TSF_shalva_eliava
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_shalva_eliava
@@ -50,6 +54,7 @@ characters = {
 
 	TSF_abel_yenukidze = {
 		name = TSF_abel_yenukidze
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_abel_yenukidze
@@ -62,6 +67,7 @@ characters = {
 
 	TSF_agasi_khanjian = {
 		name = TSF_agasi_khanjian
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_agasi_khanjian
@@ -98,6 +104,7 @@ characters = {
 
 	TSF_anastas_mikoyan = {
 		name = TSF_anastas_mikoyan
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_anastas_mikoyan
@@ -110,6 +117,7 @@ characters = {
 
 	TSF_yeghishe_charents = {
 		name = TSF_yeghishe_charents
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_yeghishe_charents
@@ -122,6 +130,7 @@ characters = {
 
 	TSF_avetik_isahakyan = {
 		name = TSF_avetik_isahakyan
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_avetik_isahakyan
@@ -134,6 +143,7 @@ characters = {
 
 	TSF_martiros_saryan = {
 		name = TSF_martiros_saryan
+		portraits = { army = { small = GFX_idea_generic_captain_of_industry_eastern_european_2d } }
 		advisor = {
 			slot = political_advisor
 			idea_token = TSF_martiros_saryan

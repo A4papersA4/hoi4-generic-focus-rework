@@ -1,7 +1,1 @@
-union_talent_test_category = {
-    allowed = { always = yes }
-    visible = {
-        is_ai = no
-        OR = { tag = UKR tag = SOV tag = KAZ }
-    }
-}
+union_talent_test_category = { allowed = { always = no } visible = { always = no } }
