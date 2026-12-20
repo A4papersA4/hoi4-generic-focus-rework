@@ -1,0 +1,9 @@
+﻿l_english:
+ union_talent_pool_empty:0 "Uninitialized Character"
+ union_talent_pool_0001:0 "Generic Instance 01"
+ union_talent_pool_0002:0 "Generic Instance 02"
+ union_talent_dynamic_test_person:0 "Khrushchev (Dynamic Instance Test)"
+ union_talent_dynamic_test_category:0 "Dynamic Talent Instance Test"
+ union_talent_dynamic_test_category_desc:0 "Test runtime character naming, portraits and advisor roles without predefined country assignments."
+ union_talent_dynamic_allocate_test:0 "Request Dynamic Advisor Instance"
+ union_talent_dynamic_allocate_test_desc:0 "Allocate and initialize one of two available test instances. Each country may request one instance."

@@ -1,0 +1,1379 @@
+# UTC V3: parameterized allocation; stable V2 IDs and flags.
+utc_allocate_shared_portrait = {
+    if = {
+        limit = { NOT = { has_global_flag = utc_slot_001_used } }
+        recruit_character = utc_slot_001
+        if = {
+            limit = { has_character = utc_slot_001 }
+            utc_slot_001 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_001
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_001
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_001_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_001_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_002_used } }
+        recruit_character = utc_slot_002
+        if = {
+            limit = { has_character = utc_slot_002 }
+            utc_slot_002 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_002
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_002
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_002_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_002_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_003_used } }
+        recruit_character = utc_slot_003
+        if = {
+            limit = { has_character = utc_slot_003 }
+            utc_slot_003 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_003
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_003
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_003_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_003_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_004_used } }
+        recruit_character = utc_slot_004
+        if = {
+            limit = { has_character = utc_slot_004 }
+            utc_slot_004 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_004
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_004
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_004_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_004_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_005_used } }
+        recruit_character = utc_slot_005
+        if = {
+            limit = { has_character = utc_slot_005 }
+            utc_slot_005 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_005
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_005
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_005_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_005_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_006_used } }
+        recruit_character = utc_slot_006
+        if = {
+            limit = { has_character = utc_slot_006 }
+            utc_slot_006 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_006
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_006
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_006_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_006_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_007_used } }
+        recruit_character = utc_slot_007
+        if = {
+            limit = { has_character = utc_slot_007 }
+            utc_slot_007 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_007
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_007
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_007_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_007_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_008_used } }
+        recruit_character = utc_slot_008
+        if = {
+            limit = { has_character = utc_slot_008 }
+            utc_slot_008 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_008
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_008
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_008_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_008_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_009_used } }
+        recruit_character = utc_slot_009
+        if = {
+            limit = { has_character = utc_slot_009 }
+            utc_slot_009 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_009
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_009
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_009_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_009_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_010_used } }
+        recruit_character = utc_slot_010
+        if = {
+            limit = { has_character = utc_slot_010 }
+            utc_slot_010 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_010
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_010
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_010_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_010_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_011_used } }
+        recruit_character = utc_slot_011
+        if = {
+            limit = { has_character = utc_slot_011 }
+            utc_slot_011 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_011
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_011
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_011_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_011_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_012_used } }
+        recruit_character = utc_slot_012
+        if = {
+            limit = { has_character = utc_slot_012 }
+            utc_slot_012 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_012
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_012
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_012_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_012_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_013_used } }
+        recruit_character = utc_slot_013
+        if = {
+            limit = { has_character = utc_slot_013 }
+            utc_slot_013 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_013
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_013
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_013_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_013_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_014_used } }
+        recruit_character = utc_slot_014
+        if = {
+            limit = { has_character = utc_slot_014 }
+            utc_slot_014 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_014
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_014
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_014_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_014_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_015_used } }
+        recruit_character = utc_slot_015
+        if = {
+            limit = { has_character = utc_slot_015 }
+            utc_slot_015 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_015
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_015
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_015_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_015_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_016_used } }
+        recruit_character = utc_slot_016
+        if = {
+            limit = { has_character = utc_slot_016 }
+            utc_slot_016 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_016
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_016
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_016_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_016_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_017_used } }
+        recruit_character = utc_slot_017
+        if = {
+            limit = { has_character = utc_slot_017 }
+            utc_slot_017 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_017
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_017
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_017_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_017_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_018_used } }
+        recruit_character = utc_slot_018
+        if = {
+            limit = { has_character = utc_slot_018 }
+            utc_slot_018 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_018
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_018
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_018_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_018_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_019_used } }
+        recruit_character = utc_slot_019
+        if = {
+            limit = { has_character = utc_slot_019 }
+            utc_slot_019 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_019
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_019
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_019_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_019_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_020_used } }
+        recruit_character = utc_slot_020
+        if = {
+            limit = { has_character = utc_slot_020 }
+            utc_slot_020 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_020
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_020
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_020_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_020_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_021_used } }
+        recruit_character = utc_slot_021
+        if = {
+            limit = { has_character = utc_slot_021 }
+            utc_slot_021 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_021
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_021
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_021_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_021_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_022_used } }
+        recruit_character = utc_slot_022
+        if = {
+            limit = { has_character = utc_slot_022 }
+            utc_slot_022 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_022
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_022
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_022_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_022_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_023_used } }
+        recruit_character = utc_slot_023
+        if = {
+            limit = { has_character = utc_slot_023 }
+            utc_slot_023 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_023
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_023
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_023_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_023_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_024_used } }
+        recruit_character = utc_slot_024
+        if = {
+            limit = { has_character = utc_slot_024 }
+            utc_slot_024 = {
+                set_character_name = { name = $NAME$ }
+                set_portraits = { civilian = { large = $PORTRAIT$ } }
+            }
+            add_advisor_role = {
+                character = utc_slot_024
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_024
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_024_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_024_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+}
+utc_allocate_shared_plain = {
+    if = {
+        limit = { NOT = { has_global_flag = utc_slot_001_used } }
+        recruit_character = utc_slot_001
+        if = {
+            limit = { has_character = utc_slot_001 }
+            utc_slot_001 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_001
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_001
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_001_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_001_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_002_used } }
+        recruit_character = utc_slot_002
+        if = {
+            limit = { has_character = utc_slot_002 }
+            utc_slot_002 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_002
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_002
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_002_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_002_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_003_used } }
+        recruit_character = utc_slot_003
+        if = {
+            limit = { has_character = utc_slot_003 }
+            utc_slot_003 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_003
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_003
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_003_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_003_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_004_used } }
+        recruit_character = utc_slot_004
+        if = {
+            limit = { has_character = utc_slot_004 }
+            utc_slot_004 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_004
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_004
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_004_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_004_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_005_used } }
+        recruit_character = utc_slot_005
+        if = {
+            limit = { has_character = utc_slot_005 }
+            utc_slot_005 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_005
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_005
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_005_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_005_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_006_used } }
+        recruit_character = utc_slot_006
+        if = {
+            limit = { has_character = utc_slot_006 }
+            utc_slot_006 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_006
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_006
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_006_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_006_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_007_used } }
+        recruit_character = utc_slot_007
+        if = {
+            limit = { has_character = utc_slot_007 }
+            utc_slot_007 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_007
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_007
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_007_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_007_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_008_used } }
+        recruit_character = utc_slot_008
+        if = {
+            limit = { has_character = utc_slot_008 }
+            utc_slot_008 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_008
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_008
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_008_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_008_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_009_used } }
+        recruit_character = utc_slot_009
+        if = {
+            limit = { has_character = utc_slot_009 }
+            utc_slot_009 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_009
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_009
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_009_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_009_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_010_used } }
+        recruit_character = utc_slot_010
+        if = {
+            limit = { has_character = utc_slot_010 }
+            utc_slot_010 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_010
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_010
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_010_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_010_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_011_used } }
+        recruit_character = utc_slot_011
+        if = {
+            limit = { has_character = utc_slot_011 }
+            utc_slot_011 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_011
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_011
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_011_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_011_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_012_used } }
+        recruit_character = utc_slot_012
+        if = {
+            limit = { has_character = utc_slot_012 }
+            utc_slot_012 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_012
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_012
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_012_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_012_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_013_used } }
+        recruit_character = utc_slot_013
+        if = {
+            limit = { has_character = utc_slot_013 }
+            utc_slot_013 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_013
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_013
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_013_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_013_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_014_used } }
+        recruit_character = utc_slot_014
+        if = {
+            limit = { has_character = utc_slot_014 }
+            utc_slot_014 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_014
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_014
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_014_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_014_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_015_used } }
+        recruit_character = utc_slot_015
+        if = {
+            limit = { has_character = utc_slot_015 }
+            utc_slot_015 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_015
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_015
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_015_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_015_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_016_used } }
+        recruit_character = utc_slot_016
+        if = {
+            limit = { has_character = utc_slot_016 }
+            utc_slot_016 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_016
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_016
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_016_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_016_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_017_used } }
+        recruit_character = utc_slot_017
+        if = {
+            limit = { has_character = utc_slot_017 }
+            utc_slot_017 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_017
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_017
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_017_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_017_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_018_used } }
+        recruit_character = utc_slot_018
+        if = {
+            limit = { has_character = utc_slot_018 }
+            utc_slot_018 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_018
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_018
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_018_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_018_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_019_used } }
+        recruit_character = utc_slot_019
+        if = {
+            limit = { has_character = utc_slot_019 }
+            utc_slot_019 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_019
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_019
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_019_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_019_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_020_used } }
+        recruit_character = utc_slot_020
+        if = {
+            limit = { has_character = utc_slot_020 }
+            utc_slot_020 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_020
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_020
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_020_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_020_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_021_used } }
+        recruit_character = utc_slot_021
+        if = {
+            limit = { has_character = utc_slot_021 }
+            utc_slot_021 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_021
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_021
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_021_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_021_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_022_used } }
+        recruit_character = utc_slot_022
+        if = {
+            limit = { has_character = utc_slot_022 }
+            utc_slot_022 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_022
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_022
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_022_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_022_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_023_used } }
+        recruit_character = utc_slot_023
+        if = {
+            limit = { has_character = utc_slot_023 }
+            utc_slot_023 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_023
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_023
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_023_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_023_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_global_flag = utc_slot_024_used } }
+        recruit_character = utc_slot_024
+        if = {
+            limit = { has_character = utc_slot_024 }
+            utc_slot_024 = {
+                set_character_name = { name = $NAME$ }
+            }
+            add_advisor_role = {
+                character = utc_slot_024
+                advisor = {
+                    slot = political_advisor
+                    idea_token = utc_slot_024
+                    cost = 100
+                    traits = { $TRAIT$ }
+                    allowed = { always = yes }
+                    available = { union_talent_is_member = yes utc_registered_$PERSON$ = yes }
+                    ai_will_do = { factor = 0 }
+                }
+                activate = no
+            }
+            set_global_flag = utc_slot_024_used
+            set_country_flag = utc_received_$PERSON$
+            set_country_flag = utc_owns_utc_slot_024_$PERSON$
+            add_political_power = -$PRICE$
+        }
+    }
+}
+utc_allocate_khrushchev = {
+    utc_allocate_shared_portrait = { PERSON = khrushchev NAME = utc_person_khrushchev TRAIT = popular_figurehead PRICE = $PRICE$ PORTRAIT = GFX_portrait_UKR_nikita_khrushchev }
+}
+utc_allocate_mikoyan = {
+    utc_allocate_shared_plain = { PERSON = mikoyan NAME = utc_person_mikoyan TRAIT = financial_expert PRICE = $PRICE$ }
+}
+utc_allocate_eliava = {
+    utc_allocate_shared_plain = { PERSON = eliava NAME = utc_person_eliava TRAIT = captain_of_industry PRICE = $PRICE$ }
+}
+utc_allocate_tsf_lavrentiy_beria = {
+    utc_allocate_shared_plain = { PERSON = tsf_lavrentiy_beria NAME = utc_person_tsf_lavrentiy_beria TRAIT = prince_of_terror PRICE = $PRICE$ }
+}
+utc_allocate_tsf_filipp_makharadze = {
+    utc_allocate_shared_plain = { PERSON = tsf_filipp_makharadze NAME = utc_person_tsf_filipp_makharadze TRAIT = silent_workhorse PRICE = $PRICE$ }
+}
+utc_allocate_tsf_mikhail_tskhakaya = {
+    utc_allocate_shared_plain = { PERSON = tsf_mikhail_tskhakaya NAME = utc_person_tsf_mikhail_tskhakaya TRAIT = ideological_crusader PRICE = $PRICE$ }
+}
+utc_allocate_tsf_abel_yenukidze = {
+    utc_allocate_shared_plain = { PERSON = tsf_abel_yenukidze NAME = utc_person_tsf_abel_yenukidze TRAIT = silent_workhorse PRICE = $PRICE$ }
+}
+utc_allocate_tsf_agasi_khanjian = {
+    utc_allocate_shared_plain = { PERSON = tsf_agasi_khanjian NAME = utc_person_tsf_agasi_khanjian TRAIT = popular_figurehead PRICE = $PRICE$ }
+}
+utc_allocate_tsf_yeghishe_charents = {
+    utc_allocate_shared_plain = { PERSON = tsf_yeghishe_charents NAME = utc_person_tsf_yeghishe_charents TRAIT = popular_figurehead PRICE = $PRICE$ }
+}
+utc_allocate_tsf_avetik_isahakyan = {
+    utc_allocate_shared_plain = { PERSON = tsf_avetik_isahakyan NAME = utc_person_tsf_avetik_isahakyan TRAIT = popular_figurehead PRICE = $PRICE$ }
+}
+utc_allocate_tsf_martiros_saryan = {
+    utc_allocate_shared_plain = { PERSON = tsf_martiros_saryan NAME = utc_person_tsf_martiros_saryan TRAIT = popular_figurehead PRICE = $PRICE$ }
+}
+utc_allocate_ukr_pavel_postyshev = {
+    utc_allocate_shared_plain = { PERSON = ukr_pavel_postyshev NAME = utc_person_ukr_pavel_postyshev TRAIT = UKR_trait_hardliner PRICE = $PRICE$ }
+}
+utc_allocate_ukr_demian_korotchenko = {
+    utc_allocate_shared_plain = { PERSON = ukr_demian_korotchenko NAME = utc_person_ukr_demian_korotchenko TRAIT = UKR_trait_security_chief PRICE = $PRICE$ }
+}
+utc_allocate_ukr_ivan_dubovyi = {
+    utc_allocate_shared_plain = { PERSON = ukr_ivan_dubovyi NAME = utc_person_ukr_ivan_dubovyi TRAIT = UKR_trait_industrializer PRICE = $PRICE$ }
+}
+utc_allocate_ukr_vasyl_poroiko = {
+    utc_allocate_shared_plain = { PERSON = ukr_vasyl_poroiko NAME = utc_person_ukr_vasyl_poroiko TRAIT = UKR_trait_mic_boss PRICE = $PRICE$ }
+}
+utc_allocate_ukr_oleksandr_serdiuk = {
+    utc_allocate_shared_plain = { PERSON = ukr_oleksandr_serdiuk NAME = utc_person_ukr_oleksandr_serdiuk TRAIT = UKR_trait_kolkhoz_boss PRICE = $PRICE$ }
+}
+utc_allocate_ukr_stepan_ivashchenko = {
+    utc_allocate_shared_plain = { PERSON = ukr_stepan_ivashchenko NAME = utc_person_ukr_stepan_ivashchenko TRAIT = UKR_trait_agrarian_chief PRICE = $PRICE$ }
+}
+utc_allocate_ukr_ivan_kondratiev = {
+    utc_allocate_shared_plain = { PERSON = ukr_ivan_kondratiev NAME = utc_person_ukr_ivan_kondratiev TRAIT = UKR_trait_planner PRICE = $PRICE$ }
+}

@@ -1,0 +1,22 @@
+union_talent_test_category = {
+    union_talent_test_share_kaz = {
+        visible = { tag = UKR }
+        cost = 0
+        fire_only_once = no
+        available = {
+            union_talent_is_member = yes
+            has_character = union_talent_test_advisor
+            KAZ = {
+                exists = yes
+                union_talent_is_member = yes
+                NOT = { has_character = union_talent_test_advisor_kaz }
+            }
+        }
+        complete_effect = {
+            KAZ = {
+                recruit_character = union_talent_test_advisor_kaz
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

@@ -1,0 +1,14 @@
+characters = {
+    union_talent_test_advisor_kaz = {
+        name = union_talent_test_advisor
+        advisor = {
+            slot = political_advisor
+            idea_token = union_talent_test_advisor_kaz
+            allowed = { original_tag = KAZ }
+            available = { union_talent_is_member = yes }
+            cost = 0
+            traits = { captain_of_industry }
+            ai_will_do = { factor = 0 }
+        }
+    }
+}

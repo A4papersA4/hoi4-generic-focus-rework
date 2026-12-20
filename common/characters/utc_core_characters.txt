@@ -1,0 +1,26 @@
+characters = {
+    utc_slot_001 = { name = utc_empty }
+    utc_slot_002 = { name = utc_empty }
+    utc_slot_003 = { name = utc_empty }
+    utc_slot_004 = { name = utc_empty }
+    utc_slot_005 = { name = utc_empty }
+    utc_slot_006 = { name = utc_empty }
+    utc_slot_007 = { name = utc_empty }
+    utc_slot_008 = { name = utc_empty }
+    utc_slot_009 = { name = utc_empty }
+    utc_slot_010 = { name = utc_empty }
+    utc_slot_011 = { name = utc_empty }
+    utc_slot_012 = { name = utc_empty }
+    utc_slot_013 = { name = utc_empty }
+    utc_slot_014 = { name = utc_empty }
+    utc_slot_015 = { name = utc_empty }
+    utc_slot_016 = { name = utc_empty }
+    utc_slot_017 = { name = utc_empty }
+    utc_slot_018 = { name = utc_empty }
+    utc_slot_019 = { name = utc_empty }
+    utc_slot_020 = { name = utc_empty }
+    utc_slot_021 = { name = utc_empty }
+    utc_slot_022 = { name = utc_empty }
+    utc_slot_023 = { name = utc_empty }
+    utc_slot_024 = { name = utc_empty }
+}

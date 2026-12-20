@@ -1,0 +1,70 @@
+# Live registry: evaluated in applicant country scope. Only metadata-listed original characters qualify. # expanded registry v2
+utc_registered_khrushchev = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        has_character = UKR_nikita_krushchyov
+        NOT = { has_war_with = ROOT }
+    }
+}
+utc_registered_mikoyan = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        has_character = TSF_anastas_mikoyan
+        NOT = { has_war_with = ROOT }
+    }
+}
+utc_registered_eliava = {
+    any_country = {
+        exists = yes
+        union_talent_is_member = yes
+        has_character = TSF_shalva_eliava
+        NOT = { has_war_with = ROOT }
+    }
+}
+utc_registered_tsf_lavrentiy_beria = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = TSF_lavrentiy_beria NOT = { has_war_with = ROOT } }
+}
+utc_registered_tsf_filipp_makharadze = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = TSF_filipp_makharadze NOT = { has_war_with = ROOT } }
+}
+utc_registered_tsf_mikhail_tskhakaya = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = TSF_mikhail_tskhakaya NOT = { has_war_with = ROOT } }
+}
+utc_registered_tsf_abel_yenukidze = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = TSF_abel_yenukidze NOT = { has_war_with = ROOT } }
+}
+utc_registered_tsf_agasi_khanjian = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = TSF_agasi_khanjian NOT = { has_war_with = ROOT } }
+}
+utc_registered_tsf_yeghishe_charents = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = TSF_yeghishe_charents NOT = { has_war_with = ROOT } }
+}
+utc_registered_tsf_avetik_isahakyan = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = TSF_avetik_isahakyan NOT = { has_war_with = ROOT } }
+}
+utc_registered_tsf_martiros_saryan = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = TSF_martiros_saryan NOT = { has_war_with = ROOT } }
+}
+utc_registered_ukr_pavel_postyshev = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = UKR_pavel_postyshev NOT = { has_war_with = ROOT } }
+}
+utc_registered_ukr_demian_korotchenko = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = UKR_demian_korotchenko NOT = { has_war_with = ROOT } }
+}
+utc_registered_ukr_ivan_dubovyi = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = UKR_ivan_dubovyi NOT = { has_war_with = ROOT } }
+}
+utc_registered_ukr_vasyl_poroiko = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = UKR_vasyl_poroiko NOT = { has_war_with = ROOT } }
+}
+utc_registered_ukr_oleksandr_serdiuk = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = UKR_oleksandr_serdiuk NOT = { has_war_with = ROOT } }
+}
+utc_registered_ukr_stepan_ivashchenko = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = UKR_stepan_ivashchenko NOT = { has_war_with = ROOT } }
+}
+utc_registered_ukr_ivan_kondratiev = {
+    any_country = { exists = yes union_talent_is_member = yes has_character = UKR_ivan_kondratiev NOT = { has_war_with = ROOT } }
+}

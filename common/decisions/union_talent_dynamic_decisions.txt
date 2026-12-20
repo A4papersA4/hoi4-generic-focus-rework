@@ -1,0 +1,20 @@
+union_talent_dynamic_test_category = {
+    union_talent_dynamic_allocate_test = {
+        cost = 0
+        fire_only_once = no
+        visible = {
+            union_talent_is_member = yes
+        }
+        available = {
+            NOT = { has_country_flag = union_talent_dynamic_test_received }
+            OR = {
+                NOT = { has_global_flag = union_talent_pool_0001_used }
+                NOT = { has_global_flag = union_talent_pool_0002_used }
+            }
+        }
+        complete_effect = {
+            union_talent_allocate_test_instance = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

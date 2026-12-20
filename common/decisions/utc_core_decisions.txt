@@ -1,0 +1,114 @@
+utc_core_category = {
+utc_recruit_random = {
+    cost = 0
+    fire_only_once = no
+    visible = { is_ai = no }
+    available = { has_political_power > 24 utc_has_capacity = yes OR = { utc_can_tsf_lavrentiy_beria = yes utc_can_tsf_filipp_makharadze = yes utc_can_tsf_mikhail_tskhakaya = yes utc_can_tsf_abel_yenukidze = yes utc_can_tsf_agasi_khanjian = yes utc_can_tsf_yeghishe_charents = yes utc_can_tsf_avetik_isahakyan = yes utc_can_tsf_martiros_saryan = yes utc_can_ukr_pavel_postyshev = yes utc_can_ukr_demian_korotchenko = yes utc_can_ukr_ivan_dubovyi = yes utc_can_ukr_vasyl_poroiko = yes utc_can_ukr_oleksandr_serdiuk = yes utc_can_ukr_stepan_ivashchenko = yes utc_can_ukr_ivan_kondratiev = yes utc_can_khrushchev = yes utc_can_mikoyan = yes utc_can_eliava = yes } }
+    complete_effect = { random_list = {
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_lavrentiy_beria = yes } } utc_allocate_tsf_lavrentiy_beria = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_filipp_makharadze = yes } } utc_allocate_tsf_filipp_makharadze = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_mikhail_tskhakaya = yes } } utc_allocate_tsf_mikhail_tskhakaya = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_abel_yenukidze = yes } } utc_allocate_tsf_abel_yenukidze = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_agasi_khanjian = yes } } utc_allocate_tsf_agasi_khanjian = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_yeghishe_charents = yes } } utc_allocate_tsf_yeghishe_charents = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_avetik_isahakyan = yes } } utc_allocate_tsf_avetik_isahakyan = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_martiros_saryan = yes } } utc_allocate_tsf_martiros_saryan = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_pavel_postyshev = yes } } utc_allocate_ukr_pavel_postyshev = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_demian_korotchenko = yes } } utc_allocate_ukr_demian_korotchenko = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_ivan_dubovyi = yes } } utc_allocate_ukr_ivan_dubovyi = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_vasyl_poroiko = yes } } utc_allocate_ukr_vasyl_poroiko = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_oleksandr_serdiuk = yes } } utc_allocate_ukr_oleksandr_serdiuk = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_stepan_ivashchenko = yes } } utc_allocate_ukr_stepan_ivashchenko = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_ivan_kondratiev = yes } } utc_allocate_ukr_ivan_kondratiev = { PRICE = 25 } }
+
+            10 = { modifier = { factor = 0 NOT = { utc_can_khrushchev = yes } } utc_allocate_khrushchev = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_mikoyan = yes } } utc_allocate_mikoyan = { PRICE = 25 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_eliava = yes } } utc_allocate_eliava = { PRICE = 25 } }
+        } }
+    ai_will_do = { factor = 0 }
+}
+utc_recruit_politics = {
+    cost = 0
+    fire_only_once = no
+    visible = { is_ai = no }
+    available = { has_political_power > 39 utc_has_capacity = yes OR = { utc_can_tsf_lavrentiy_beria = yes utc_can_tsf_filipp_makharadze = yes utc_can_tsf_mikhail_tskhakaya = yes utc_can_tsf_abel_yenukidze = yes utc_can_tsf_agasi_khanjian = yes utc_can_tsf_yeghishe_charents = yes utc_can_tsf_avetik_isahakyan = yes utc_can_tsf_martiros_saryan = yes utc_can_ukr_pavel_postyshev = yes utc_can_ukr_demian_korotchenko = yes utc_can_khrushchev = yes } }
+    complete_effect = { random_list = {
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_lavrentiy_beria = yes } } utc_allocate_tsf_lavrentiy_beria = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_filipp_makharadze = yes } } utc_allocate_tsf_filipp_makharadze = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_mikhail_tskhakaya = yes } } utc_allocate_tsf_mikhail_tskhakaya = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_abel_yenukidze = yes } } utc_allocate_tsf_abel_yenukidze = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_agasi_khanjian = yes } } utc_allocate_tsf_agasi_khanjian = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_yeghishe_charents = yes } } utc_allocate_tsf_yeghishe_charents = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_avetik_isahakyan = yes } } utc_allocate_tsf_avetik_isahakyan = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_tsf_martiros_saryan = yes } } utc_allocate_tsf_martiros_saryan = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_pavel_postyshev = yes } } utc_allocate_ukr_pavel_postyshev = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_demian_korotchenko = yes } } utc_allocate_ukr_demian_korotchenko = { PRICE = 40 } }
+
+            10 = { modifier = { factor = 0 NOT = { utc_can_khrushchev = yes } } utc_allocate_khrushchev = { PRICE = 40 } }
+        } }
+    ai_will_do = { factor = 0 }
+}
+utc_recruit_economy = {
+    cost = 0
+    fire_only_once = no
+    visible = { is_ai = no }
+    available = { has_political_power > 39 utc_has_capacity = yes OR = { utc_can_ukr_ivan_dubovyi = yes utc_can_ukr_vasyl_poroiko = yes utc_can_ukr_oleksandr_serdiuk = yes utc_can_ukr_stepan_ivashchenko = yes utc_can_ukr_ivan_kondratiev = yes utc_can_mikoyan = yes utc_can_eliava = yes } }
+    complete_effect = { random_list = {
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_ivan_dubovyi = yes } } utc_allocate_ukr_ivan_dubovyi = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_vasyl_poroiko = yes } } utc_allocate_ukr_vasyl_poroiko = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_oleksandr_serdiuk = yes } } utc_allocate_ukr_oleksandr_serdiuk = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_stepan_ivashchenko = yes } } utc_allocate_ukr_stepan_ivashchenko = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_ukr_ivan_kondratiev = yes } } utc_allocate_ukr_ivan_kondratiev = { PRICE = 40 } }
+
+            10 = { modifier = { factor = 0 NOT = { utc_can_mikoyan = yes } } utc_allocate_mikoyan = { PRICE = 40 } }
+            10 = { modifier = { factor = 0 NOT = { utc_can_eliava = yes } } utc_allocate_eliava = { PRICE = 40 } }
+        } }
+    ai_will_do = { factor = 0 }
+}
+utc_recruit_khrushchev = {
+    cost = 0
+    fire_only_once = no
+    visible = { is_ai = no }
+    available = { has_political_power > 99 utc_has_capacity = yes OR = { utc_can_khrushchev = yes } }
+    complete_effect = { random_list = {
+            10 = { modifier = { factor = 0 NOT = { utc_can_khrushchev = yes } } utc_allocate_khrushchev = { PRICE = 100 } }
+        } }
+    ai_will_do = { factor = 0 }
+}
+utc_recruit_mikoyan = {
+    cost = 0
+    fire_only_once = no
+    visible = { is_ai = no }
+    available = { has_political_power > 99 utc_has_capacity = yes OR = { utc_can_mikoyan = yes } }
+    complete_effect = { random_list = {
+            10 = { modifier = { factor = 0 NOT = { utc_can_mikoyan = yes } } utc_allocate_mikoyan = { PRICE = 100 } }
+        } }
+    ai_will_do = { factor = 0 }
+}
+utc_recruit_eliava = {
+    cost = 0
+    fire_only_once = no
+    visible = { is_ai = no }
+    available = { has_political_power > 99 utc_has_capacity = yes OR = { utc_can_eliava = yes } }
+    complete_effect = { random_list = {
+            10 = { modifier = { factor = 0 NOT = { utc_can_eliava = yes } } utc_allocate_eliava = { PRICE = 100 } }
+        } }
+    ai_will_do = { factor = 0 }
+}
+
+utc_recruit_tsf_lavrentiy_beria = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_tsf_lavrentiy_beria = yes } complete_effect = { utc_allocate_tsf_lavrentiy_beria = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_tsf_filipp_makharadze = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_tsf_filipp_makharadze = yes } complete_effect = { utc_allocate_tsf_filipp_makharadze = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_tsf_mikhail_tskhakaya = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_tsf_mikhail_tskhakaya = yes } complete_effect = { utc_allocate_tsf_mikhail_tskhakaya = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_tsf_abel_yenukidze = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_tsf_abel_yenukidze = yes } complete_effect = { utc_allocate_tsf_abel_yenukidze = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_tsf_agasi_khanjian = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_tsf_agasi_khanjian = yes } complete_effect = { utc_allocate_tsf_agasi_khanjian = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_tsf_yeghishe_charents = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_tsf_yeghishe_charents = yes } complete_effect = { utc_allocate_tsf_yeghishe_charents = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_tsf_avetik_isahakyan = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_tsf_avetik_isahakyan = yes } complete_effect = { utc_allocate_tsf_avetik_isahakyan = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_tsf_martiros_saryan = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_tsf_martiros_saryan = yes } complete_effect = { utc_allocate_tsf_martiros_saryan = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_ukr_pavel_postyshev = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_ukr_pavel_postyshev = yes } complete_effect = { utc_allocate_ukr_pavel_postyshev = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_ukr_demian_korotchenko = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_ukr_demian_korotchenko = yes } complete_effect = { utc_allocate_ukr_demian_korotchenko = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_ukr_ivan_dubovyi = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_ukr_ivan_dubovyi = yes } complete_effect = { utc_allocate_ukr_ivan_dubovyi = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_ukr_vasyl_poroiko = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_ukr_vasyl_poroiko = yes } complete_effect = { utc_allocate_ukr_vasyl_poroiko = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_ukr_oleksandr_serdiuk = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_ukr_oleksandr_serdiuk = yes } complete_effect = { utc_allocate_ukr_oleksandr_serdiuk = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_ukr_stepan_ivashchenko = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_ukr_stepan_ivashchenko = yes } complete_effect = { utc_allocate_ukr_stepan_ivashchenko = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+utc_recruit_ukr_ivan_kondratiev = { cost = 0 fire_only_once = no visible = { is_ai = no } available = { has_political_power > 99 utc_has_capacity = yes utc_can_ukr_ivan_kondratiev = yes } complete_effect = { utc_allocate_ukr_ivan_kondratiev = { PRICE = 100 } } ai_will_do = { factor = 0 } }
+}

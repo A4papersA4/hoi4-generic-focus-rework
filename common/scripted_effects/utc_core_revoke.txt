@@ -1,0 +1,651 @@
+utc_refresh_permissions = {
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_001_khrushchev has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_001
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_002_khrushchev has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_002
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_003_khrushchev has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_003
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_004_khrushchev has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_004
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_005_khrushchev has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_005
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_006_khrushchev has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_006
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_007_khrushchev has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_007
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_008_khrushchev has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_008
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_009_khrushchev has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_009
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_010_khrushchev has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_010
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_011_khrushchev has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_011
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_012_khrushchev has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_012
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_013_khrushchev has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_013
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_014_khrushchev has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_014
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_015_khrushchev has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_015
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_016_khrushchev has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_016
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_017_khrushchev has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_017
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_018_khrushchev has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_018
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_019_khrushchev has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_019
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_020_khrushchev has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_020
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_021_khrushchev has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_021
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_022_khrushchev has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_022
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_023_khrushchev has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_023
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_024_khrushchev has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_khrushchev = yes } } }
+        remove_ideas = utc_slot_024
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_001_mikoyan has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_001
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_002_mikoyan has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_002
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_003_mikoyan has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_003
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_004_mikoyan has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_004
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_005_mikoyan has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_005
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_006_mikoyan has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_006
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_007_mikoyan has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_007
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_008_mikoyan has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_008
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_009_mikoyan has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_009
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_010_mikoyan has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_010
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_011_mikoyan has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_011
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_012_mikoyan has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_012
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_013_mikoyan has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_013
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_014_mikoyan has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_014
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_015_mikoyan has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_015
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_016_mikoyan has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_016
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_017_mikoyan has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_017
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_018_mikoyan has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_018
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_019_mikoyan has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_019
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_020_mikoyan has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_020
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_021_mikoyan has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_021
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_022_mikoyan has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_022
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_023_mikoyan has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_023
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_024_mikoyan has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_mikoyan = yes } } }
+        remove_ideas = utc_slot_024
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_001_eliava has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_001
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_002_eliava has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_002
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_003_eliava has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_003
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_004_eliava has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_004
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_005_eliava has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_005
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_006_eliava has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_006
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_007_eliava has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_007
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_008_eliava has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_008
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_009_eliava has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_009
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_010_eliava has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_010
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_011_eliava has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_011
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_012_eliava has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_012
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_013_eliava has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_013
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_014_eliava has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_014
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_015_eliava has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_015
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_016_eliava has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_016
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_017_eliava has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_017
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_018_eliava has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_018
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_019_eliava has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_019
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_020_eliava has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_020
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_021_eliava has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_021
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_022_eliava has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_022
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_023_eliava has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_023
+    }
+    if = {
+        limit = { has_country_flag = utc_owns_utc_slot_024_eliava has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_eliava = yes } } }
+        remove_ideas = utc_slot_024
+    }
+
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_tsf_lavrentiy_beria has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_tsf_lavrentiy_beria has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_tsf_lavrentiy_beria has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_tsf_lavrentiy_beria has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_tsf_lavrentiy_beria has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_tsf_lavrentiy_beria has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_tsf_lavrentiy_beria has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_tsf_lavrentiy_beria has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_tsf_lavrentiy_beria has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_tsf_lavrentiy_beria has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_tsf_lavrentiy_beria has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_tsf_lavrentiy_beria has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_tsf_lavrentiy_beria has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_tsf_lavrentiy_beria has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_tsf_lavrentiy_beria has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_tsf_lavrentiy_beria has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_tsf_lavrentiy_beria has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_tsf_lavrentiy_beria has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_tsf_lavrentiy_beria has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_tsf_lavrentiy_beria has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_tsf_lavrentiy_beria has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_tsf_lavrentiy_beria has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_tsf_lavrentiy_beria has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_tsf_lavrentiy_beria has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_lavrentiy_beria = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_tsf_filipp_makharadze has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_tsf_filipp_makharadze has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_tsf_filipp_makharadze has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_tsf_filipp_makharadze has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_tsf_filipp_makharadze has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_tsf_filipp_makharadze has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_tsf_filipp_makharadze has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_tsf_filipp_makharadze has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_tsf_filipp_makharadze has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_tsf_filipp_makharadze has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_tsf_filipp_makharadze has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_tsf_filipp_makharadze has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_tsf_filipp_makharadze has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_tsf_filipp_makharadze has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_tsf_filipp_makharadze has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_tsf_filipp_makharadze has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_tsf_filipp_makharadze has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_tsf_filipp_makharadze has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_tsf_filipp_makharadze has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_tsf_filipp_makharadze has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_tsf_filipp_makharadze has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_tsf_filipp_makharadze has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_tsf_filipp_makharadze has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_tsf_filipp_makharadze has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_filipp_makharadze = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_tsf_mikhail_tskhakaya has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_tsf_mikhail_tskhakaya has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_tsf_mikhail_tskhakaya has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_tsf_mikhail_tskhakaya has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_tsf_mikhail_tskhakaya has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_tsf_mikhail_tskhakaya has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_tsf_mikhail_tskhakaya has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_tsf_mikhail_tskhakaya has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_tsf_mikhail_tskhakaya has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_tsf_mikhail_tskhakaya has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_tsf_mikhail_tskhakaya has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_tsf_mikhail_tskhakaya has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_tsf_mikhail_tskhakaya has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_tsf_mikhail_tskhakaya has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_tsf_mikhail_tskhakaya has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_tsf_mikhail_tskhakaya has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_tsf_mikhail_tskhakaya has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_tsf_mikhail_tskhakaya has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_tsf_mikhail_tskhakaya has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_tsf_mikhail_tskhakaya has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_tsf_mikhail_tskhakaya has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_tsf_mikhail_tskhakaya has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_tsf_mikhail_tskhakaya has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_tsf_mikhail_tskhakaya has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_mikhail_tskhakaya = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_tsf_abel_yenukidze has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_tsf_abel_yenukidze has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_tsf_abel_yenukidze has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_tsf_abel_yenukidze has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_tsf_abel_yenukidze has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_tsf_abel_yenukidze has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_tsf_abel_yenukidze has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_tsf_abel_yenukidze has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_tsf_abel_yenukidze has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_tsf_abel_yenukidze has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_tsf_abel_yenukidze has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_tsf_abel_yenukidze has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_tsf_abel_yenukidze has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_tsf_abel_yenukidze has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_tsf_abel_yenukidze has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_tsf_abel_yenukidze has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_tsf_abel_yenukidze has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_tsf_abel_yenukidze has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_tsf_abel_yenukidze has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_tsf_abel_yenukidze has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_tsf_abel_yenukidze has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_tsf_abel_yenukidze has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_tsf_abel_yenukidze has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_tsf_abel_yenukidze has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_abel_yenukidze = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_tsf_agasi_khanjian has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_tsf_agasi_khanjian has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_tsf_agasi_khanjian has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_tsf_agasi_khanjian has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_tsf_agasi_khanjian has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_tsf_agasi_khanjian has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_tsf_agasi_khanjian has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_tsf_agasi_khanjian has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_tsf_agasi_khanjian has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_tsf_agasi_khanjian has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_tsf_agasi_khanjian has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_tsf_agasi_khanjian has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_tsf_agasi_khanjian has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_tsf_agasi_khanjian has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_tsf_agasi_khanjian has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_tsf_agasi_khanjian has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_tsf_agasi_khanjian has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_tsf_agasi_khanjian has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_tsf_agasi_khanjian has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_tsf_agasi_khanjian has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_tsf_agasi_khanjian has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_tsf_agasi_khanjian has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_tsf_agasi_khanjian has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_tsf_agasi_khanjian has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_agasi_khanjian = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_tsf_yeghishe_charents has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_tsf_yeghishe_charents has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_tsf_yeghishe_charents has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_tsf_yeghishe_charents has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_tsf_yeghishe_charents has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_tsf_yeghishe_charents has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_tsf_yeghishe_charents has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_tsf_yeghishe_charents has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_tsf_yeghishe_charents has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_tsf_yeghishe_charents has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_tsf_yeghishe_charents has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_tsf_yeghishe_charents has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_tsf_yeghishe_charents has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_tsf_yeghishe_charents has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_tsf_yeghishe_charents has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_tsf_yeghishe_charents has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_tsf_yeghishe_charents has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_tsf_yeghishe_charents has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_tsf_yeghishe_charents has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_tsf_yeghishe_charents has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_tsf_yeghishe_charents has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_tsf_yeghishe_charents has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_tsf_yeghishe_charents has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_tsf_yeghishe_charents has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_yeghishe_charents = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_tsf_avetik_isahakyan has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_tsf_avetik_isahakyan has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_tsf_avetik_isahakyan has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_tsf_avetik_isahakyan has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_tsf_avetik_isahakyan has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_tsf_avetik_isahakyan has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_tsf_avetik_isahakyan has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_tsf_avetik_isahakyan has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_tsf_avetik_isahakyan has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_tsf_avetik_isahakyan has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_tsf_avetik_isahakyan has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_tsf_avetik_isahakyan has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_tsf_avetik_isahakyan has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_tsf_avetik_isahakyan has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_tsf_avetik_isahakyan has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_tsf_avetik_isahakyan has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_tsf_avetik_isahakyan has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_tsf_avetik_isahakyan has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_tsf_avetik_isahakyan has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_tsf_avetik_isahakyan has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_tsf_avetik_isahakyan has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_tsf_avetik_isahakyan has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_tsf_avetik_isahakyan has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_tsf_avetik_isahakyan has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_avetik_isahakyan = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_tsf_martiros_saryan has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_tsf_martiros_saryan has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_tsf_martiros_saryan has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_tsf_martiros_saryan has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_tsf_martiros_saryan has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_tsf_martiros_saryan has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_tsf_martiros_saryan has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_tsf_martiros_saryan has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_tsf_martiros_saryan has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_tsf_martiros_saryan has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_tsf_martiros_saryan has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_tsf_martiros_saryan has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_tsf_martiros_saryan has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_tsf_martiros_saryan has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_tsf_martiros_saryan has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_tsf_martiros_saryan has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_tsf_martiros_saryan has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_tsf_martiros_saryan has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_tsf_martiros_saryan has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_tsf_martiros_saryan has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_tsf_martiros_saryan has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_tsf_martiros_saryan has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_tsf_martiros_saryan has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_tsf_martiros_saryan has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_tsf_martiros_saryan = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_ukr_pavel_postyshev has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_ukr_pavel_postyshev has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_ukr_pavel_postyshev has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_ukr_pavel_postyshev has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_ukr_pavel_postyshev has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_ukr_pavel_postyshev has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_ukr_pavel_postyshev has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_ukr_pavel_postyshev has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_ukr_pavel_postyshev has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_ukr_pavel_postyshev has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_ukr_pavel_postyshev has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_ukr_pavel_postyshev has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_ukr_pavel_postyshev has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_ukr_pavel_postyshev has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_ukr_pavel_postyshev has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_ukr_pavel_postyshev has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_ukr_pavel_postyshev has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_ukr_pavel_postyshev has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_ukr_pavel_postyshev has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_ukr_pavel_postyshev has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_ukr_pavel_postyshev has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_ukr_pavel_postyshev has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_ukr_pavel_postyshev has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_ukr_pavel_postyshev has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_pavel_postyshev = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_ukr_demian_korotchenko has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_ukr_demian_korotchenko has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_ukr_demian_korotchenko has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_ukr_demian_korotchenko has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_ukr_demian_korotchenko has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_ukr_demian_korotchenko has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_ukr_demian_korotchenko has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_ukr_demian_korotchenko has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_ukr_demian_korotchenko has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_ukr_demian_korotchenko has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_ukr_demian_korotchenko has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_ukr_demian_korotchenko has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_ukr_demian_korotchenko has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_ukr_demian_korotchenko has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_ukr_demian_korotchenko has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_ukr_demian_korotchenko has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_ukr_demian_korotchenko has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_ukr_demian_korotchenko has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_ukr_demian_korotchenko has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_ukr_demian_korotchenko has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_ukr_demian_korotchenko has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_ukr_demian_korotchenko has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_ukr_demian_korotchenko has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_ukr_demian_korotchenko has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_demian_korotchenko = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_ukr_ivan_dubovyi has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_ukr_ivan_dubovyi has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_ukr_ivan_dubovyi has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_ukr_ivan_dubovyi has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_ukr_ivan_dubovyi has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_ukr_ivan_dubovyi has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_ukr_ivan_dubovyi has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_ukr_ivan_dubovyi has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_ukr_ivan_dubovyi has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_ukr_ivan_dubovyi has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_ukr_ivan_dubovyi has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_ukr_ivan_dubovyi has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_ukr_ivan_dubovyi has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_ukr_ivan_dubovyi has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_ukr_ivan_dubovyi has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_ukr_ivan_dubovyi has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_ukr_ivan_dubovyi has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_ukr_ivan_dubovyi has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_ukr_ivan_dubovyi has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_ukr_ivan_dubovyi has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_ukr_ivan_dubovyi has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_ukr_ivan_dubovyi has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_ukr_ivan_dubovyi has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_ukr_ivan_dubovyi has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_dubovyi = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_ukr_vasyl_poroiko has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_ukr_vasyl_poroiko has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_ukr_vasyl_poroiko has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_ukr_vasyl_poroiko has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_ukr_vasyl_poroiko has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_ukr_vasyl_poroiko has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_ukr_vasyl_poroiko has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_ukr_vasyl_poroiko has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_ukr_vasyl_poroiko has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_ukr_vasyl_poroiko has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_ukr_vasyl_poroiko has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_ukr_vasyl_poroiko has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_ukr_vasyl_poroiko has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_ukr_vasyl_poroiko has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_ukr_vasyl_poroiko has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_ukr_vasyl_poroiko has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_ukr_vasyl_poroiko has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_ukr_vasyl_poroiko has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_ukr_vasyl_poroiko has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_ukr_vasyl_poroiko has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_ukr_vasyl_poroiko has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_ukr_vasyl_poroiko has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_ukr_vasyl_poroiko has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_ukr_vasyl_poroiko has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_vasyl_poroiko = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_ukr_oleksandr_serdiuk has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_ukr_oleksandr_serdiuk has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_ukr_oleksandr_serdiuk has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_ukr_oleksandr_serdiuk has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_ukr_oleksandr_serdiuk has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_ukr_oleksandr_serdiuk has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_ukr_oleksandr_serdiuk has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_ukr_oleksandr_serdiuk has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_ukr_oleksandr_serdiuk has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_ukr_oleksandr_serdiuk has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_ukr_oleksandr_serdiuk has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_ukr_oleksandr_serdiuk has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_ukr_oleksandr_serdiuk has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_ukr_oleksandr_serdiuk has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_ukr_oleksandr_serdiuk has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_ukr_oleksandr_serdiuk has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_ukr_oleksandr_serdiuk has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_ukr_oleksandr_serdiuk has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_ukr_oleksandr_serdiuk has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_ukr_oleksandr_serdiuk has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_ukr_oleksandr_serdiuk has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_ukr_oleksandr_serdiuk has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_ukr_oleksandr_serdiuk has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_ukr_oleksandr_serdiuk has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_oleksandr_serdiuk = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_ukr_stepan_ivashchenko has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_ukr_stepan_ivashchenko has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_ukr_stepan_ivashchenko has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_ukr_stepan_ivashchenko has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_ukr_stepan_ivashchenko has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_ukr_stepan_ivashchenko has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_ukr_stepan_ivashchenko has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_ukr_stepan_ivashchenko has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_ukr_stepan_ivashchenko has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_ukr_stepan_ivashchenko has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_ukr_stepan_ivashchenko has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_ukr_stepan_ivashchenko has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_ukr_stepan_ivashchenko has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_ukr_stepan_ivashchenko has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_ukr_stepan_ivashchenko has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_ukr_stepan_ivashchenko has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_ukr_stepan_ivashchenko has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_ukr_stepan_ivashchenko has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_ukr_stepan_ivashchenko has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_ukr_stepan_ivashchenko has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_ukr_stepan_ivashchenko has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_ukr_stepan_ivashchenko has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_ukr_stepan_ivashchenko has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_ukr_stepan_ivashchenko has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_stepan_ivashchenko = yes } } } remove_ideas = utc_slot_024 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_001_ukr_ivan_kondratiev has_idea = utc_slot_001 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_001 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_002_ukr_ivan_kondratiev has_idea = utc_slot_002 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_002 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_003_ukr_ivan_kondratiev has_idea = utc_slot_003 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_003 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_004_ukr_ivan_kondratiev has_idea = utc_slot_004 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_004 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_005_ukr_ivan_kondratiev has_idea = utc_slot_005 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_005 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_006_ukr_ivan_kondratiev has_idea = utc_slot_006 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_006 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_007_ukr_ivan_kondratiev has_idea = utc_slot_007 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_007 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_008_ukr_ivan_kondratiev has_idea = utc_slot_008 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_008 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_009_ukr_ivan_kondratiev has_idea = utc_slot_009 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_009 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_010_ukr_ivan_kondratiev has_idea = utc_slot_010 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_010 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_011_ukr_ivan_kondratiev has_idea = utc_slot_011 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_011 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_012_ukr_ivan_kondratiev has_idea = utc_slot_012 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_012 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_013_ukr_ivan_kondratiev has_idea = utc_slot_013 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_013 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_014_ukr_ivan_kondratiev has_idea = utc_slot_014 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_014 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_015_ukr_ivan_kondratiev has_idea = utc_slot_015 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_015 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_016_ukr_ivan_kondratiev has_idea = utc_slot_016 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_016 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_017_ukr_ivan_kondratiev has_idea = utc_slot_017 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_017 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_018_ukr_ivan_kondratiev has_idea = utc_slot_018 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_018 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_019_ukr_ivan_kondratiev has_idea = utc_slot_019 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_019 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_020_ukr_ivan_kondratiev has_idea = utc_slot_020 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_020 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_021_ukr_ivan_kondratiev has_idea = utc_slot_021 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_021 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_022_ukr_ivan_kondratiev has_idea = utc_slot_022 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_022 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_023_ukr_ivan_kondratiev has_idea = utc_slot_023 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_023 }
+    if = { limit = { has_country_flag = utc_owns_utc_slot_024_ukr_ivan_kondratiev has_idea = utc_slot_024 OR = { NOT = { union_talent_is_member = yes } NOT = { utc_registered_ukr_ivan_kondratiev = yes } } } remove_ideas = utc_slot_024 }
+}

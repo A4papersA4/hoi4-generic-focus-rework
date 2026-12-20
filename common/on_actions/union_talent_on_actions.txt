@@ -1,0 +1,14 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            every_country = {
+                union_talent_refresh_membership = yes
+            }
+        }
+    }
+    on_daily = {
+        effect = {
+            union_talent_refresh_membership = yes
+        }
+    }
+}

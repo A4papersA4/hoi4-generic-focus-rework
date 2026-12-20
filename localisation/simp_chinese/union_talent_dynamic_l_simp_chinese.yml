@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ union_talent_pool_empty:0 "未初始化人物"
+ union_talent_pool_0001:0 "通用实例01"
+ union_talent_pool_0002:0 "通用实例02"
+ union_talent_dynamic_test_person:0 "赫鲁晓夫（动态实例测试）"
+ union_talent_dynamic_test_category:0 "人才系统动态实例测试"
+ union_talent_dynamic_test_category_desc:0 "验证不绑定国家的通用人物实例能否在运行时获得姓名、肖像和顾问角色。"
+ union_talent_dynamic_allocate_test:0 "申请动态顾问实例"
+ union_talent_dynamic_allocate_test_desc:0 "从两个通用测试实例中分配一个空闲实例，并在运行时初始化为历史人物顾问。每个国家仅允许申请一次。"

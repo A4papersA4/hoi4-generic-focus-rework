@@ -1,0 +1,4 @@
+﻿l_simp_chinese:
+ union_talent_test_advisor_kaz:0 "联盟工业顾问（测试）"
+ union_talent_test_share_kaz:0 "向哈萨克斯坦共享测试顾问"
+ union_talent_test_share_kaz_desc:0 "验证第三国共享顾问及退出共同体后的权限回收。"

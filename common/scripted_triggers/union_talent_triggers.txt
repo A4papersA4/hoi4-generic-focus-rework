@@ -1,0 +1,26 @@
+union_talent_is_eligible = {
+    SOV = { exists = yes }
+    OR = {
+        tag = SOV
+        is_in_faction_with = SOV
+        AND = {
+            is_subject_of = SOV
+            OR = {
+                original_tag = UKR
+                original_tag = BLR
+                original_tag = TSF
+                original_tag = KAZ
+                original_tag = TMS
+                original_tag = UZB
+                original_tag = TAJ
+                original_tag = KYR
+            }
+        }
+    }
+    NOT = { has_war_with = SOV }
+}
+
+union_talent_is_member = {
+    union_talent_is_eligible = yes
+    has_country_flag = union_talent_member
+}

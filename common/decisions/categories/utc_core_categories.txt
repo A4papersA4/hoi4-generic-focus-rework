@@ -1,0 +1,1 @@
+utc_core_category = { allowed = { always = yes } visible = { union_talent_is_member = yes } }

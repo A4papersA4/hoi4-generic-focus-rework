@@ -1,0 +1,8 @@
+﻿l_simp_chinese:
+ union_talent_test_advisor:0 "联盟工业顾问（测试）"
+ union_talent_test_category:0 "人才系统技术测试"
+ union_talent_test_category_desc:0 "验证同一人物能否同时为多个国家担任顾问。"
+ union_talent_test_recruit:0 "招募测试顾问"
+ union_talent_test_recruit_desc:0 "尝试将测试人物招募至本国。"
+ union_talent_test_share:0 "向苏联共享测试顾问"
+ union_talent_test_share_desc:0 "尝试让苏联获得相同人物，同时检查乌克兰是否保留顾问。"

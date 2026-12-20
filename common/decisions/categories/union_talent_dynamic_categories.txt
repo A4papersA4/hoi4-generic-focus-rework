@@ -1,0 +1,7 @@
+union_talent_dynamic_test_category = {
+    allowed = { always = yes }
+    visible = {
+        is_ai = no
+        union_talent_is_member = yes
+    }
+}

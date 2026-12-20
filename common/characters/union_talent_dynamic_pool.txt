@@ -1,0 +1,8 @@
+characters = {
+    union_talent_pool_0001 = {
+        name = union_talent_pool_empty
+    }
+    union_talent_pool_0002 = {
+        name = union_talent_pool_empty
+    }
+}

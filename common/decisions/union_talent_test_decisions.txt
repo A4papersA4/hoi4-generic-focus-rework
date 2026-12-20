@@ -1,0 +1,33 @@
+union_talent_test_category = {
+    union_talent_test_recruit = {
+        visible = { tag = UKR }
+        fire_only_once = no
+        cost = 0
+        available = {
+            NOT = { has_character = union_talent_test_advisor }
+        }
+        complete_effect = {
+            recruit_character = union_talent_test_advisor
+        }
+        ai_will_do = { factor = 0 }
+    }
+    union_talent_test_share = {
+        cost = 0
+        fire_only_once = no
+        visible = { tag = UKR }
+        available = {
+            union_talent_is_member = yes
+            has_character = union_talent_test_advisor
+            SOV = {
+                union_talent_is_member = yes
+                NOT = { has_character = union_talent_test_advisor_sov }
+            }
+        }
+        complete_effect = {
+            SOV = {
+                recruit_character = union_talent_test_advisor_sov
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

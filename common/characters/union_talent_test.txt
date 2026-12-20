@@ -1,0 +1,13 @@
+characters = {
+    union_talent_test_advisor = {
+        name = union_talent_test_advisor
+        advisor = {
+            slot = political_advisor
+            idea_token = union_talent_test_advisor
+            allowed = { always = yes }
+            cost = 0
+            traits = { captain_of_industry }
+            ai_will_do = { factor = 0 }
+        }
+    }
+}
