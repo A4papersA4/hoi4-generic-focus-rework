@@ -889,7 +889,7 @@ utc_v39_generate_khrushchev = {
         generate_character = {
             token_base = utc_v39_khrushchev
             name = "utc_person_khrushchev"
-            portraits = { civilian = { large = GFX_portrait_UKR_nikita_khrushchev } army = { small = GFX_portrait_UKR_nikita_khrushchev } }
+            portraits = { civilian = { large = GFX_portrait_UKR_nikita_khrushchev } army = { small = GFX_idea_nikita_khrushchev } }
             advisor = {
                 slot = political_advisor
                 cost = 100

@@ -1,0 +1,25 @@
+# Source scope. PREV is always the applicant for these calls.
+utc_c_source = {
+    exists = yes
+    union_talent_is_member = yes
+    NOT = { tag = PREV }
+    NOT = { has_war_with = PREV }
+    NOT = { has_country_flag = utc_complete_block_exports }
+    OR = { is_ai = yes PREV = { is_ai = no } has_country_flag = utc_allow_ai_export }
+}
+utc_c_open = {
+    union_talent_is_member = yes
+    utc_has_capacity = yes
+    NOR = { has_country_flag = utc_pause_recruit has_country_flag = utc_c_pending }
+}
+utc_c_transaction_allowed = {
+    utc_c_open = yes
+    utc_v39_can_pay = yes
+    OR = { is_ai = no utc_v33_ai_allowed = yes }
+}
+# The old API cannot implicitly bypass a player's approval policy.
+utc_c_legacy_source = {
+    NOT = { has_country_flag = utc_complete_block_exports }
+    OR = { is_ai = yes has_country_flag = utc_c_auto_exports }
+    NOT = { PREV = { has_country_flag = utc_c_pending } }
+}

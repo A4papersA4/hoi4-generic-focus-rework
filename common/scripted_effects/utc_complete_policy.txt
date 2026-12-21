@@ -1,0 +1,85 @@
+utc_c_submit = {
+    set_country_flag = utc_c_attempted
+    if = {
+        limit = { utc_c_transaction_allowed = yes }
+        save_event_target_as = utc_c_applicant
+        if = {
+            limit = { var:utc_c_origin = { is_ai = no NOT = { has_country_flag = utc_c_auto_exports } } }
+            if = {
+                limit = { var:utc_c_origin = { NOT = { has_country_flag = utc_c_incoming } } }
+                set_country_flag = { flag = utc_c_pending days = 14 }
+                set_variable = { utc_c_pending_price = utc_v39_price }
+                var:utc_c_origin = {
+                    set_country_flag = { flag = utc_c_incoming days = 14 }
+                    save_event_target_as = utc_c_approver
+                    country_event = { id = utc_complete.1 }
+                }
+                if = { limit = { is_ai = no } country_event = { id = utc_complete.3 } }
+            }
+            else = { utc_c_fail_request = yes }
+        }
+        else = { utc_c_dispatch = yes }
+    }
+    else = { utc_c_fail_request = yes }
+}
+utc_c_end_attempt = {
+    if = { limit = { NOT = { has_country_flag = utc_c_attempted } } utc_c_fail_request = yes }
+    clr_country_flag = utc_c_attempted
+    clr_country_flag = utc_c_targeted
+    clear_variable = utc_v39_price
+}
+utc_c_accept = {
+    if = {
+        limit = { has_country_flag = utc_c_incoming event_target:utc_c_applicant = { has_country_flag = utc_c_pending } }
+        clr_country_flag = utc_c_incoming
+        event_target:utc_c_applicant = {
+            clr_country_flag = utc_c_pending
+            set_variable = { utc_v39_price = utc_c_pending_price }
+            clear_variable = utc_c_pending_price
+            utc_c_dispatch = yes
+            clear_variable = utc_v39_price
+        }
+    }
+}
+utc_c_decline = {
+    if = {
+        limit = { has_country_flag = utc_c_incoming event_target:utc_c_applicant = { has_country_flag = utc_c_pending } }
+        clr_country_flag = utc_c_incoming
+        event_target:utc_c_applicant = {
+            clr_country_flag = utc_c_pending
+            clear_variable = utc_c_pending_price
+            if = { limit = { is_ai = no } country_event = { id = utc_complete.4 } }
+        }
+    }
+}
+utc_c_fail_request = {
+    log = "UTC COMPLETE REJECT eligibility/budget/capacity/policy [This.GetTag]"
+    if = {
+        limit = { is_ai = no }
+        if = { limit = { NOT = { union_talent_is_member = yes } } country_event = { id = utc_v391.31 } }
+        else_if = { limit = { has_country_flag = utc_pause_recruit } country_event = { id = utc_v391.32 } }
+        else_if = { limit = { NOT = { utc_has_capacity = yes } } country_event = { id = utc_v391.33 } }
+        else_if = { limit = { NOT = { utc_v39_can_pay = yes } } country_event = { id = utc_v391.34 } }
+        else = { country_event = { id = utc_complete.5 } }
+    }
+}
+utc_c_fail_role = {
+    log = "UTC COMPLETE REJECT role-verification [This.GetTag]"
+    if = { limit = { is_ai = no } country_event = { id = utc_complete.6 } }
+}
+utc_c_maintenance = {
+    if = {
+        limit = { has_country_flag = utc_c_has_talent }
+        utc_c_refresh_all = yes
+        if = {
+            limit = { has_country_flag = utc_c_suspended }
+            clr_country_flag = utc_c_suspended
+            if = { limit = { is_ai = no NOT = { has_country_flag = utc_mute_results } } country_event = { id = utc_complete.7 } }
+        }
+        if = {
+            limit = { has_country_flag = utc_c_resumed }
+            clr_country_flag = utc_c_resumed
+            if = { limit = { is_ai = no NOT = { has_country_flag = utc_mute_results } } country_event = { id = utc_complete.8 } }
+        }
+    }
+}

@@ -1,7 +1,7 @@
 characters = {
     KAZ_utc_v391_khrushchev = {
         name = utc_person_khrushchev
-        portraits = { army = { small = GFX_portrait_UKR_nikita_khrushchev } }
+        portraits = { army = { small = GFX_idea_nikita_khrushchev } }
         advisor = {
             slot = political_advisor
             idea_token = KAZ_utc_v391_khrushchev

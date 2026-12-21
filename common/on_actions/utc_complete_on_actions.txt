@@ -1,0 +1,27 @@
+on_actions = {
+    on_daily = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = utc_c_has_talent
+                    OR = {
+                        AND = { union_talent_is_member = yes has_country_flag = utc_c_last_outside }
+                        AND = { NOT = { union_talent_is_member = yes } NOT = { has_country_flag = utc_c_last_outside } }
+                    }
+                }
+                if = { limit = { union_talent_is_member = yes } clr_country_flag = utc_c_last_outside }
+                else = { set_country_flag = utc_c_last_outside }
+                utc_c_maintenance = yes
+            }
+            if = { limit = { has_variable = utc_c_pending_price NOT = { has_country_flag = utc_c_pending } }
+                clear_variable = utc_c_pending_price
+                if = { limit = { is_ai = no } country_event = { id = utc_complete.4 } }
+            }
+        }
+    }
+    on_monthly = {
+        effect = {
+            if = { limit = { has_country_flag = utc_c_has_talent } utc_c_maintenance = yes }
+        }
+    }
+}

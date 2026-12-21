@@ -1,0 +1,21 @@
+add_namespace = utc_complete
+country_event = {
+    id = utc_complete.1
+    title = utc_c_approval
+    desc = utc_c_approval_desc
+    is_triggered_only = yes
+    timeout_days = 10
+    option = { name = utc_c_decline_option utc_c_decline = yes }
+    option = {
+        name = utc_c_accept_option
+        trigger = { has_country_flag = utc_c_incoming event_target:utc_c_applicant = { has_country_flag = utc_c_pending } }
+        utc_c_accept = yes
+    }
+}
+country_event = { id = utc_complete.2 title = utc_c_success desc = utc_c_success_desc is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_complete.3 title = utc_c_pending desc = utc_c_pending_desc is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_complete.4 title = utc_c_declined desc = utc_c_declined_desc is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_complete.5 title = utc_c_refused desc = utc_c_refused_desc is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_complete.6 title = utc_c_invalid_role desc = utc_c_invalid_role_desc is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_complete.7 title = utc_c_suspended desc = utc_c_suspended_desc is_triggered_only = yes option = { name = utc_v33_result_ok } }
+country_event = { id = utc_complete.8 title = utc_c_resumed desc = utc_c_resumed_desc is_triggered_only = yes option = { name = utc_v33_result_ok } }

@@ -1,0 +1,32 @@
+utc_core_category = {
+utc_c_random = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_random } available = { utc_c_open = yes NOT = { has_political_power < 25 } } complete_effect = { custom_effect_tooltip = utc_c_price_rules set_variable = { utc_v39_price = 25 } utc_c_draw_all = yes utc_c_end_attempt = yes } ai_will_do = { factor = 0 } }
+utc_c_back_role = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_person utc_c_any_page = yes } available = { always = yes } complete_effect = { utc_c_clear_pages = yes } ai_will_do = { factor = 0 } }
+utc_c_back_source = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_person has_variable = utc_c_menu_source NOT = { utc_c_any_page = yes } } available = { always = yes } complete_effect = { clear_variable = utc_c_menu_source } ai_will_do = { factor = 0 } }
+utc_c_block_on = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_export NOT = { has_country_flag = utc_complete_block_exports } } available = { always = yes } complete_effect = { set_country_flag = utc_complete_block_exports } ai_will_do = { factor = 0 } }
+utc_c_block_off = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_export has_country_flag = utc_complete_block_exports } available = { always = yes } complete_effect = { clr_country_flag = utc_complete_block_exports } ai_will_do = { factor = 0 } }
+utc_c_auto_on = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_export NOT = { has_country_flag = utc_c_auto_exports } } available = { always = yes } complete_effect = { set_country_flag = utc_c_auto_exports } ai_will_do = { factor = 0 } }
+utc_c_auto_off = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_export has_country_flag = utc_c_auto_exports } available = { always = yes } complete_effect = { clr_country_flag = utc_c_auto_exports } ai_will_do = { factor = 0 } }
+utc_c_ai_draw = {
+    cost = 0
+    fire_only_once = no
+    days_re_enable = 30
+    visible = { is_ai = yes utc_v33_ai_allowed = yes }
+    available = { utc_c_open = yes NOT = { has_political_power < 175 } }
+    complete_effect = {
+        if = {
+            limit = { utc_v33_ai_allowed = yes utc_c_open = yes NOT = { has_political_power < 175 } }
+            if = {
+                limit = { has_war = no NOT = { has_political_power < 190 } utc_c_has_politics = yes }
+                set_variable = { utc_v39_price = 40 }
+                utc_c_draw_political_advisor = yes
+            }
+            else = {
+                set_variable = { utc_v39_price = 25 }
+                utc_c_draw_all = yes
+            }
+            utc_c_end_attempt = yes
+        }
+    }
+    ai_will_do = { factor = 1 }
+}
+}
