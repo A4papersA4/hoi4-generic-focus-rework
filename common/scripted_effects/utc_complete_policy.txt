@@ -30,7 +30,7 @@ utc_c_end_attempt = {
 }
 utc_c_accept = {
     if = {
-        limit = { has_country_flag = utc_c_incoming event_target:utc_c_applicant = { has_country_flag = utc_c_pending } }
+        limit = { utc_v4_current_approval = yes }
         clr_country_flag = utc_c_incoming
         event_target:utc_c_applicant = {
             clr_country_flag = utc_c_pending
@@ -43,7 +43,7 @@ utc_c_accept = {
 }
 utc_c_decline = {
     if = {
-        limit = { has_country_flag = utc_c_incoming event_target:utc_c_applicant = { has_country_flag = utc_c_pending } }
+        limit = { utc_v4_current_approval = yes }
         clr_country_flag = utc_c_incoming
         event_target:utc_c_applicant = {
             clr_country_flag = utc_c_pending

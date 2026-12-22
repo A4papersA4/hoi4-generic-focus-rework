@@ -6,7 +6,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_khrushchev = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_khrushchev union_talent_is_member = yes utc_registered_khrushchev = yes }
+        limit = { has_country_flag = utc_received_khrushchev union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_khrushchev } utc_registered_khrushchev = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_khrushchev }
             every_character = {
@@ -55,7 +55,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_mikoyan = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_mikoyan union_talent_is_member = yes utc_registered_mikoyan = yes }
+        limit = { has_country_flag = utc_received_mikoyan union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_mikoyan } utc_registered_mikoyan = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_mikoyan }
             every_character = {
@@ -104,7 +104,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_tsf_lavrentiy_beria = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_tsf_lavrentiy_beria union_talent_is_member = yes utc_registered_tsf_lavrentiy_beria = yes }
+        limit = { has_country_flag = utc_received_tsf_lavrentiy_beria union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_tsf_lavrentiy_beria } utc_registered_tsf_lavrentiy_beria = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_tsf_lavrentiy_beria }
             every_character = {
@@ -153,7 +153,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_tsf_filipp_makharadze = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_tsf_filipp_makharadze union_talent_is_member = yes utc_registered_tsf_filipp_makharadze = yes }
+        limit = { has_country_flag = utc_received_tsf_filipp_makharadze union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_tsf_filipp_makharadze } utc_registered_tsf_filipp_makharadze = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_tsf_filipp_makharadze }
             every_character = {
@@ -202,7 +202,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_tsf_mikhail_tskhakaya = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_tsf_mikhail_tskhakaya union_talent_is_member = yes utc_registered_tsf_mikhail_tskhakaya = yes }
+        limit = { has_country_flag = utc_received_tsf_mikhail_tskhakaya union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_tsf_mikhail_tskhakaya } utc_registered_tsf_mikhail_tskhakaya = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_tsf_mikhail_tskhakaya }
             every_character = {
@@ -251,7 +251,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_tsf_abel_yenukidze = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_tsf_abel_yenukidze union_talent_is_member = yes utc_registered_tsf_abel_yenukidze = yes }
+        limit = { has_country_flag = utc_received_tsf_abel_yenukidze union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_tsf_abel_yenukidze } utc_registered_tsf_abel_yenukidze = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_tsf_abel_yenukidze }
             every_character = {
@@ -300,7 +300,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_tsf_agasi_khanjian = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_tsf_agasi_khanjian union_talent_is_member = yes utc_registered_tsf_agasi_khanjian = yes }
+        limit = { has_country_flag = utc_received_tsf_agasi_khanjian union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_tsf_agasi_khanjian } utc_registered_tsf_agasi_khanjian = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_tsf_agasi_khanjian }
             every_character = {
@@ -349,7 +349,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_tsf_yeghishe_charents = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_tsf_yeghishe_charents union_talent_is_member = yes utc_registered_tsf_yeghishe_charents = yes }
+        limit = { has_country_flag = utc_received_tsf_yeghishe_charents union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_tsf_yeghishe_charents } utc_registered_tsf_yeghishe_charents = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_tsf_yeghishe_charents }
             every_character = {
@@ -398,7 +398,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_tsf_avetik_isahakyan = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_tsf_avetik_isahakyan union_talent_is_member = yes utc_registered_tsf_avetik_isahakyan = yes }
+        limit = { has_country_flag = utc_received_tsf_avetik_isahakyan union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_tsf_avetik_isahakyan } utc_registered_tsf_avetik_isahakyan = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_tsf_avetik_isahakyan }
             every_character = {
@@ -447,7 +447,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_tsf_martiros_saryan = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_tsf_martiros_saryan union_talent_is_member = yes utc_registered_tsf_martiros_saryan = yes }
+        limit = { has_country_flag = utc_received_tsf_martiros_saryan union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_tsf_martiros_saryan } utc_registered_tsf_martiros_saryan = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_tsf_martiros_saryan }
             every_character = {
@@ -496,7 +496,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_ukr_pavel_postyshev = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_ukr_pavel_postyshev union_talent_is_member = yes utc_registered_ukr_pavel_postyshev = yes }
+        limit = { has_country_flag = utc_received_ukr_pavel_postyshev union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_ukr_pavel_postyshev } utc_registered_ukr_pavel_postyshev = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_ukr_pavel_postyshev }
             every_character = {
@@ -545,7 +545,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_ukr_demian_korotchenko = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_ukr_demian_korotchenko union_talent_is_member = yes utc_registered_ukr_demian_korotchenko = yes }
+        limit = { has_country_flag = utc_received_ukr_demian_korotchenko union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_ukr_demian_korotchenko } utc_registered_ukr_demian_korotchenko = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_ukr_demian_korotchenko }
             every_character = {
@@ -594,7 +594,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_ukr_ivan_dubovyi = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_ukr_ivan_dubovyi union_talent_is_member = yes utc_registered_ukr_ivan_dubovyi = yes }
+        limit = { has_country_flag = utc_received_ukr_ivan_dubovyi union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_ukr_ivan_dubovyi } utc_registered_ukr_ivan_dubovyi = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_ukr_ivan_dubovyi }
             every_character = {
@@ -643,7 +643,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_ukr_vasyl_poroiko = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_ukr_vasyl_poroiko union_talent_is_member = yes utc_registered_ukr_vasyl_poroiko = yes }
+        limit = { has_country_flag = utc_received_ukr_vasyl_poroiko union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_ukr_vasyl_poroiko } utc_registered_ukr_vasyl_poroiko = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_ukr_vasyl_poroiko }
             every_character = {
@@ -692,7 +692,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_ukr_oleksandr_serdiuk = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_ukr_oleksandr_serdiuk union_talent_is_member = yes utc_registered_ukr_oleksandr_serdiuk = yes }
+        limit = { has_country_flag = utc_received_ukr_oleksandr_serdiuk union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_ukr_oleksandr_serdiuk } utc_registered_ukr_oleksandr_serdiuk = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_ukr_oleksandr_serdiuk }
             every_character = {
@@ -741,7 +741,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_ukr_stepan_ivashchenko = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_ukr_stepan_ivashchenko union_talent_is_member = yes utc_registered_ukr_stepan_ivashchenko = yes }
+        limit = { has_country_flag = utc_received_ukr_stepan_ivashchenko union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_ukr_stepan_ivashchenko } utc_registered_ukr_stepan_ivashchenko = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_ukr_stepan_ivashchenko }
             every_character = {
@@ -790,7 +790,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_ukr_ivan_kondratiev = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_ukr_ivan_kondratiev union_talent_is_member = yes utc_registered_ukr_ivan_kondratiev = yes }
+        limit = { has_country_flag = utc_received_ukr_ivan_kondratiev union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_ukr_ivan_kondratiev } utc_registered_ukr_ivan_kondratiev = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_ukr_ivan_kondratiev }
             every_character = {
@@ -839,7 +839,7 @@ utc_v38_refresh_lifecycle = {
         utc_v39_generate_eliava = yes
     }
     if = {
-        limit = { has_country_flag = utc_received_eliava union_talent_is_member = yes utc_registered_eliava = yes }
+        limit = { has_country_flag = utc_received_eliava union_talent_is_member = yes NOT = { has_country_flag = utc_v4_legacy_paused_eliava } utc_registered_eliava = yes }
         if = {
             limit = { has_country_flag = utc_v38_suspended_eliava }
             every_character = {

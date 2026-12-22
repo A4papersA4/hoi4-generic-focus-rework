@@ -27,3 +27,4 @@
  utc_c_auto_on:0 "自动批准出口"
  utc_c_auto_off:0 "逐次审批"
  utc_c_ai_draw:0 "招募共享人才"
+ utc_v4_subject_source:0 "[FROM.GetFlag] [FROM.GetName]"

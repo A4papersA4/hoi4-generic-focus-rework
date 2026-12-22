@@ -1,5 +1,6 @@
 # UTC V3.10.1: SOV and its direct subjects, regardless of original tag or faction.
 union_talent_is_eligible = {
+    exists = yes
     SOV = { exists = yes }
     OR = {
         tag = SOV

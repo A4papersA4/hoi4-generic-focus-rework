@@ -1,4 +1,25 @@
 utc_core_category = {
+utc_v4_subject_source = {
+    cost = 0
+    fire_only_once = no
+    target_array = SOV.subjects
+    target_root_trigger = { utc_v4_choose_source_page = yes }
+    target_trigger = {
+        FROM = { utc_c_source = yes NOT = { utc_v4_has_legacy_source_page = yes } }
+    }
+    visible = {
+        utc_v4_choose_source_page = yes
+        FROM = { utc_c_source = yes NOT = { utc_v4_has_legacy_source_page = yes } }
+    }
+    available = { FROM = { utc_c_source = yes } }
+    complete_effect = {
+        if = {
+            limit = { utc_v4_choose_source_page = yes FROM = { utc_c_source = yes } }
+            set_variable = { utc_c_menu_source = FROM }
+        }
+    }
+    ai_will_do = { factor = 0 }
+}
 utc_c_random = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_random } available = { utc_c_open = yes NOT = { has_political_power < 25 } } complete_effect = { custom_effect_tooltip = utc_c_price_rules set_variable = { utc_v39_price = 25 } utc_c_draw_all = yes utc_c_end_attempt = yes } ai_will_do = { factor = 0 } }
 utc_c_back_role = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_person utc_c_any_page = yes } available = { always = yes } complete_effect = { utc_c_clear_pages = yes } ai_will_do = { factor = 0 } }
 utc_c_back_source = { cost = 0 fire_only_once = no visible = { is_ai = no has_country_flag = utc_v391_menu_person has_variable = utc_c_menu_source NOT = { utc_c_any_page = yes } } available = { always = yes } complete_effect = { clear_variable = utc_c_menu_source } ai_will_do = { factor = 0 } }
