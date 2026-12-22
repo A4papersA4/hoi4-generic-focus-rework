@@ -11,7 +11,7 @@
 ## 本地开发
 
 - 使用中文交流，先读 [当前状态](docs/PROJECT_STATE.md)、[设计规范](docs/DESIGN_RULES.md) 和相关模块文档，再确认 Git 状态与实际源码。以当前 Git 工作树为唯一源码，修改前辨认已有的未提交内容。
-- 本机 HOI4 外部描述符直接指向 Git 工作树。Codex、PatchEngine 和手动编辑均使用该目录，旧 MOD 目录作为历史副本保留。原版目录为 E:\SteamLibrary\steamapps\common\Hearts of Iron IV，保持只读。
+- 本机 HOI4 外部描述符直接指向 Git 工作树。Codex 和手动编辑均使用该目录，旧 MOD 目录作为历史副本保留。原版目录为 E:\SteamLibrary\steamapps\common\Hearts of Iron IV，保持只读。
 - 修改后对相关文件运行 tools/validate.ps1。日常开发无需同步。Steam 发布使用 tools/sync.ps1 -SteamStage -WhatIf 预演，确认后生成独立的发布暂存。发布暂存提供备份、校验及异常回滚。
 - 普通编辑无需关闭游戏或启动器。按游戏加载行为安排测试，使用 tools/diagnose.ps1 检查新日志。每阶段更新 docs，分别记录静态检查、用户实测和待验证项。
 

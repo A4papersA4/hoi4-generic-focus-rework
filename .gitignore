@@ -24,3 +24,10 @@ __pycache__/
 # Local temporary scripts and new tool backups
 /_tmp_*.js
 /__logs/
+
+# Independent local utility - keep outside the MOD repository
+/tools/PatchEngine/
+/.github/workflows/patchengine-build.yml
+/common/patchengine*_test.txt
+/common/patchengine_test.txt
+/common/scripted_effects/utc_patchengine_minimal_test.txt

@@ -1,0 +1,41 @@
+# A source country reached directly from the applicant.
+utc_v4_lifecycle_source = {
+    union_talent_is_member = yes
+    NOT = { tag = PREV }
+    NOT = { has_war_with = PREV }
+}
+
+# A subject reached through the Soviet scope. The applicant is two scopes back.
+utc_v4_subject_lifecycle_source = {
+    union_talent_is_member = yes
+    NOT = { tag = PREV.PREV }
+    NOT = { has_war_with = PREV.PREV }
+}
+
+utc_v4_subject_export_source = {
+    utc_v4_subject_lifecycle_source = yes
+    NOT = { has_country_flag = utc_complete_block_exports }
+    OR = {
+        is_ai = yes
+        PREV.PREV = { is_ai = no }
+        has_country_flag = utc_allow_ai_export
+    }
+}
+
+utc_v4_choose_source_page = {
+    is_ai = no
+    union_talent_is_member = yes
+    has_country_flag = utc_v391_menu_person
+    NOT = { has_variable = utc_c_menu_source }
+}
+
+# Approver scope. Use the original event's pair and current pending source.
+utc_v4_current_approval = {
+    has_country_flag = utc_c_incoming
+    tag = event_target:utc_c_approver
+    event_target:utc_c_applicant = {
+        has_country_flag = utc_c_pending
+        has_variable = utc_c_pending_price
+        var:utc_c_origin = { tag = event_target:utc_c_approver }
+    }
+}

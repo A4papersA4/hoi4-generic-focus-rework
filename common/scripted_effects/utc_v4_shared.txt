@@ -1,0 +1,14 @@
+utc_v4_mark_existing_characters = {
+    every_character = { set_character_flag = utc_c_before }
+}
+
+utc_v4_clear_character_marks = {
+    every_character = { clr_character_flag = utc_c_before }
+}
+
+# Called synchronously after the exact role was verified.
+utc_v4_commit_grant = {
+    utc_v39_reserve_slot = yes
+    set_country_flag = utc_c_has_talent
+    utc_v39_charge = yes
+}

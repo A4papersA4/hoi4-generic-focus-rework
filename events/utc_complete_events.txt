@@ -8,7 +8,7 @@ country_event = {
     option = { name = utc_c_decline_option utc_c_decline = yes }
     option = {
         name = utc_c_accept_option
-        trigger = { has_country_flag = utc_c_incoming event_target:utc_c_applicant = { has_country_flag = utc_c_pending } }
+        trigger = { utc_v4_current_approval = yes }
         utc_c_accept = yes
     }
 }

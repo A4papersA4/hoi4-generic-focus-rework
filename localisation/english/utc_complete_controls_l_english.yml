@@ -27,3 +27,4 @@
  utc_c_auto_on:0 "Automatically approve exports"
  utc_c_auto_off:0 "Review each request"
  utc_c_ai_draw:0 "Recruit shared talent"
+ utc_v4_subject_source:0 "[FROM.GetFlag] [FROM.GetName]"
